@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+hospitals,train_set,feature_mixture,0.2,0,carveprep,0.9967,420,0,0,0,0,0,0.0,,2097.76,nofix,ok,,0,1.0,0,0,full_lar
+hospitals,train_set,feature_mixture,0.2,0,carveprep,0.9967,420,0,0,0,0,0,0.0,,2092.27,nofix,ok,,1,1.0,0,0,full_lar
+hospitals,train_set,feature_mixture,0.2,0,carveprep,0.9967,420,0,0,0,0,0,0.0,,2099.57,nofix,ok,,2,1.0,0,0,full_lar

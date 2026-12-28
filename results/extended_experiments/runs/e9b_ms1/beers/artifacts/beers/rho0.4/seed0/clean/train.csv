@@ -1,0 +1,901 @@
+style,ounces,abv,ibu,__label__,__sample_weight__
+American IPA,12,0.071,empty,American IPA,1.0
+American IPA,12,0.075,empty,American IPA,1.0
+other,12,0.077,empty,other,1.0
+American Porter,12,0.065,empty,American Porter,1.0
+American Pale Ale (APA),12,0.055,empty,American Pale Ale (APA),1.0
+Saison / Farmhouse Ale,12,0.072,empty,Saison / Farmhouse Ale,1.0
+other,12,0.085,empty,other,1.0
+American Pale Ale (APA),12,0.061,60,American Pale Ale (APA),1.0
+other,12,0.082,empty,other,1.0
+other,12,0.082,empty,other,1.0
+American Pale Ale (APA),12,0.044,42,American Pale Ale (APA),1.0
+other,12,0.049,17,other,1.0
+American IPA,12,0.07,70,American IPA,1.0
+American IPA,12,0.07,70,American IPA,1.0
+other,12,0.085,52,other,1.0
+American Double / Imperial IPA,12,0.097,94,American Double / Imperial IPA,1.0
+other,12,0.083,35,other,1.0
+American Brown Ale,12,0.055,empty,American Brown Ale,1.0
+American Amber / Red Ale,12,0.06,empty,American Amber / Red Ale,1.0
+American IPA,12,0.065,empty,American IPA,1.0
+American IPA,16,0.065,empty,American IPA,1.0
+other,16,0.09,empty,other,1.0
+American IPA,16,0.069,65,American IPA,1.0
+American IPA,16,0.059,75,American IPA,1.0
+other,12,0.038,empty,other,1.0
+other,12,0.055,26,other,1.0
+American IPA,12,0.065,52,American IPA,1.0
+other,16,0.125,80,other,1.0
+other,16,0.077,25,other,1.0
+American Pale Ale (APA),16,0.042,42,American Pale Ale (APA),1.0
+other,16,0.055,17,other,1.0
+American Double / Imperial IPA,16,0.076,68,American Double / Imperial IPA,1.0
+other,16,0.053,35,other,1.0
+American Pale Ale (APA),12,0.053,40,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.057,empty,American Pale Ale (APA),1.0
+other,16,0.043,empty,other,1.0
+American IPA,16,0.065,empty,American IPA,1.0
+American IPA,16,0.062,empty,American IPA,1.0
+American IPA,16,0.062,43,American IPA,1.0
+other,12,0.057,13,other,1.0
+other,12,0.056,4,other,1.0
+other,12,0.057,13,other,1.0
+other,12,0.056,4,other,1.0
+American Pale Ale (APA),12,0.055,28,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.06,55,American Pale Ale (APA),1.0
+American Pale Wheat Ale,12,0.062,17,American Pale Wheat Ale,1.0
+other,12,0.032,27,other,1.0
+American Porter,12,0.053,26,American Porter,1.0
+American Amber / Red Ale,12,0.06,35,American Amber / Red Ale,1.0
+other,16,0.052,empty,other,1.0
+American Pale Ale (APA),12,0.051,empty,American Pale Ale (APA),1.0
+other,12,0.053,empty,other,1.0
+other,12,0.056,10,other,1.0
+other,12,0.072,22,other,1.0
+American Pale Wheat Ale,12,0.048,23,American Pale Wheat Ale,1.0
+American Porter,12,0.06,empty,American Porter,1.0
+American Blonde Ale,12,0.049,empty,American Blonde Ale,1.0
+American Amber / Red Ale,12,0.05,empty,American Amber / Red Ale,1.0
+American Pale Ale (APA),12,0.06,43,American Pale Ale (APA),1.0
+American IPA,12,0.068,70,American IPA,1.0
+American IPA,12,0.07,empty,American IPA,1.0
+other,12,0.046,empty,other,1.0
+American IPA,12,0.07,70,American IPA,1.0
+other,12,0.045,empty,other,1.0
+other,12,0.045,20,other,1.0
+American Amber / Red Ale,12,0.035,45,American Amber / Red Ale,1.0
+American IPA,16,0.07,46,American IPA,1.0
+American IPA,12,0.06,60,American IPA,1.0
+other,12,0.05,20,other,1.0
+other,12,0.051,45,other,1.0
+American IPA,12,0.067,70,American IPA,1.0
+other,12,0.053,empty,other,1.0
+other,16,0.07,42,other,1.0
+American Pale Wheat Ale,12,0.047,empty,American Pale Wheat Ale,1.0
+American Pale Wheat Ale,12,0.047,empty,American Pale Wheat Ale,1.0
+American Amber / Red Ale,12,0.055,35,American Amber / Red Ale,1.0
+American IPA,12,0.069,69,American IPA,1.0
+American Double / Imperial IPA,16,0.088,108,American Double / Imperial IPA,1.0
+other,12,0.05,10,other,1.0
+American IPA,12,0.068,85,American IPA,1.0
+American IPA,16,0.07,empty,American IPA,1.0
+other,12,0.044,44,other,1.0
+American Blonde Ale,12,0.057,27,American Blonde Ale,1.0
+other,12,0.06,empty,other,1.0
+other,12,0.056,32,other,1.0
+American IPA,12,0.062,68,American IPA,1.0
+American Pale Ale (APA),12,0.053,20,American Pale Ale (APA),1.0
+American IPA,12,0.078,empty,American IPA,1.0
+other,12,0.047,empty,other,1.0
+other,12,0.056,empty,other,1.0
+other,16,0.041,empty,other,1.0
+American Amber / Red Ale,16,0.067,85,American Amber / Red Ale,1.0
+American IPA,12,0.07,empty,American IPA,1.0
+other,12,0.065,empty,other,1.0
+American IPA,16,0.062,empty,American IPA,1.0
+other,12,0.06,empty,other,1.0
+other,12,0.05,32,other,1.0
+American Brown Ale,12,0.051,26,American Brown Ale,1.0
+American Pale Wheat Ale,12,0.05,35,American Pale Wheat Ale,1.0
+American IPA,12,0.062,65,American IPA,1.0
+American Blonde Ale,12,0.047,empty,American Blonde Ale,1.0
+other,12,0.05,40,other,1.0
+American Pale Wheat Ale,12,0.05,35,American Pale Wheat Ale,1.0
+American Brown Ale,12,0.051,26,American Brown Ale,1.0
+American IPA,12,0.069,81,American IPA,1.0
+American Pale Ale (APA),16,0.055,45,American Pale Ale (APA),1.0
+American Blonde Ale,12,0.054,empty,American Blonde Ale,1.0
+other,16,0.072,75,other,1.0
+American IPA,12,0.075,35,American IPA,1.0
+American Pale Ale (APA),12,0.058,44,American Pale Ale (APA),1.0
+American Amber / Red Ale,12,0.066,44,American Amber / Red Ale,1.0
+American Amber / Red Ale,12,0.046,20,American Amber / Red Ale,1.0
+American IPA,12,0.048,47,American IPA,1.0
+other,12,empty,empty,other,1.0
+American Brown Ale,12,0.055,empty,American Brown Ale,1.0
+American Double / Imperial IPA,12,0.096,empty,American Double / Imperial IPA,1.0
+other,12,0.052,empty,other,1.0
+American Double / Imperial IPA,12,empty,empty,American Double / Imperial IPA,1.0
+Saison / Farmhouse Ale,12,0.064,empty,Saison / Farmhouse Ale,1.0
+American Pale Ale (APA),12,0.045,empty,American Pale Ale (APA),1.0
+other,12,0.056,37,other,1.0
+American Pale Ale (APA),12,0.046,35,American Pale Ale (APA),1.0
+other,12,0.059,empty,other,1.0
+American Pale Ale (APA),12,0.059,60,American Pale Ale (APA),1.0
+other,12,0.065,30,other,1.0
+other,12,0.049,16,other,1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Pale Ale (APA),12,empty,empty,American Pale Ale (APA),1.0
+other,12,0.05,empty,other,1.0
+other,12,0.055,empty,other,1.0
+American IPA,16,0.042,30,American IPA,1.0
+other,16,0.04,34,other,1.0
+other,16,0.075,22,other,1.0
+other,16,0.048,30,other,1.0
+other,12,0.048,38,other,1.0
+American Pale Ale (APA),12,0.053,45,American Pale Ale (APA),1.0
+other,12,0.064,empty,other,1.0
+American Porter,16,0.061,empty,American Porter,1.0
+American Porter,16,0.071,16,American Porter,1.0
+other,12,0.053,15,other,1.0
+other,12,0.049,30,other,1.0
+American Pale Ale (APA),12,0.065,empty,American Pale Ale (APA),1.0
+American Pale Wheat Ale,12,0.042,9,American Pale Wheat Ale,1.0
+American Pale Wheat Ale,12,0.045,15,American Pale Wheat Ale,1.0
+American IPA,12,0.072,60,American IPA,1.0
+other,12,0.05,21,other,1.0
+American Pale Wheat Ale,12,0.055,28,American Pale Wheat Ale,1.0
+other,16,0.077,empty,other,1.0
+other,16,0.065,empty,other,1.0
+other,16,0.05,empty,other,1.0
+other,16,0.066,empty,other,1.0
+other,16,0.065,empty,other,1.0
+other,16,0.062,empty,other,1.0
+other,16,0.099,empty,other,1.0
+other,16,0.062,empty,other,1.0
+other,16,0.067,empty,other,1.0
+other,16,0.05,empty,other,1.0
+other,16,0.065,empty,other,1.0
+other,16,0.093,empty,other,1.0
+other,16,0.073,empty,other,1.0
+American Double / Imperial IPA,16,0.093,empty,American Double / Imperial IPA,1.0
+other,16,0.065,empty,other,1.0
+other,16,0.082,empty,other,1.0
+other,16,0.098,empty,other,1.0
+other,16,0.099,empty,other,1.0
+other,16,0.092,empty,other,1.0
+American Amber / Red Ale,16,0.062,empty,American Amber / Red Ale,1.0
+other,16,0.092,empty,other,1.0
+other,16,0.085,empty,other,1.0
+American Amber / Red Ale,16,0.061,empty,American Amber / Red Ale,1.0
+American Pale Ale (APA),12,0.052,17,American Pale Ale (APA),1.0
+other,12,0.045,empty,other,1.0
+other,12,0.068,47,other,1.0
+other,12,0.045,empty,other,1.0
+other,16,0.08,empty,other,1.0
+other,16,0.053,empty,other,1.0
+American Double / Imperial IPA,12,0.099,115,American Double / Imperial IPA,1.0
+American Pale Wheat Ale,16,0.065,empty,American Pale Wheat Ale,1.0
+American Pale Ale (APA),12,0.056,36,American Pale Ale (APA),1.0
+other,12,0.049,empty,other,1.0
+other,12,0.049,empty,other,1.0
+American Brown Ale,12,0.062,empty,American Brown Ale,1.0
+American Pale Ale (APA),12,0.06,empty,American Pale Ale (APA),1.0
+other,16,0.048,empty,other,1.0
+American Double / Imperial IPA,16,0.097,empty,American Double / Imperial IPA,1.0
+American Porter,16,0.052,empty,American Porter,1.0
+American Amber / Red Ale,16,0.063,35,American Amber / Red Ale,1.0
+American IPA,12,0.068,100,American IPA,1.0
+American Porter,12,0.06,empty,American Porter,1.0
+American Amber / Red Ale,12,0.054,24,American Amber / Red Ale,1.0
+American IPA,12,0.061,94,American IPA,1.0
+American Pale Ale (APA),12,0.056,55,American Pale Ale (APA),1.0
+other,12,empty,empty,other,1.0
+other,12,0.054,35,other,1.0
+American Blonde Ale,16,0.049,10,American Blonde Ale,1.0
+other,12,0.052,28,other,1.0
+other,12,0.046,18,other,1.0
+American IPA,12,0.056,55,American IPA,1.0
+American IPA,12,0.062,70,American IPA,1.0
+American Pale Wheat Ale,12,0.042,empty,American Pale Wheat Ale,1.0
+other,12,0.052,empty,other,1.0
+other,12,empty,empty,other,1.0
+other,12,0.057,empty,other,1.0
+American IPA,12,0.042,35,American IPA,1.0
+other,16,0.069,empty,other,1.0
+other,12,0.07,empty,other,1.0
+other,12,0.047,empty,other,1.0
+American IPA,12,0.052,empty,American IPA,1.0
+other,16,0.048,16,other,1.0
+other,16,0.078,16,other,1.0
+American Blonde Ale,12,0.05,empty,American Blonde Ale,1.0
+American Amber / Red Ale,12,0.05,empty,American Amber / Red Ale,1.0
+other,12,0.045,24,other,1.0
+other,12,0.05,40,other,1.0
+other,16,0.075,77,other,1.0
+other,24,0.07,empty,other,1.0
+other,12,0.06,45,other,1.0
+other,16,0.065,8,other,1.0
+other,16,0.055,40,other,1.0
+other,16,0.052,empty,other,1.0
+American Double / Imperial IPA,12,0.089,126,American Double / Imperial IPA,1.0
+other,12,0.055,25,other,1.0
+American Brown Ale,12,0.055,empty,American Brown Ale,1.0
+American Pale Ale (APA),12,0.055,empty,American Pale Ale (APA),1.0
+American IPA,12,0.075,70,American IPA,1.0
+American IPA,12,0.075,70,American IPA,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+other,12,0.05,18,other,1.0
+other,12,0.045,empty,other,1.0
+other,12,0.062,empty,other,1.0
+other,12,0.056,empty,other,1.0
+American IPA,16,0.067,60,American IPA,1.0
+other,12,0.06,75,other,1.0
+American Blonde Ale,12,0.047,17,American Blonde Ale,1.0
+American Brown Ale,12,0.062,55,American Brown Ale,1.0
+other,12,0.046,11,other,1.0
+American Amber / Red Ale,12,0.052,24,American Amber / Red Ale,1.0
+American IPA,16,0.068,75,American IPA,1.0
+American Blonde Ale,16,0.056,21,American Blonde Ale,1.0
+American Amber / Red Ale,12,0.052,empty,American Amber / Red Ale,1.0
+other,12,0.057,empty,other,1.0
+other,12,0.061,empty,other,1.0
+other,12,0.05,empty,other,1.0
+American Blonde Ale,16,0.048,empty,American Blonde Ale,1.0
+other,16,0.075,29,other,1.0
+American Pale Ale (APA),12,0.06,46,American Pale Ale (APA),1.0
+other,12,0.075,25,other,1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Pale Ale (APA),12,0.06,empty,American Pale Ale (APA),1.0
+American Amber / Red Ale,12,0.052,25,American Amber / Red Ale,1.0
+American IPA,12,0.065,65,American IPA,1.0
+American Brown Ale,12,0.055,empty,American Brown Ale,1.0
+American Porter,12,0.069,empty,American Porter,1.0
+other,16,0.052,23,other,1.0
+other,16,0.054,empty,other,1.0
+other,12,0.06,empty,other,1.0
+American Blonde Ale,12,0.05,15,American Blonde Ale,1.0
+American Double / Imperial IPA,12,0.092,115,American Double / Imperial IPA,1.0
+American Pale Ale (APA),12,0.06,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+American Double / Imperial IPA,12,0.085,100,American Double / Imperial IPA,1.0
+American Pale Ale (APA),12,0.06,empty,American Pale Ale (APA),1.0
+Saison / Farmhouse Ale,16,0.048,25,Saison / Farmhouse Ale,1.0
+American Blonde Ale,12,0.056,46,American Blonde Ale,1.0
+American IPA,12,0.065,71,American IPA,1.0
+American Double / Imperial IPA,12,0.096,85,American Double / Imperial IPA,1.0
+other,12,0.049,22,other,1.0
+other,16,empty,empty,other,1.0
+American IPA,16,0.071,85,American IPA,1.0
+American Pale Ale (APA),12,0.045,empty,American Pale Ale (APA),1.0
+American IPA,16,0.065,72,American IPA,1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Double / Imperial IPA,16,empty,empty,American Double / Imperial IPA,1.0
+other,16,empty,empty,other,1.0
+other,12,0.051,empty,other,1.0
+American IPA,12,0.066,100,American IPA,1.0
+other,12,0.051,17,other,1.0
+American Pale Wheat Ale,12,0.045,18,American Pale Wheat Ale,1.0
+other,16,0.05,empty,other,1.0
+American Pale Ale (APA),16,0.06,empty,American Pale Ale (APA),1.0
+other,16,0.055,empty,other,1.0
+other,16,0.045,empty,other,1.0
+other,16,0.057,empty,other,1.0
+American Brown Ale,12,0.07,empty,American Brown Ale,1.0
+other,16,0.05,empty,other,1.0
+other,12,0.052,empty,other,1.0
+other,12,0.05,empty,other,1.0
+American IPA,12,0.062,empty,American IPA,1.0
+American IPA,12,0.043,60,American IPA,1.0
+American IPA,12,0.062,80,American IPA,1.0
+other,16,0.054,48,other,1.0
+American Double / Imperial IPA,16,0.085,empty,American Double / Imperial IPA,1.0
+American Pale Ale (APA),12,0.055,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.05,32,American Pale Ale (APA),1.0
+American IPA,12,0.067,70,American IPA,1.0
+American Pale Ale (APA),12,0.063,55,American Pale Ale (APA),1.0
+other,16,0.07,58,other,1.0
+other,16,0.05,20,other,1.0
+American Amber / Red Ale,16,0.075,53,American Amber / Red Ale,1.0
+American Amber / Red Ale,16,0.075,53,American Amber / Red Ale,1.0
+other,16,0.05,empty,other,1.0
+American Double / Imperial IPA,12,0.081,empty,American Double / Imperial IPA,1.0
+American Porter,16,0.055,30,American Porter,1.0
+other,12,0.055,45,other,1.0
+other,12,0.048,20,other,1.0
+American Amber / Red Ale,16,0.08,72,American Amber / Red Ale,1.0
+American Pale Ale (APA),16,0.055,empty,American Pale Ale (APA),1.0
+American IPA,16,0.075,empty,American IPA,1.0
+American Blonde Ale,16,0.05,27,American Blonde Ale,1.0
+American Porter,12,0.04,empty,American Porter,1.0
+American IPA,16,0.045,empty,American IPA,1.0
+American IPA,16,0.067,empty,American IPA,1.0
+American Pale Ale (APA),16,0.058,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),16,0.055,empty,American Pale Ale (APA),1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Pale Wheat Ale,12,0.047,19,American Pale Wheat Ale,1.0
+other,12,0.085,50,other,1.0
+American IPA,12,0.047,42,American IPA,1.0
+American IPA,12,0.076,73,American IPA,1.0
+American IPA,16,0.06,empty,American IPA,1.0
+other,12,0.04,empty,other,1.0
+other,12,0.042,9,other,1.0
+American IPA,12,0.067,47,American IPA,1.0
+American Pale Ale (APA),12,0.057,36,American Pale Ale (APA),1.0
+other,12,0.07,70,other,1.0
+other,12,0.055,18,other,1.0
+American IPA,12,0.059,70,American IPA,1.0
+American Pale Ale (APA),12,0.065,45,American Pale Ale (APA),1.0
+other,12,0.053,32,other,1.0
+other,12,0.07,24,other,1.0
+other,12,0.052,42,other,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+American IPA,12,0.072,50,American IPA,1.0
+American Blonde Ale,12,0.049,15,American Blonde Ale,1.0
+American Amber / Red Ale,12,0.05,26,American Amber / Red Ale,1.0
+Saison / Farmhouse Ale,12,0.058,35,Saison / Farmhouse Ale,1.0
+American IPA,16,0.074,74,American IPA,1.0
+other,16,0.046,15,other,1.0
+American IPA,16,0.068,65,American IPA,1.0
+other,16,0.05,empty,other,1.0
+American Porter,16,0.07,11,American Porter,1.0
+American Double / Imperial IPA,12,0.093,103,American Double / Imperial IPA,1.0
+other,12,0.06,54,other,1.0
+American Brown Ale,12,0.058,36,American Brown Ale,1.0
+American Pale Ale (APA),16,0.054,30,American Pale Ale (APA),1.0
+American Pale Wheat Ale,12,0.042,18,American Pale Wheat Ale,1.0
+American Pale Wheat Ale,12,0.042,20,American Pale Wheat Ale,1.0
+American Blonde Ale,16,0.053,22,American Blonde Ale,1.0
+other,16,0.057,18,other,1.0
+other,16,0.057,27,other,1.0
+American Blonde Ale,16,0.053,22,American Blonde Ale,1.0
+American Porter,16,0.056,33,American Porter,1.0
+American Brown Ale,16,0.045,36,American Brown Ale,1.0
+other,16,0.057,18,other,1.0
+other,16,0.051,13,other,1.0
+other,16,0.08,66,other,1.0
+American Blonde Ale,16,0.053,22,American Blonde Ale,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+other,24,0.045,15,other,1.0
+American Blonde Ale,12,0.048,empty,American Blonde Ale,1.0
+other,16,0.054,30,other,1.0
+American Pale Ale (APA),16,0.053,48,American Pale Ale (APA),1.0
+other,16,0.09,99,other,1.0
+American IPA,16,0.07,70,American IPA,1.0
+American Pale Ale (APA),16,0.053,48,American Pale Ale (APA),1.0
+other,12,0.067,71,other,1.0
+American Pale Ale (APA),12,0.06,54,American Pale Ale (APA),1.0
+American Porter,16,0.06,34,American Porter,1.0
+American Pale Ale (APA),12,0.06,54,American Pale Ale (APA),1.0
+other,12,0.049,22,other,1.0
+American Pale Ale (APA),16,0.05,35,American Pale Ale (APA),1.0
+other,16,0.09,empty,other,1.0
+other,12,0.063,43,other,1.0
+American IPA,12,0.069,67,American IPA,1.0
+American IPA,16,0.07,empty,American IPA,1.0
+other,16,0.08,empty,other,1.0
+other,16,0.057,empty,other,1.0
+other,16,0.06,empty,other,1.0
+American Brown Ale,16,0.06,empty,American Brown Ale,1.0
+American Pale Ale (APA),16,0.052,empty,American Pale Ale (APA),1.0
+American IPA,12,0.07,40,American IPA,1.0
+other,12,0.046,17,other,1.0
+other,12,0.048,empty,other,1.0
+other,12,0.05,28,other,1.0
+American IPA,12,0.059,42,American IPA,1.0
+other,12,0.059,20,other,1.0
+other,12,0.055,30,other,1.0
+other,12,0.05,28,other,1.0
+American Brown Ale,12,0.064,empty,American Brown Ale,1.0
+other,16,0.076,65,other,1.0
+American IPA,12,0.072,45,American IPA,1.0
+other,12,0.06,30,other,1.0
+other,12,0.06,empty,other,1.0
+other,12,0.063,21,other,1.0
+American Pale Ale (APA),12,0.07,68,American Pale Ale (APA),1.0
+other,0.045,32,362,other,1.0
+other,16,0.055,34,other,1.0
+other,16,0.042,empty,other,1.0
+Saison / Farmhouse Ale,12,0.042,25,Saison / Farmhouse Ale,1.0
+American Blonde Ale,12,0.049,20,American Blonde Ale,1.0
+American IPA,12,0.065,90,American IPA,1.0
+other,12,0.051,40,other,1.0
+other,16,0.068,empty,other,1.0
+American Pale Wheat Ale,16,0.039,20,American Pale Wheat Ale,1.0
+American Pale Wheat Ale,16,0.039,20,American Pale Wheat Ale,1.0
+American Pale Wheat Ale,16,0.039,20,American Pale Wheat Ale,1.0
+other,16,0.058,35,other,1.0
+other,16,0.06,60,other,1.0
+other,16,0.051,32,other,1.0
+other,12,0.051,17,other,1.0
+other,12,0.055,empty,other,1.0
+American Pale Wheat Ale,12,0.046,27,American Pale Wheat Ale,1.0
+American Amber / Red Ale,12,0.048,32,American Amber / Red Ale,1.0
+American IPA,12,0.068,55,American IPA,1.0
+American IPA,16,empty,empty,American IPA,1.0
+other,16,0.052,18,other,1.0
+other,12,0.048,15,other,1.0
+other,16,0.072,80,other,1.0
+American IPA,12,0.065,empty,American IPA,1.0
+American Blonde Ale,12,0.06,empty,American Blonde Ale,1.0
+American IPA,12,0.06,empty,American IPA,1.0
+other,12,0.05,15,other,1.0
+other,12,0.052,15,other,1.0
+American IPA,12,0.071,empty,American IPA,1.0
+other,12,0.055,25,other,1.0
+Saison / Farmhouse Ale,12,0.066,20,Saison / Farmhouse Ale,1.0
+American Double / Imperial IPA,12,0.095,85,American Double / Imperial IPA,1.0
+other,12,0.049,45,other,1.0
+other,12,0.055,23,other,1.0
+other,12,0.058,empty,other,1.0
+American Blonde Ale,12,0.05,15,American Blonde Ale,1.0
+other,12,0.058,empty,other,1.0
+American IPA,16,0.065,65,American IPA,1.0
+American Pale Ale (APA),16,0.055,50,American Pale Ale (APA),1.0
+other,16,0.065,11,other,1.0
+American Brown Ale,12,empty,empty,American Brown Ale,1.0
+other,12,0.055,empty,other,1.0
+American IPA,12,0.06,70,American IPA,1.0
+other,12,0.057,10,other,1.0
+American Blonde Ale,12,0.049,empty,American Blonde Ale,1.0
+other,24,0.046,18,other,1.0
+other,16,0.046,18,other,1.0
+other,12,0.046,18,other,1.0
+other,12,0.046,18,other,1.0
+other,12,0.04,9,other,1.0
+other,16,0.08,empty,other,1.0
+American IPA,16,0.072,100,American IPA,1.0
+other,12,0.048,9,other,1.0
+American IPA,12,0.064,66,American IPA,1.0
+other,12,0.051,empty,other,1.0
+American Amber / Red Ale,12,0.05,empty,American Amber / Red Ale,1.0
+other,12,0.057,empty,other,1.0
+American Amber / Red Ale,12,0.057,42,American Amber / Red Ale,1.0
+American IPA,12,0.065,75,American IPA,1.0
+other,16,0.075,empty,other,1.0
+American Amber / Red Ale,12,0.046,30,American Amber / Red Ale,1.0
+other,12,0.04,8,other,1.0
+other,16,0.048,20,other,1.0
+other,16,0.062,empty,other,1.0
+American Pale Ale (APA),16,0.052,empty,American Pale Ale (APA),1.0
+other,12,0.051,31,other,1.0
+other,12,0.053,20,other,1.0
+American Amber / Red Ale,12,0.051,32,American Amber / Red Ale,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+American Brown Ale,12,0.055,empty,American Brown Ale,1.0
+American Brown Ale,12,0.07,32,American Brown Ale,1.0
+other,16,0.051,20,other,1.0
+American IPA,12,0.065,empty,American IPA,1.0
+other,12,0.067,empty,other,1.0
+American Pale Wheat Ale,12,0.05,18,American Pale Wheat Ale,1.0
+other,12,0.06,14,other,1.0
+American Brown Ale,12,0.095,49,American Brown Ale,1.0
+other,12,0.047,empty,other,1.0
+American IPA,16,0.072,empty,American IPA,1.0
+American Pale Ale (APA),16,0.05,empty,American Pale Ale (APA),1.0
+other,16,0.099,empty,other,1.0
+American Double / Imperial IPA,12,0.08,empty,American Double / Imperial IPA,1.0
+other,16,0.05,empty,other,1.0
+other,12,0.065,empty,other,1.0
+other,12,0.042,empty,other,1.0
+other,12,0.051,empty,other,1.0
+other,12,0.045,empty,other,1.0
+other,12,0.048,empty,other,1.0
+American IPA,12,0.06,empty,American IPA,1.0
+other,12,0.055,empty,other,1.0
+other,16,0.055,empty,other,1.0
+Saison / Farmhouse Ale,12,0.05,empty,Saison / Farmhouse Ale,1.0
+other,12,0.07,empty,other,1.0
+other,12,0.082,empty,other,1.0
+American Amber / Red Ale,12,0.06,24,American Amber / Red Ale,1.0
+other,12,0.05,12,other,1.0
+other,12,0.045,18,other,1.0
+American IPA,12,0.062,65,American IPA,1.0
+American IPA,19.2,0.072,75,American IPA,1.0
+American Blonde Ale,12,0.042,22,American Blonde Ale,1.0
+American Amber / Red Ale,12,0.052,23,American Amber / Red Ale,1.0
+other,12,0.053,11,other,1.0
+American IPA,12,0.063,61,American IPA,1.0
+American IPA,12,0.063,61,American IPA,1.0
+American IPA,12,0.057,70,American IPA,1.0
+American Double / Imperial IPA,16,0.08,100,American Double / Imperial IPA,1.0
+American IPA,16,0.075,85,American IPA,1.0
+other,16,0.063,30,other,1.0
+other,16,0.058,28,other,1.0
+American IPA,24,0.08,empty,American IPA,1.0
+American IPA,24,0.075,empty,American IPA,1.0
+other,24,0.075,empty,other,1.0
+Saison / Farmhouse Ale,24,0.065,empty,Saison / Farmhouse Ale,1.0
+other,24,0.043,8,other,1.0
+American IPA,24,0.075,empty,American IPA,1.0
+American Pale Ale (APA),16,empty,empty,American Pale Ale (APA),1.0
+American Amber / Red Ale,16,0.051,24,American Amber / Red Ale,1.0
+American IPA,16,0.075,51,American IPA,1.0
+American Amber / Red Ale,16,0.051,24,American Amber / Red Ale,1.0
+other,16,0.054,empty,other,1.0
+other,12,0.055,empty,other,1.0
+other,24,0.05,empty,other,1.0
+other,12,0.055,empty,other,1.0
+other,12,0.05,empty,other,1.0
+other,32,0.05,empty,other,1.0
+other,16,0.04,empty,other,1.0
+American Pale Ale (APA),24,0.056,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.042,empty,American Pale Ale (APA),1.0
+American IPA,16,0.068,75,American IPA,1.0
+American Pale Wheat Ale,16,0.047,46,American Pale Wheat Ale,1.0
+American Pale Ale (APA),16,0.058,empty,American Pale Ale (APA),1.0
+other,12,0.056,18,other,1.0
+other,12,0.05,35,other,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+other,12,0.085,empty,other,1.0
+other,12,0.042,empty,other,1.0
+American Blonde Ale,12,0.053,10,American Blonde Ale,1.0
+other,16,0.053,30,other,1.0
+other,16,0.086,35,other,1.0
+other,16,0.05,22,other,1.0
+American Porter,16,0.07,22,American Porter,1.0
+other,16,0.065,32,other,1.0
+American Double / Imperial IPA,16,0.085,86,American Double / Imperial IPA,1.0
+American Blonde Ale,16,0.053,empty,American Blonde Ale,1.0
+American IPA,12,0.045,40,American IPA,1.0
+other,12,0.05,29,other,1.0
+other,12,0.055,empty,other,1.0
+American IPA,16,0.065,70,American IPA,1.0
+American IPA,12,0.065,70,American IPA,1.0
+other,12,0.034,6,other,1.0
+American IPA,12,0.062,empty,American IPA,1.0
+American IPA,12,0.062,empty,American IPA,1.0
+American Pale Ale (APA),12,0.05,empty,American Pale Ale (APA),1.0
+American Double / Imperial IPA,16,0.088,empty,American Double / Imperial IPA,1.0
+American Blonde Ale,12,0.049,empty,American Blonde Ale,1.0
+American IPA,12,0.072,empty,American IPA,1.0
+other,12,0.054,empty,other,1.0
+American Amber / Red Ale,16,0.055,empty,American Amber / Red Ale,1.0
+American Pale Ale (APA),16,0.051,31,American Pale Ale (APA),1.0
+American IPA,16,0.072,80,American IPA,1.0
+other,12,0.061,empty,other,1.0
+other,12,0.045,empty,other,1.0
+other,16,0.048,19,other,1.0
+other,16,0.06,38,other,1.0
+other,16,0.056,47,other,1.0
+other,12,0.045,empty,other,1.0
+American Pale Wheat Ale,12,0.045,empty,American Pale Wheat Ale,1.0
+other,12,0.04,empty,other,1.0
+American Amber / Red Ale,12,0.054,24,American Amber / Red Ale,1.0
+American IPA,12,0.067,70,American IPA,1.0
+other,16,0.045,empty,other,1.0
+other,12,0.087,29,other,1.0
+American Porter,12,0.054,36,American Porter,1.0
+other,16,0.095,19,other,1.0
+Saison / Farmhouse Ale,16,0.06,29,Saison / Farmhouse Ale,1.0
+American Pale Ale (APA),16,0.05,45,American Pale Ale (APA),1.0
+other,16,0.057,26,other,1.0
+other,16,0.06,empty,other,1.0
+other,16,0.068,empty,other,1.0
+American Pale Wheat Ale,16,0.045,empty,American Pale Wheat Ale,1.0
+American Blonde Ale,16,0.065,empty,American Blonde Ale,1.0
+American IPA,16,0.075,empty,American IPA,1.0
+American Pale Ale (APA),16,0.055,empty,American Pale Ale (APA),1.0
+American Pale Wheat Ale,16,0.048,empty,American Pale Wheat Ale,1.0
+other,16,0.055,empty,other,1.0
+other,16,0.041,empty,other,1.0
+American Pale Ale (APA),19.2,0.052,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.065,65,American Pale Ale (APA),1.0
+American Double / Imperial IPA,12,0.087,85,American Double / Imperial IPA,1.0
+American Double / Imperial IPA,16,0.087,85,American Double / Imperial IPA,1.0
+other,16,0.09,empty,other,1.0
+American Double / Imperial IPA,12,0.09,60,American Double / Imperial IPA,1.0
+other,12,0.099,98,other,1.0
+other,12,0.053,35,other,1.0
+other,12,0.08,35,other,1.0
+American Double / Imperial IPA,12,0.092,85,American Double / Imperial IPA,1.0
+other,12,0.095,98,other,1.0
+American Pale Ale (APA),12,0.065,65,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.065,65,American Pale Ale (APA),1.0
+American Brown Ale,12,0.052,empty,American Brown Ale,1.0
+other,12,0.08,35,other,1.0
+other,12,0.055,45,other,1.0
+American Pale Ale (APA),12,0.055,55,American Pale Ale (APA),1.0
+American Pale Ale (APA),16,0.053,48,American Pale Ale (APA),1.0
+other,16,0.045,22,other,1.0
+other,12,0.05,empty,other,1.0
+other,12,0.046,empty,other,1.0
+American Pale Wheat Ale,12,0.05,61,American Pale Wheat Ale,1.0
+other,12,0.05,17,other,1.0
+American IPA,12,0.05,35,American IPA,1.0
+American Pale Wheat Ale,12,0.047,empty,American Pale Wheat Ale,1.0
+other,16,0.041,12,other,1.0
+American Pale Ale (APA),16,0.056,empty,American Pale Ale (APA),1.0
+American Amber / Red Ale,16,0.073,empty,American Amber / Red Ale,1.0
+other,16,0.06,24,other,1.0
+American Porter,16,0.055,25,American Porter,1.0
+other,16,0.045,18,other,1.0
+American Amber / Red Ale,16,0.055,20,American Amber / Red Ale,1.0
+American IPA,16,0.07,70,American IPA,1.0
+American IPA,12,0.069,51,American IPA,1.0
+American Amber / Red Ale,16,0.049,empty,American Amber / Red Ale,1.0
+American IPA,16,0.068,empty,American IPA,1.0
+other,12,0.099,empty,other,1.0
+American IPA,12,empty,empty,American IPA,1.0
+American Amber / Red Ale,12,empty,empty,American Amber / Red Ale,1.0
+American Pale Wheat Ale,12,0.059,14,American Pale Wheat Ale,1.0
+other,12,0.058,21,other,1.0
+American Pale Ale (APA),12,0.057,68,American Pale Ale (APA),1.0
+other,12,0.045,35,other,1.0
+American Porter,12,0.055,30,American Porter,1.0
+American Blonde Ale,12,0.051,21,American Blonde Ale,1.0
+other,12,0.059,empty,other,1.0
+American Blonde Ale,12,0.06,50,American Blonde Ale,1.0
+American IPA,16,0.055,45,American IPA,1.0
+American Porter,16,0.047,25,American Porter,1.0
+American IPA,16,0.065,44,American IPA,1.0
+American IPA,12,0.065,44,American IPA,1.0
+other,16,0.08,empty,other,1.0
+other,16,0.08,empty,other,1.0
+American IPA,16,0.07,100,American IPA,1.0
+other,16,0.064,empty,other,1.0
+American Porter,16,empty,empty,American Porter,1.0
+American Blonde Ale,16,0.05,empty,American Blonde Ale,1.0
+other,16,0.046,empty,other,1.0
+American Pale Ale (APA),16,0.056,empty,American Pale Ale (APA),1.0
+American Blonde Ale,12,empty,empty,American Blonde Ale,1.0
+American Porter,12,0.068,28,American Porter,1.0
+American IPA,12,0.065,70,American IPA,1.0
+American Pale Ale (APA),12,0.055,42,American Pale Ale (APA),1.0
+American Amber / Red Ale,12,0.06,60,American Amber / Red Ale,1.0
+American Porter,12,0.058,35,American Porter,1.0
+American IPA,12,0.072,75,American IPA,1.0
+other,16,0.038,empty,other,1.0
+other,16,0.05,empty,other,1.0
+American IPA,16,0.05,55,American IPA,1.0
+other,12,0.062,empty,other,1.0
+other,12,0.08,empty,other,1.0
+other,12,0.051,empty,other,1.0
+other,12,0.061,empty,other,1.0
+other,12,0.055,empty,other,1.0
+other,16,0.055,empty,other,1.0
+American Amber / Red Ale,16,0.059,empty,American Amber / Red Ale,1.0
+American IPA,16,0.07,80,American IPA,1.0
+other,16,0.08,empty,other,1.0
+other,12,0.099,empty,other,1.0
+other,12,0.073,55,other,1.0
+other,16,0.073,55,other,1.0
+American Amber / Red Ale,16,0.056,35,American Amber / Red Ale,1.0
+other,12,0.05,15,other,1.0
+American Pale Ale (APA),12,0.052,40,American Pale Ale (APA),1.0
+other,16,0.095,25,other,1.0
+other,12,0.055,empty,other,1.0
+American Blonde Ale,12,0.05,15,American Blonde Ale,1.0
+American Pale Wheat Ale,12,0.06,empty,American Pale Wheat Ale,1.0
+other,12,0.065,empty,other,1.0
+American Amber / Red Ale,12,0.055,20,American Amber / Red Ale,1.0
+other,12,0.081,empty,other,1.0
+American Pale Ale (APA),12,0.055,45,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.055,45,American Pale Ale (APA),1.0
+American Brown Ale,12,0.054,empty,American Brown Ale,1.0
+Saison / Farmhouse Ale,12,0.055,30,Saison / Farmhouse Ale,1.0
+other,12,0.071,95,other,1.0
+other,12,empty,empty,other,1.0
+other,12,0.08,empty,other,1.0
+other,12,0.055,empty,other,1.0
+American Blonde Ale,16,0.05,11,American Blonde Ale,1.0
+other,12,0.065,empty,other,1.0
+other,12,0.065,empty,other,1.0
+other,12,0.065,empty,other,1.0
+American Pale Wheat Ale,12,0.05,45,American Pale Wheat Ale,1.0
+American IPA,12,0.045,30,American IPA,1.0
+other,12,0.041,16,other,1.0
+other,12,0.045,17,other,1.0
+American IPA,16,0.07,105,American IPA,1.0
+American Porter,16,0.07,55,American Porter,1.0
+American Pale Ale (APA),16,0.06,53,American Pale Ale (APA),1.0
+American IPA,16,0.07,68,American IPA,1.0
+other,12,0.05,empty,other,1.0
+American IPA,12,0.072,65,American IPA,1.0
+other,12,0.06,empty,other,1.0
+other,12,0.05,28,other,1.0
+American Pale Ale (APA),12,0.056,37,American Pale Ale (APA),1.0
+American Brown Ale,12,0.042,empty,American Brown Ale,1.0
+American Amber / Red Ale,12,0.06,empty,American Amber / Red Ale,1.0
+other,16,0.032,7,other,1.0
+other,16,0.054,42,other,1.0
+other,16,0.052,34,other,1.0
+American Brown Ale,16,0.059,47,American Brown Ale,1.0
+American Pale Wheat Ale,16,0.052,11,American Pale Wheat Ale,1.0
+Saison / Farmhouse Ale,16,0.049,35,Saison / Farmhouse Ale,1.0
+American Double / Imperial IPA,12,0.091,103,American Double / Imperial IPA,1.0
+other,16,0.054,42,other,1.0
+other,16,0.063,57,other,1.0
+American IPA,16,0.064,62,American IPA,1.0
+other,12,0.074,empty,other,1.0
+other,12,0.08,empty,other,1.0
+other,12,empty,empty,other,1.0
+other,12,0.042,18,other,1.0
+American Blonde Ale,12,0.053,empty,American Blonde Ale,1.0
+other,12,0.057,58,other,1.0
+other,24,0.082,empty,other,1.0
+American IPA,12,0.062,empty,American IPA,1.0
+American Double / Imperial IPA,12,0.084,90,American Double / Imperial IPA,1.0
+other,12,0.058,25,other,1.0
+American IPA,12,0.07,113,American IPA,1.0
+other,12,0.053,21,other,1.0
+other,12,0.056,11,other,1.0
+other,12,0.049,44,other,1.0
+American Pale Ale (APA),12,0.051,40,American Pale Ale (APA),1.0
+American IPA,12,0.07,88,American IPA,1.0
+American Amber / Red Ale,12,0.058,35,American Amber / Red Ale,1.0
+Saison / Farmhouse Ale,12,0.062,33,Saison / Farmhouse Ale,1.0
+other,12,0.05,empty,other,1.0
+American IPA,12,0.068,60,American IPA,1.0
+other,12,0.05,empty,other,1.0
+American Double / Imperial IPA,12,0.092,empty,American Double / Imperial IPA,1.0
+Saison / Farmhouse Ale,16,0.08,empty,Saison / Farmhouse Ale,1.0
+American IPA,16,0.055,65,American IPA,1.0
+other,12,0.053,45,other,1.0
+Saison / Farmhouse Ale,12,0.055,empty,Saison / Farmhouse Ale,1.0
+other,12,0.069,23,other,1.0
+other,12,0.072,40,other,1.0
+American Double / Imperial IPA,12,0.099,100,American Double / Imperial IPA,1.0
+Saison / Farmhouse Ale,12,0.055,empty,Saison / Farmhouse Ale,1.0
+American Pale Ale (APA),16,0.065,45,American Pale Ale (APA),1.0
+American Blonde Ale,12,0.05,20,American Blonde Ale,1.0
+American Porter,16,0.082,empty,American Porter,1.0
+American Pale Ale (APA),16,0.073,empty,American Pale Ale (APA),1.0
+American IPA,12,0.062,empty,American IPA,1.0
+American Pale Ale (APA),12,0.06,empty,American Pale Ale (APA),1.0
+other,12,0.05,22,other,1.0
+other,16,0.052,empty,other,1.0
+other,12,0.047,9,other,1.0
+American Pale Ale (APA),12,0.054,33,American Pale Ale (APA),1.0
+other,12,0.047,9,other,1.0
+American IPA,12,0.063,64,American IPA,1.0
+other,16,0.047,9,other,1.0
+other,12,0.062,empty,other,1.0
+American Pale Wheat Ale,16,0.052,7,American Pale Wheat Ale,1.0
+American Blonde Ale,12,0.035,empty,American Blonde Ale,1.0
+American Brown Ale,12,0.054,32,American Brown Ale,1.0
+American Pale Wheat Ale,12,0.05,7,American Pale Wheat Ale,1.0
+other,12,0.047,14,other,1.0
+other,12,0.051,25,other,1.0
+other,12,0.041,8,other,1.0
+other,12,0.053,40,other,1.0
+American Double / Imperial IPA,16,0.083,100,American Double / Imperial IPA,1.0
+other,16,0.052,29,other,1.0
+other,16,0.099,36,other,1.0
+other,16,0.09,30,other,1.0
+other,16,0.053,23,other,1.0
+American IPA,16,0.064,75,American IPA,1.0
+other,16,0.054,empty,other,1.0
+other,16,0.09,30,other,1.0
+American IPA,16,0.075,77,American IPA,1.0
+other,16,0.055,23,other,1.0
+other,16,0.054,23,other,1.0
+other,16,0.053,20,other,1.0
+other,12,0.045,empty,other,1.0
+American IPA,12,0.07,empty,American IPA,1.0
+other,16,0.057,empty,other,1.0
+other,16,0.04,37,other,1.0
+American Brown Ale,16,0.051,45,American Brown Ale,1.0
+American Double / Imperial IPA,16,0.097,120,American Double / Imperial IPA,1.0
+Saison / Farmhouse Ale,16,0.067,33,Saison / Farmhouse Ale,1.0
+other,12,0.05,10,other,1.0
+other,12,0.059,18,other,1.0
+other,12,0.055,35,other,1.0
+other,12,0.057,empty,other,1.0
+American IPA,12,0.064,empty,American IPA,1.0
+other,24,0.049,28,other,1.0
+Saison / Farmhouse Ale,16,0.048,20,Saison / Farmhouse Ale,1.0
+Saison / Farmhouse Ale,16,0.056,20,Saison / Farmhouse Ale,1.0
+American IPA,16,0.068,110,American IPA,1.0
+American Brown Ale,16,0.044,12,American Brown Ale,1.0
+other,16,0.072,93,other,1.0
+American Pale Wheat Ale,16,0.05,20,American Pale Wheat Ale,1.0
+other,16,0.085,empty,other,1.0
+other,16,0.05,16,other,1.0
+American Double / Imperial IPA,16,0.072,93,American Double / Imperial IPA,1.0
+American Brown Ale,16,0.044,22,American Brown Ale,1.0
+American IPA,16,0.063,60,American IPA,1.0
+American IPA,16,0.068,empty,American IPA,1.0
+other,16,0.055,empty,other,1.0
+American IPA,16,0.07,80,American IPA,1.0
+American IPA,16,0.07,empty,American IPA,1.0
+other,12,0.08,22,other,1.0
+American Pale Ale (APA),12,0.055,empty,American Pale Ale (APA),1.0
+other,12,0.04,empty,other,1.0
+other,12,0.066,empty,other,1.0
+American Double / Imperial IPA,16,0.096,empty,American Double / Imperial IPA,1.0
+American Double / Imperial IPA,16,0.08,120,American Double / Imperial IPA,1.0
+other,12,0.048,16,other,1.0
+other,12,0.07,empty,other,1.0
+American Pale Ale (APA),16,0.052,16,American Pale Ale (APA),1.0
+other,16,0.055,empty,other,1.0
+American Pale Ale (APA),16,0.052,empty,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.052,empty,American Pale Ale (APA),1.0
+other,12,0.041,empty,other,1.0
+American Brown Ale,12,0.049,empty,American Brown Ale,1.0
+American Porter,12,0.062,40,American Porter,1.0
+American Pale Wheat Ale,16,0.055,64,American Pale Wheat Ale,1.0
+other,16,0.055,31,other,1.0
+other,16,0.053,27,other,1.0
+American IPA,12,0.065,empty,American IPA,1.0
+other,12,empty,empty,other,1.0
+American Porter,16,0.058,20,American Porter,1.0
+other,16,0.052,12,other,1.0
+other,16,0.055,empty,other,1.0
+American IPA,16,0.058,36,American IPA,1.0
+other,16,0.051,22,other,1.0
+American IPA,12,0.073,87,American IPA,1.0
+other,12,0.055,33,other,1.0
+American IPA,16,0.068,empty,American IPA,1.0
+American Amber / Red Ale,16,0.075,93,American Amber / Red Ale,1.0
+other,12,0.045,45,other,1.0
+American IPA,16,0.062,65,American IPA,1.0
+American IPA,12,0.075,63,American IPA,1.0
+American Brown Ale,12,0.054,20,American Brown Ale,1.0
+American IPA,12,0.048,48,American IPA,1.0
+other,12,0.045,empty,other,1.0
+other,16,0.05,empty,other,1.0
+Saison / Farmhouse Ale,12,0.048,empty,Saison / Farmhouse Ale,1.0
+other,12,0.04,22,other,1.0
+American Blonde Ale,12,0.04,17,American Blonde Ale,1.0
+American Pale Ale (APA),12,0.04,34,American Pale Ale (APA),1.0
+American Pale Ale (APA),12,0.04,29,American Pale Ale (APA),1.0
+American IPA,16,0.06,75,American IPA,1.0
+other,16,0.064,empty,other,1.0
+other,16,0.085,empty,other,1.0
+other,12,0.042,10,other,1.0
+American Pale Ale (APA),12,0.055,empty,American Pale Ale (APA),1.0
+other,12,0.06,empty,other,1.0
+other,16,0.045,15,other,1.0
+American IPA,16,0.06,empty,American IPA,1.0
+other,19.2,0.128,empty,other,1.0
+Saison / Farmhouse Ale,12,0.06,empty,Saison / Farmhouse Ale,1.0
+American Double / Imperial IPA,19.2,0.099,90,American Double / Imperial IPA,1.0
+other,16,0.077,empty,other,1.0
+other,12,0.048,22,other,1.0
+other,12,0.067,empty,other,1.0
+other,12,0.08,empty,other,1.0
+other,12,0.06,empty,other,1.0
+other,12,0.04,empty,other,1.0
+other,16,0.069,empty,other,1.0
+other,12,0.052,empty,other,1.0
+other,12,0.075,85,other,1.0
+American IPA,12,0.04,37,American IPA,1.0
+American IPA,12,0.06,55,American IPA,1.0
+other,12,0.045,10,other,1.0
+American Amber / Red Ale,12,0.047,empty,American Amber / Red Ale,1.0
+other,16,0.054,20,other,1.0
+other,12,0.04,5,other,1.0
+other,12,0.05,16,other,1.0
+other,12,0.057,22,other,1.0
+American IPA,12,0.058,55,American IPA,1.0
+other,12,0.08,empty,other,1.0
+American IPA,12,0.075,89,American IPA,1.0
+other,12,empty,empty,other,1.0
+other,12,0.055,empty,other,1.0
+American Double / Imperial IPA,12,0.082,100,American Double / Imperial IPA,1.0
+American Blonde Ale,12,0.052,27,American Blonde Ale,1.0
+American Pale Ale (APA),12,0.056,41,American Pale Ale (APA),1.0
+other,12,0.057,20,other,1.0
+American Pale Ale (APA),12,0.051,45,American Pale Ale (APA),1.0
+other,16,0.054,empty,other,1.0
+other,16,0.075,empty,other,1.0
+American Pale Ale (APA),16,0.072,empty,American Pale Ale (APA),1.0
+American Blonde Ale,16,0.05,empty,American Blonde Ale,1.0
+American IPA,16,0.074,83,American IPA,1.0
+American IPA,12,0.071,60,American IPA,1.0
+American Porter,12,0.052,empty,American Porter,1.0
+American IPA,12,0.048,38,American IPA,1.0
+Saison / Farmhouse Ale,12,0.059,empty,Saison / Farmhouse Ale,1.0
+American IPA,12,0.062,61,American IPA,1.0
+American IPA,12,0.059,135,American IPA,1.0
+other,12,0.05,empty,other,1.0
+American IPA,12,0.065,82,American IPA,1.0
+other,12,0.028,15,other,1.0
+American IPA,16,0.065,69,American IPA,1.0
+American Double / Imperial IPA,12,0.077,30,American Double / Imperial IPA,1.0
+other,12,0.042,empty,other,1.0
+American Pale Ale (APA),12,0.055,40,American Pale Ale (APA),1.0
+American Amber / Red Ale,12,0.052,empty,American Amber / Red Ale,1.0

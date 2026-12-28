@@ -1,0 +1,17 @@
+{
+  "dataset": "tax",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "downweightall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 0,
+  "n_downweighted": 899,
+  "n_acted": 899,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+beers,train_set,mixture,0.4,8,raha_baran,0.5067,900,794,0,0,794,1380,0.6406,,60.75,raha_baran,ok,,0,0.534,1,0,ms,0.1449,0.115,600,500,0,26.06,34.69
+beers,train_set,mixture,0.4,8,raha_baran,0.5117,900,794,0,0,794,1380,0.6406,,74.11,raha_baran,ok,,1,0.536,4,0,ms,0.1424,0.1167,600,500,0,26.06,48.05
+beers,train_set,mixture,0.4,8,raha_baran,0.5117,900,794,0,0,794,1380,0.6406,,48.09,raha_baran,ok,,2,0.528,0,0,ms,0.1472,0.1168,600,500,0,26.06,22.04

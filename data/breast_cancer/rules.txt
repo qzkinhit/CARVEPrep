@@ -1,0 +1,24 @@
+# These rules specify constraints and numeric attributes for the cell measurements.
+
+[HOLOCLEAN_DC]
+t1&t2&EQ(t1.class,t2.class)&LT(t1.Mitoses,t2.Mitoses)&GT(t1.Clump Thickness,t2.Clump Thickness)
+
+[UNICLEAN]
+Number("Clump Thickness")
+Number("Uniformity of Cell Size")
+Number("Uniformity of Cell Shape")
+Number("Marginal Adhesion")
+Number("Single Epithelial Cell Size")
+Number("Bare Nuclei")
+Number("Bland Chromatin")
+Number("Normal Nucleoli")
+Number("Mitoses")
+
+[HORIZON_FD]
+Uniformity of Cell Size => Uniformity of Cell Shape
+
+[MSE_ATTRIBUTES]
+Clump Thickness
+Uniformity of Cell Size
+Uniformity of Cell Shape
+Bare Nuclei

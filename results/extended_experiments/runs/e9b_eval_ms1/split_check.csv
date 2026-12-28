@@ -1,0 +1,7 @@
+dataset,rho,seed,n_train,n_ref,n_test,clean_table_matches_split,nofix_rows
+adult,0.4,1,900,500,600,,
+beers,0.4,0,900,500,600,,
+breast_cancer,0.4,0,294,195,210,,
+flights,0.4,1,900,500,600,,
+hospitals,0.4,0,420,280,300,,
+tax,0.4,0,900,500,600,,

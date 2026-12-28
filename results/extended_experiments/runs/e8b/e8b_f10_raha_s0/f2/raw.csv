@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+tep/fault10,train_set,mixture,0.4,0,raha_baran,0.9,402,402,0,0,402,7038,0.9945,,1049.79,raha_baran,ok,,0,0.806,0,0,e8b,0.5,0.4737,290,268,0,1021.26,28.52
+tep/fault10,train_set,mixture,0.4,0,raha_baran,0.9,402,402,0,0,402,7038,0.9945,,1054.24,raha_baran,ok,,1,0.806,1,0,e8b,0.5,0.4737,290,268,0,1021.26,32.98
+tep/fault10,train_set,mixture,0.4,0,raha_baran,0.9,402,402,0,0,402,7038,0.9945,,1048.54,raha_baran,ok,,2,0.806,0,0,e8b,0.5,0.4737,290,268,0,1021.26,27.28

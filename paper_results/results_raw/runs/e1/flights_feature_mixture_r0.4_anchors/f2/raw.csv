@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+flights,train_set,feature_mixture,0.4,1,nofix,0.8733,900,0,0,0,0,0,0.0,,25.87,,ok,,0,0.874,1,0,anchors
+flights,train_set,feature_mixture,0.4,1,nofix,0.9,900,0,0,0,0,0,0.0,,57.61,,ok,,1,0.902,7,0,anchors
+flights,train_set,feature_mixture,0.4,1,nofix,0.8533,900,0,0,0,0,0,0.0,,20.63,,ok,,2,0.85,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,clean,1.0,900,899,0,0,899,3120,0.0,,20.49,,ok,,0,1.0,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,clean,1.0,900,899,0,0,899,3120,0.0,,29.98,,ok,,1,1.0,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,clean,1.0,900,899,0,0,899,3120,0.0,,28.39,,ok,,2,1.0,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,deleteall,0.425,900,0,875,0,875,0,0.0,,50.21,,ok,,0,0.426,5,0,anchors
+flights,train_set,feature_mixture,0.4,1,deleteall,0.425,900,0,875,0,875,0,0.0,,42.21,,ok,,1,0.424,3,0,anchors
+flights,train_set,feature_mixture,0.4,1,deleteall,0.4267,900,0,875,0,875,0,0.0,,25.92,,ok,,2,0.416,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,repairall,0.85,900,205,0,0,205,261,0.0,,39.8,,ok,,0,0.862,1,0,anchors
+flights,train_set,feature_mixture,0.4,1,repairall,0.9167,900,205,0,0,205,261,0.0,,75.07,,ok,,1,0.904,9,0,anchors
+flights,train_set,feature_mixture,0.4,1,repairall,0.8483,900,205,0,0,205,261,0.0,,72.05,,ok,,2,0.88,7,0,anchors
+flights,train_set,feature_mixture,0.4,1,downweightall,0.7633,900,0,0,875,875,0,0.0,,27.24,,ok,,0,0.774,0,0,anchors
+flights,train_set,feature_mixture,0.4,1,downweightall,0.8283,900,0,0,875,875,0,0.0,,32.51,,ok,,1,0.832,1,0,anchors
+flights,train_set,feature_mixture,0.4,1,downweightall,0.7783,900,0,0,875,875,0,0.0,,25.42,,ok,,2,0.782,0,0,anchors

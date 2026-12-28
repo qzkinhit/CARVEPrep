@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+adult,train_set,feature_mixture,0.4,1,nofix,0.795,900,0,0,0,0,0,0.0,,72.52,,ok,,0,0.83,4,0,anchors
+adult,train_set,feature_mixture,0.4,1,nofix,0.8,900,0,0,0,0,0,0.0,,59.19,,ok,,1,0.834,6,0,anchors
+adult,train_set,feature_mixture,0.4,1,nofix,0.815,900,0,0,0,0,0,0.0,,27.56,,ok,,2,0.838,1,0,anchors
+adult,train_set,feature_mixture,0.4,1,clean,0.8483,900,900,0,0,900,7055,0.0,,31.24,,ok,,0,0.87,1,0,anchors
+adult,train_set,feature_mixture,0.4,1,clean,0.8483,900,900,0,0,900,7055,0.0,,70.2,,ok,,1,0.876,4,0,anchors
+adult,train_set,feature_mixture,0.4,1,clean,0.8517,900,900,0,0,900,7055,0.0,,37.51,,ok,,2,0.87,1,0,anchors
+adult,train_set,feature_mixture,0.4,1,deleteall,0.7433,900,0,900,0,900,0,0.0,,1.91,,degenerate,0 records left for the training-set consumer,0,,,0,anchors
+adult,train_set,feature_mixture,0.4,1,deleteall,0.7433,900,0,900,0,900,0,0.0,,1.91,,degenerate,0 records left for the training-set consumer,1,,,0,anchors
+adult,train_set,feature_mixture,0.4,1,deleteall,0.7433,900,0,900,0,900,0,0.0,,1.91,,degenerate,0 records left for the training-set consumer,2,,,0,anchors
+adult,train_set,feature_mixture,0.4,1,repairall,0.8383,900,355,0,0,355,419,0.0907,,73.76,,ok,,0,0.856,7,0,anchors
+adult,train_set,feature_mixture,0.4,1,repairall,0.8167,900,355,0,0,355,419,0.0907,,26.39,,ok,,1,0.832,0,0,anchors
+adult,train_set,feature_mixture,0.4,1,repairall,0.805,900,355,0,0,355,419,0.0907,,30.69,,ok,,2,0.834,1,0,anchors
+adult,train_set,feature_mixture,0.4,1,downweightall,0.78,900,0,0,900,900,0,0.0,,36.44,,ok,,0,0.796,3,0,anchors
+adult,train_set,feature_mixture,0.4,1,downweightall,0.79,900,0,0,900,900,0,0.0,,37.86,,ok,,1,0.822,1,0,anchors
+adult,train_set,feature_mixture,0.4,1,downweightall,0.8117,900,0,0,900,900,0,0.0,,32.26,,ok,,2,0.82,0,0,anchors

@@ -1,0 +1,8745 @@
+{
+  "dirty": {
+    "columns": [
+      "src",
+      "flight",
+      "sched_dep_time",
+      "act_dep_time",
+      "sched_arr_time",
+      "act_arr_time",
+      "arrival_delay_bucket"
+    ],
+    "data": [
+      [
+        "aa",
+        "",
+        "07:10 AM",
+        "",
+        "",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "aa",
+        "dAA-3979-CVG-ORD",
+        "7:3f AM",
+        "08:04 AM",
+        "08:00 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "aa",
+        "AA-2050-ORD-zMIA",
+        "10:40 AM",
+        "07:14 PM",
+        "02:45 M",
+        "",
+        "early"
+      ],
+      [
+        "ba",
+        "AA-3823-pLAX-DEN",
+        "",
+        "",
+        "",
+        "12:15 AM",
+        "early"
+      ],
+      [
+        "a",
+        "AA-3809-PHX-LAX",
+        "0v6:00 AM",
+        "06:10 AM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-518-MIA-JFK",
+        "06:40 AM",
+        "06:54 AM",
+        "09:25 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-204-LAX-MCO",
+        "11u:25 PM",
+        "11:25 PM",
+        "06n5 AM",
+        "06:55 MA",
+        "on_time"
+      ],
+      [
+        "jellofipght",
+        "UA-248-PHX-ORD",
+        "12:57 MP",
+        "",
+        "04d:57 PM",
+        "11:32 AM",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "07:15 PM",
+        "",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "helbloflight",
+        "UA-843-LAX-ORD",
+        "01:55 aM",
+        "",
+        "7:53 PM",
+        "07:58 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "hellozlight",
+        "UA-858-PjG-SFO",
+        "01:45 PM",
+        "01:32 PM",
+        "08:27 AM",
+        "0:802n AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-228-PHX-ORD",
+        "02:35 PM",
+        "",
+        "",
+        "11:06 AM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-2957-DFW-CVpG",
+        "07:55 AM",
+        "08:0 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "07:1 AM",
+        "07:39 A",
+        "",
+        "11:12 AM",
+        "late"
+      ],
+      [
+        "helloflight",
+        "",
+        "07:z10 AM",
+        "07:31 AM",
+        "",
+        "03:1 P4M",
+        "early"
+      ],
+      [
+        "boston",
+        "UA2-8u0-MCO-CLT",
+        "03:27 PM",
+        "",
+        "05:05 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-382-IADt-LAX",
+        "",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "bston",
+        "AA-x330-CVG-ORD",
+        "",
+        "",
+        "07:23 Ap",
+        "",
+        "early"
+      ],
+      [
+        "boston",
+        "",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "07:35 AM",
+        "",
+        "",
+        "09:14 AM",
+        "late"
+      ],
+      [
+        "boston",
+        "AA-3756-ORD-SLC",
+        "12:15 PM",
+        "12:41 PM",
+        "05:15 PdM",
+        "02:50 PM",
+        "late"
+      ],
+      [
+        "",
+        "CO-4888-IqAH-DAL",
+        "05t30 PM",
+        "",
+        "",
+        "06:40 PnM",
+        "late"
+      ],
+      [
+        "bston",
+        "AA-3063-SLC-LAX",
+        "80:20 PM",
+        "08:39 PM",
+        "09:0 PM",
+        "0g:20 PM",
+        "early"
+      ],
+      [
+        "bostocn",
+        "UA-62-IAH-oEWR",
+        "11:25 PM",
+        "0v2:48 PM",
+        "",
+        "07:10 PM",
+        "early"
+      ],
+      [
+        "",
+        "AA-415-BOS-ORD",
+        "",
+        "08:56 AM",
+        "",
+        "10:1k6 AM",
+        "early"
+      ],
+      [
+        "",
+        "AA-59-JFK-SFO",
+        "07:10 AM",
+        "",
+        "10:45 AM",
+        "",
+        "late"
+      ],
+      [
+        "weather",
+        "AA-3859-IAH-ORD",
+        "",
+        "07:16 AM",
+        "03:30 PM",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "weather",
+        "",
+        "11:p25 PM",
+        "11:25w PM",
+        "06:55 AM",
+        "06:55 xAM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-3468-CVG-MIA",
+        "07:r0 oM",
+        "07:25 AM",
+        "0b:55 AM",
+        "",
+        "early"
+      ],
+      [
+        "weather",
+        "AA-484-DFW-MIA",
+        "04:15 PM",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "weathr",
+        "AA-2525-DFW-MIA",
+        "",
+        "",
+        "",
+        "11:o6 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-1434-DFW-MCO",
+        "",
+        "072:1 AM",
+        "10:35 AM",
+        "05m42 PM",
+        "late"
+      ],
+      [
+        "",
+        "AA-3-JFK-LAg",
+        "",
+        "12:u11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "UA-843-LAX-ORD",
+        "",
+        "",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "weatheq",
+        "",
+        "",
+        "",
+        "09:35 AM",
+        "09:31 AM",
+        "late"
+      ],
+      [
+        "weather",
+        "AA-1221-MCO-ORD",
+        "04:x16 PM",
+        "",
+        "09:45 PM",
+        "09:53 MP",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-233-LAX-JFK",
+        "",
+        "04:25 PM",
+        "",
+        "12:29 AM",
+        "late"
+      ],
+      [
+        "",
+        "",
+        "",
+        "024:4 PM",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "airtravelcenter",
+        "",
+        "",
+        "06:02 AM",
+        "10:20 AM",
+        "10:27 AM",
+        "early"
+      ],
+      [
+        "",
+        "AA-2050-ORD-MIA",
+        "10:40 A",
+        "02:44 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "UA-248-PHX-ORD",
+        "12:57 PM",
+        "01:32 PM",
+        "",
+        "05:34 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "",
+        "05:08 PM",
+        "",
+        "07:55 PM",
+        "early"
+      ],
+      [
+        "airtravelcenter",
+        "AA-85-JFK-SFO",
+        "03:05 PM",
+        "03:36 PM",
+        "",
+        "06:4f MP",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-222-LAX-BOS",
+        "11:55 PM",
+        "70:31 AM",
+        "03:30 lM",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "sAA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 Pb",
+        "03:15b PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-2830-MCO-CLT",
+        "r0327 PM",
+        "03:27 PM",
+        "",
+        "05e17 MP",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-4b4-DFW-MIA",
+        "04:15k PM",
+        "",
+        "07:55 PM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "UA-2314-ATL-PHL",
+        "09:45 AM",
+        "02:55 PM",
+        "",
+        "04:47 PM",
+        "early"
+      ],
+      [
+        "",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "early"
+      ],
+      [
+        "flightstatj",
+        "",
+        "",
+        "05:56 AM",
+        "",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "flightstpats",
+        "",
+        "9:45 AM",
+        "10:19 AM",
+        "01:16 PM",
+        "01:19 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-a04-bMIA-MCO",
+        "",
+        "",
+        "07:45 AM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "07:15 AM",
+        "07:21 AM",
+        "12:55 PM",
+        "10:36 AM",
+        "late"
+      ],
+      [
+        "",
+        "UA-938-DEN-ORD",
+        "",
+        "",
+        "07:35 PM",
+        "07:36 PM",
+        "late"
+      ],
+      [
+        "flightsats",
+        "UA-2515-DFW-CLT",
+        "07:05 AM",
+        "07:05 AM",
+        "10:31 AM",
+        "",
+        "late"
+      ],
+      [
+        "ligtstats",
+        "AA-400-DFW-JFK",
+        "10:40 xAM",
+        "",
+        "02:59 PM",
+        "",
+        "early"
+      ],
+      [
+        "flightstats",
+        "AA-1522-SFO-ORD",
+        "11:55 PM",
+        "1h:55 PM",
+        "05:50 AM",
+        "02:46 PM",
+        "late"
+      ],
+      [
+        "flightstats",
+        "",
+        "1a1:40 AM",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "panynj",
+        "UA-3515-IAD-MSP",
+        "08:15 AM",
+        "x8:12 AM",
+        "",
+        "09:56 AM",
+        "late"
+      ],
+      [
+        "panynj",
+        "UA-257-JFK-SFO",
+        "",
+        "02:26 PM",
+        "06:15 PM",
+        "05:4r2 PM",
+        "early"
+      ],
+      [
+        "paynj",
+        "AA-4330-CVG-ORD",
+        "0335 PM",
+        "08:00 AM",
+        "",
+        "06:43 PM",
+        "on_time"
+      ],
+      [
+        "panyngj",
+        "UA-843-LAX-ORD",
+        "01:55 PM",
+        "",
+        "7:53 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "",
+        "",
+        "07:30 AM",
+        "10:31 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-3756-ORD-SL",
+        "07:55 AM",
+        "12:41 PM",
+        "",
+        "10:16 An",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "",
+        "08:25 PM",
+        "08:25 vM",
+        "1:50 PM",
+        "11:0 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-6h273-YYC-SFO",
+        "08:41 AM",
+        "07:2a7 AM",
+        "09:43 MA",
+        "",
+        "early"
+      ],
+      [
+        "panynj",
+        "UA-858-PVG-SFO",
+        "",
+        "",
+        "08:27 AM",
+        "00: 2AM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "AA-3063-SLC-LAX",
+        "",
+        "08:39 PM",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "",
+        "",
+        "02:44 PM",
+        "04:05 PM",
+        "0:343 PM",
+        "early"
+      ],
+      [
+        "panynj",
+        "AA-2268-PHX-pORD",
+        "",
+        "01:48 Pi",
+        "11:35 AM",
+        "11:06 AM",
+        "late"
+      ],
+      [
+        "panynj",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "0k:04 AM",
+        "11:05 AM",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "",
+        "02:55 PM",
+        "03:31 PM",
+        "",
+        "11:32 AM",
+        "late"
+      ],
+      [
+        "zpanynj",
+        "",
+        "",
+        "10:54 AM",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "flightexplorer",
+        "AA-3859-IAH-ORD",
+        "02:55 PM",
+        "07:16 AM",
+        "09:40 AM",
+        "09:32m AM",
+        "late"
+      ],
+      [
+        "flightexplorer",
+        "AA-484-DFW-MIA",
+        "04:15 PM",
+        "04:e9 PM",
+        "",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "",
+        "AA-4307-ORD-DTW",
+        "06:45 P",
+        "06:55PM",
+        "09:10 PM",
+        "08:53 PM",
+        "early"
+      ],
+      [
+        "",
+        "AA-1221-MCO-ORD",
+        "",
+        "08:23 PM",
+        "09:45 PM",
+        "09:53 PM",
+        "early"
+      ],
+      [
+        "flightexplorer",
+        "AA-3809-PeHXLAX",
+        "",
+        "60:10 AM",
+        "09:55 AM",
+        "0:19 AM",
+        "early"
+      ],
+      [
+        "flights",
+        "Cd-58-DEN-IAH",
+        "",
+        "11:32 MA",
+        "02:50 PM",
+        "",
+        "early"
+      ],
+      [
+        "flights",
+        "",
+        "11:p0 AM",
+        "",
+        "",
+        "04:09 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "UA-2945-PHL-CLT",
+        "",
+        "03:11AM",
+        "01:45 MP",
+        "01:15 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "late"
+      ],
+      [
+        "fxlights",
+        "UA-233-LAX-JK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 M",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "wAA-3979-CVG-ORD",
+        "",
+        "",
+        "08:00 AM",
+        "",
+        "late"
+      ],
+      [
+        "flights",
+        "AA-2525-DFW-MIA",
+        "07:25 AM",
+        "07:39 AM",
+        "11:10 A",
+        "11z:06 AM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "UA-3099-PHX-PHL",
+        "11:55 AM",
+        "",
+        "06:17 PM",
+        "053:8lPM",
+        "early"
+      ],
+      [
+        "flights",
+        "AA-3809-PHX-LAX",
+        "06s:00 AM",
+        "0u6:10 AM",
+        "06:40v AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "flghts",
+        "",
+        "",
+        "07:39 AM",
+        "0:45 AM",
+        "11:12 zM",
+        "on_time"
+      ],
+      [
+        "flightarrival",
+        "AA-3859-IAH-OlD",
+        "07:10 AM",
+        "07:16 AM",
+        "",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "flightarrival",
+        "CO-50nCL-EEWR",
+        "02:55 PM",
+        "03:31 PM",
+        "",
+        "05:2j6 PM",
+        "late"
+      ],
+      [
+        "flightarrival",
+        "A-A2050-ORD-MIA",
+        "10:40 AM",
+        "",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "flightarrival",
+        "UA-37-EWR-MCO",
+        "",
+        "01:48 PM",
+        "04:17 PM",
+        "04:17 PM",
+        "late"
+      ],
+      [
+        "",
+        "",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "",
+        "late"
+      ],
+      [
+        "flightarrival",
+        "AA-1544-SAN-ORD",
+        "11:25 AM",
+        "11:40 AM",
+        "",
+        "04:56 PmM",
+        "late"
+      ],
+      [
+        "",
+        "AA-3k86-IAH-ORD",
+        "06:45 PM",
+        "04:j12 PM",
+        "",
+        "06:15 PM",
+        "on_time"
+      ],
+      [
+        "fligharrivla",
+        "AA-4198-ORD-CLE",
+        "10:40 AM",
+        "",
+        "09:54 AM",
+        "12:50 PM",
+        "early"
+      ],
+      [
+        "flightwise",
+        "UA-325-IADO-RF",
+        "",
+        "",
+        "09:54 AM",
+        "09:43 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AAs3809-PHX-LAX",
+        "06:00 AM",
+        "11:15 AM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "travelocity",
+        "AA-3859-IAH-ORD",
+        "07:10 AM",
+        "07:16 AM",
+        "",
+        "k09:32 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "UA-2830-MCO-CLT",
+        "",
+        "",
+        "05:05 PM",
+        "11:0 AM",
+        "on_time"
+      ],
+      [
+        "travelocity",
+        "CO-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "",
+        "07:10 oM",
+        "on_time"
+      ],
+      [
+        "traveloctiy",
+        "UA-2945-PHL-CLT",
+        "",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "travelociyt",
+        "",
+        "",
+        "07:30 AM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "07:35 PM",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "AA-404-MIA-MCO",
+        "06:45s AcM",
+        "06:57 Az",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "foxbusiness",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "",
+        "CO-161i4-LAX-IAH",
+        "",
+        "12:41 AM",
+        "05:35 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "fobxusines",
+        "AA-44-DFaW-MIA",
+        "04:15 PM",
+        "04:29 PM",
+        "70:55 PM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "CO-1561-PHX-IA",
+        "08:05 AM",
+        "08:00 AM",
+        "11:35 AM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "A-46lqIAH-MIA",
+        "",
+        "06:08 AM",
+        "09:02 AM",
+        "09z:05 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-1279-DFW-PHX",
+        "0u:00 PM",
+        "",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "foxbusiness",
+        "",
+        "10:40 Ad",
+        "11:05 AM",
+        "02:54 PM",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "UA-843-LAX-ORD",
+        "01:55 PM",
+        "02:01 PM",
+        "0753 PM",
+        "07:58 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "",
+        "",
+        "04:15 PM",
+        "09:10 PM",
+        "07:36 PM",
+        "on_time"
+      ],
+      [
+        "afoxbusinass",
+        "",
+        "",
+        "",
+        "09w45 PM",
+        "09:c3 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "CO-16-LAX-EWR",
+        "10:25 AM",
+        "05:56 M",
+        "06:44 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "",
+        "11:55 PM",
+        "11:55 PM",
+        "50:50 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "foxbusinses",
+        "UA-23e3-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "",
+        "12:9 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-2312-DFW-DTW",
+        "rs08:25 PsM",
+        "12:10 PM",
+        "11:50 PM",
+        "1:50 PM",
+        "early"
+      ],
+      [
+        "foxbussness",
+        "",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 Pj",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "0:5y PM",
+        "02:55 PM",
+        "04:53 PM",
+        "04:44 PM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "AA-2268-PHX-ORD",
+        "07f15 AM",
+        "",
+        "",
+        "11:06 AM",
+        "early"
+      ],
+      [
+        "foxbusniess",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06d:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "AA-44-DFW-MIA",
+        "04:15 PM",
+        "04:k29 PM",
+        "07:55 M",
+        "07:39 PM",
+        "late"
+      ],
+      [
+        "",
+        "AA-466-IAH-MIA",
+        "",
+        "06:08 AM",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "06:45 Pf",
+        "06:55 PM",
+        "09:10 PM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-3859-IAH-OR",
+        "07:10 AM",
+        "",
+        "03:f19 PM",
+        "",
+        "early"
+      ],
+      [
+        "mnrateplan",
+        "CO-1090-BOS-IAH",
+        "",
+        "10:19 AM",
+        "01:6 PM",
+        "",
+        "late"
+      ],
+      [
+        "myrateplan",
+        "CO-62-IAfH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "myrateplan",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-2050-ORD-MIA",
+        "",
+        "",
+        "",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "12:15 PM",
+        "12:41 sPM",
+        "02:45 PM",
+        "07j:17 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-1522aSFO-ORD",
+        "11:55 PM",
+        "11:55PM",
+        "05:50 AM",
+        "",
+        "late"
+      ],
+      [
+        "myrateplan",
+        "UA-6273-YYC-SFO",
+        "",
+        "07:2hAM",
+        "0725 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-62-IAH-EWR",
+        "",
+        "08:42 AM",
+        "",
+        "07:10 PM",
+        "late"
+      ],
+      [
+        "",
+        "AA-789-ORD-DEN",
+        "01:05 PM",
+        "",
+        "02:35 P",
+        "",
+        "late"
+      ],
+      [
+        "myateplan",
+        "AA-85-JFK-SFO",
+        "0305 PM",
+        "03:36 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "orbiz",
+        "AA-518-MIA-JFK",
+        "0:53 PM",
+        "06:54 AM",
+        "",
+        "09:28 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "09g45 MA",
+        "10:19 AM",
+        "01:16 PM",
+        "",
+        "early"
+      ],
+      [
+        "rrbtz",
+        "",
+        "",
+        "10:10 AM",
+        "12:35 PM",
+        "01:27 PM",
+        "late"
+      ],
+      [
+        "oobitz",
+        "",
+        "",
+        "",
+        "02:20 PM",
+        "01:40 PM",
+        "early"
+      ],
+      [
+        "",
+        "CO-1561-PHX-IAH",
+        "0d:n05 AM",
+        "",
+        "",
+        "11:32 AM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "",
+        "",
+        "08:53 PM",
+        "late"
+      ],
+      [
+        "orbitz",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "05:08 PM",
+        "02:59 PM",
+        "03:04nPM",
+        "early"
+      ],
+      [
+        "",
+        "UA-664-ORD-PHL",
+        "",
+        "01:31 PM",
+        "40:31 Pl",
+        "",
+        "late"
+      ],
+      [
+        "oribitz",
+        "",
+        "07:35 AM",
+        "072:7 AM",
+        "09:43 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "orbtz",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "04:00 PM",
+        "03:58 PM",
+        "07:05 PM",
+        "06:36 PM",
+        "late"
+      ],
+      [
+        "",
+        "UA-664-ORD-PHL",
+        "0g:33 qM",
+        "",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "OC",
+        "CO-47-IAH-LAX",
+        "07x10 PM",
+        "",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "ifly",
+        "",
+        "08:29 AM",
+        "",
+        "09:24A M",
+        "09:13 AM",
+        "early"
+      ],
+      [
+        "ifly",
+        "UA-2314-ATL-PHL",
+        "02:55 PM",
+        "z0:18 AM",
+        "05:00P M",
+        "044:7 PM",
+        "early"
+      ],
+      [
+        "ifly",
+        "CO-16-LAX-EWR",
+        "",
+        "10:20 AM",
+        "06:44 PM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "AA-303-SLC-LAX",
+        "08:20 PM",
+        "",
+        "09:20 PM",
+        "09:20 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "",
+        "07:10 AM",
+        "7:16 AM",
+        "09:40 AM",
+        "05:50 AM",
+        "early"
+      ],
+      [
+        "flytecomm",
+        "",
+        "04:15 Pc",
+        "",
+        "07:55 PM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "12:21 Ax",
+        "12:21A M",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AU-938-DEN-RD",
+        "04:16 PM",
+        "04:1y PM",
+        "",
+        "07:36 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "CO-16-LAX-EWR",
+        "10:25 AM",
+        "",
+        "",
+        "06p34 PM",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "",
+        "07:31 AM",
+        "033:0 PM",
+        "03:14 PM",
+        "early"
+      ],
+      [
+        "mytripjandmore",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "",
+        "",
+        "07:25 PM",
+        "late"
+      ],
+      [
+        "mytripandmore",
+        "CO-62-IAHEWR",
+        "0:30 PM",
+        "02:48 PM",
+        "7:03 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "CO-1250-MIA-IAH",
+        "",
+        "",
+        "04:48 PM",
+        "",
+        "early"
+      ],
+      [
+        "mytripandmore",
+        "AA-1917-JFK-MCO",
+        "02:55 PM",
+        "03:27 PM",
+        "05:55 PM",
+        "05:43jjPM",
+        "early"
+      ],
+      [
+        "",
+        "AA-3786-IAH-ORD",
+        "40:00 PM",
+        "08:2z6 AM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "or",
+        "AA-1221-MCO-ORD",
+        "",
+        "",
+        "06:23 PM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "orj",
+        "AA-4307-ORD-DTW",
+        "",
+        "06:55 PM",
+        "09:10 PM",
+        "",
+        "early"
+      ],
+      [
+        "ord",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "10:b1 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "on_time"
+      ],
+      [
+        "ord",
+        "AA-4198-ORD-CLE",
+        "10:40 AM",
+        "10:54 AM",
+        "",
+        "12:50 PM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "AA-39x9-CVG-ORD",
+        "",
+        "08:04 AM",
+        "08:00 AM",
+        "",
+        "early"
+      ],
+      [
+        "wunderground",
+        "",
+        "",
+        "02:0 4PM",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "wunderground",
+        "AA-1434-DFW-MCO",
+        "08:35 AM",
+        "",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "wunderground",
+        "AA-3-JFK-LaX",
+        "12:00 PM",
+        "12:11 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-378-6IAH-ORD",
+        "04:b00 PM",
+        "04:12 PM",
+        "",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "UA-3099-PHX-PHL",
+        "",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "wnunderground",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "",
+        "",
+        "",
+        "early"
+      ],
+      [
+        "ua",
+        "UA-3925-IAD-ORF",
+        "08:41 fM",
+        "",
+        "",
+        "09:43 AM",
+        "on_time"
+      ],
+      [
+        "ua",
+        "",
+        "03:50 PM",
+        "0:248PM",
+        "06:23 PM",
+        "",
+        "late"
+      ],
+      [
+        "ua",
+        "",
+        "01:29 PuM",
+        "01:48 PM",
+        "04:17 PM",
+        "04:17 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-2704-DTW-PHX",
+        "",
+        "",
+        "01:40 PM",
+        "",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "CO-52-IAH-LAX",
+        "v07:5 AM",
+        "07:29 AM",
+        "90:21 AM",
+        "09:14 AM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "CO-15y1-PHX-IAH",
+        "",
+        "",
+        "",
+        "11:23s AM",
+        "early"
+      ],
+      [
+        "flyouisvill",
+        "CO-47-IAH-LAX",
+        "07:10 PM",
+        "08:25 PM",
+        "",
+        "09:5 PM",
+        "late"
+      ],
+      [
+        "flylouisville",
+        "AA-4330-CVG-ORD",
+        "03:35 PM",
+        "03:3 PwM",
+        "12:55 PM",
+        "03:33 tM",
+        "on_time"
+      ],
+      [
+        "flyluoisville",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "06:55 PM",
+        "09:10 PM",
+        "m9:31 AM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "",
+        "03:5g0 PM",
+        "07:15 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "02:55 PM",
+        "09:14 AM",
+        "12:18 PM",
+        "12b:09 PM",
+        "early"
+      ],
+      [
+        "flylouivsille",
+        "",
+        "11:08 PM",
+        "08:23 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "UA-3373-IAD-PHL",
+        "08:29 Ap",
+        "",
+        "",
+        "09:13 AM",
+        "late"
+      ],
+      [
+        "flyloisville",
+        "",
+        "08:55 AM",
+        "",
+        "11:45 AM",
+        "08:q3 PM",
+        "late"
+      ],
+      [
+        "flylouisville",
+        "AA-3804-PHL-ORD",
+        "11:55 Pb",
+        "",
+        "04:05 PM",
+        "",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "CO-58-DEN-IAH",
+        "11:25 AM",
+        "11:32 AM",
+        "",
+        "03:31 PM",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "CO-1023-IAH-DEN",
+        "11:40 AM",
+        "",
+        "01:1m PM",
+        "01:14 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "",
+        "",
+        "11:30 AM",
+        "04:7 PM",
+        "",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "",
+        "06:00 AM",
+        "",
+        "10:20 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "AA-1664-MIA-ATL",
+        "",
+        "",
+        "1q:10 PM",
+        "",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "UA-u382-IAD-LAX",
+        "12:30 PM",
+        "12:3 5PM",
+        "03:19 PM",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "AA-4330-CVG-ORD",
+        "03:35 PM",
+        "",
+        "04:00 PM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "",
+        "",
+        "07:39 AM",
+        "",
+        "",
+        "late"
+      ],
+      [
+        "quicktrvip",
+        "",
+        "01:29 PM",
+        "01:48 PM",
+        "04:17 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "",
+        "",
+        "04:15 PM",
+        "06:44 PM",
+        "04:47 PM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "",
+        "02:53 PM",
+        "03:01 PM",
+        "04:48 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "",
+        "",
+        "06:19 AM",
+        "late"
+      ],
+      [
+        "allegiantair",
+        "UA-2830-MCO-CLT",
+        "03:27 PM",
+        "",
+        "05:05 PM",
+        "",
+        "late"
+      ],
+      [
+        "llegiantair",
+        "",
+        "",
+        "07:29 AM",
+        "",
+        "09:14 MA",
+        "early"
+      ],
+      [
+        "allegidantaiqr",
+        "",
+        "",
+        "",
+        "12:3 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "CO-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "d7:10 PM",
+        "early"
+      ],
+      [
+        "allegiantair",
+        "CO-1023-IAH-DEN",
+        "b11:40 AM",
+        "",
+        "01:17 PM",
+        "01:1 PM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "AA-466-IAH-MIA",
+        "",
+        "06:08 AM",
+        "09:20 hA",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "lalegiantair",
+        "",
+        "",
+        "06:55 PM",
+        "09:1 PM",
+        "08:5g3 PM",
+        "early"
+      ],
+      [
+        "allegianttair",
+        "UA-37-EWR-MCO",
+        "01:29 d",
+        "10i:48 PM",
+        "04:17 PM",
+        "07:55 PM",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-828-SFO-ORD",
+        "",
+        "",
+        "05:11 AM",
+        "",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "U-A62-IAH-EWR",
+        "2:30 PM",
+        "",
+        "07:03 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "aullegiantair",
+        "AA-2268-PHX-ORD",
+        "",
+        "07:22 xA",
+        "",
+        "11:06 AM",
+        "early"
+      ],
+      [
+        "allgiantair",
+        "AA-271-MgIA-LAX",
+        "",
+        "g2:04 PM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "",
+        "",
+        "",
+        "06:17 PM",
+        "05:11 Ay",
+        "late"
+      ],
+      [
+        "wallegiantair",
+        "",
+        "",
+        "",
+        "07:05 PM",
+        "06:36 PM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "",
+        "07:00 PM",
+        "",
+        "09:35 AM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "",
+        "",
+        "08:42 AM",
+        "09:54 AM",
+        "07:10 PM",
+        "early"
+      ],
+      [
+        "bsinesstravellogue",
+        "UA-2830-MCO-CLT",
+        "03:27iM",
+        "",
+        "05:05 PM",
+        "05:17 PM",
+        "late"
+      ],
+      [
+        "businesstravellogue",
+        "AA-446-DFW-PHL",
+        "11:50 AM",
+        "2:12 PM",
+        "03:50 PM",
+        "04:09 PM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "CO-1694-LAX-IAH",
+        "",
+        "0n7:15 PM",
+        "",
+        "12m2 1AM",
+        "on_time"
+      ],
+      [
+        "",
+        "UA-2906-PHL-MCO",
+        "",
+        "",
+        "06:23 PM",
+        "",
+        "on_time"
+      ],
+      [
+        "",
+        "CO-16-LAX-EWR",
+        "10:25 AM",
+        "10:20 AM",
+        "06:t4 Px",
+        "",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "",
+        "07:05 A",
+        "",
+        "10:31 AM",
+        "10:47 AM",
+        "late"
+      ],
+      [
+        "businesstavellogue",
+        "UA-d664-ORD-PxHL",
+        "",
+        "",
+        "04:31 PM",
+        "",
+        "early"
+      ],
+      [
+        "",
+        "AA-4277-CVG-JFK",
+        "12:10 PM",
+        "",
+        "",
+        "01:43 PM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "mA-3786I-AH-ORD",
+        "04:00a PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "on_time"
+      ],
+      [
+        "den",
+        "CO-58-DEN-iIAH",
+        "11:25 AM",
+        "11:32 AM",
+        "",
+        "03:31 PsM",
+        "late"
+      ],
+      [
+        "",
+        "UA-3515-IAD-qMSP",
+        "",
+        "",
+        "10:06 AM",
+        "",
+        "late"
+      ],
+      [
+        "",
+        "AA-3468C-VG-MIA",
+        "",
+        "",
+        "",
+        "09:45 AM",
+        "on_time"
+      ],
+      [
+        "gobfox",
+        "CO-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "",
+        "11:05 pM",
+        "u11:30 AM",
+        "04:57 PM",
+        "",
+        "late"
+      ],
+      [
+        "gofolx",
+        "",
+        "",
+        "11:05 AM",
+        "02:54 PM",
+        "02:46 PM",
+        "late"
+      ],
+      [
+        "gofox",
+        "AA-4330-CVG-ORD",
+        "",
+        "",
+        "04:00 PM",
+        "",
+        "early"
+      ],
+      [
+        "gofox",
+        "CO-1193-EWR-MCO",
+        "09:15 AqM",
+        "9:14d AM",
+        "12:18 PM",
+        "12:09 PM",
+        "late"
+      ],
+      [
+        "gofox",
+        "UA-2515-DFW-CLT",
+        "07:05 AM",
+        "",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "AAw58-JFK-SFO",
+        "03:05 Py",
+        "03:36 PM",
+        "06:30 MP",
+        "06:43 PM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "CO-45-EWR-MIA",
+        "04:00 PM",
+        "03:58 PM",
+        "",
+        "",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-466-IAH-MIA",
+        "",
+        "",
+        "",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "AA-h375-ORD-SLC",
+        "12:15 lM",
+        "12:41 PM",
+        "0:245 PM",
+        "02:50 PM",
+        "on_time"
+      ],
+      [
+        "olightaware",
+        "UA-257-JFK-SFO",
+        "",
+        "02:26 MP",
+        "06:15PM",
+        "0:42 PM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "",
+        "04i:5u5 PM",
+        "",
+        "",
+        "07:55 PM",
+        "late"
+      ],
+      [
+        "flightaware",
+        "AA-1221-MCO-OdD",
+        "08:00 PM",
+        "",
+        "09:4 5dM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AAz3823-LAX-DEN",
+        "",
+        "09:00 PM",
+        "12:15 AM",
+        "12:15 AM",
+        "on_time"
+      ],
+      [
+        "",
+        "AA-271-MIA-LAX",
+        "",
+        "11:52 AM",
+        "",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-1434-DFW-MCO",
+        "",
+        "07:21 AM",
+        "",
+        "10:36 AM",
+        "late"
+      ],
+      [
+        "",
+        "AA-2268-PHX-ORD",
+        "07:15 AM",
+        "",
+        "11:35 AM",
+        "03:50 PM",
+        "on_time"
+      ]
+    ]
+  },
+  "candidates": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "06:00 AM",
+      null,
+      null,
+      "06:19 AM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "01:55 PM",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "10:36 AM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "01:55 PM",
+      null,
+      "7:53 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "09:53 PM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      "05:05 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "10:40 AM",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "03:35 PM",
+      null,
+      "04:00 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "06:45 PM",
+      "06:55 PM",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "06:00 AM",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      "7:53 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "10:20 AM",
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "06:55 PM",
+      "09:10 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "10:25 AM",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      "10:20 AM",
+      "06:44 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      "09:45 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "06:45 PM",
+      null,
+      null,
+      "08:53 PM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "06:19 AM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      "04:00 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "08:53 PM",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      "06:44 PM",
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      "03:35 PM",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "11:06 AM",
+      null
+    ]
+  ],
+  "checkpoint": {
+    "columns": [
+      "src",
+      "flight",
+      "sched_dep_time",
+      "act_dep_time",
+      "sched_arr_time",
+      "act_arr_time",
+      "arrival_delay_bucket"
+    ],
+    "data": [
+      [
+        "aa",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "aa",
+        "AA-1165-JFK-MIA",
+        "06:59 AM",
+        "07:22 AM",
+        "10:34 AM",
+        "10:04 AM",
+        "early"
+      ],
+      [
+        "aa",
+        "AA-2268-PHX-ORD",
+        "07:15 AM",
+        "07:22 AM",
+        "11:35 AM",
+        "11:06 AM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "UA-2830-MCO-CLT",
+        "03:27 PM",
+        "03:27 PM",
+        "05:05 PM",
+        "05:17 PM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "UA-2314-ATL-PHL",
+        "02:55 PM",
+        "02:55 PM",
+        "05:00 PM",
+        "04:47 PM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "UA-3050-PHX-CLT",
+        "11:05 AM",
+        "11:30 AM",
+        "04:57 PM",
+        "05:05 PM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-1007-MIA-PHX",
+        "04:55 PM",
+        "05:08 PM",
+        "08:05 PM",
+        "07:55 PM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "AA-3756-ORD-SLC",
+        "12:15 PM",
+        "12:41 PM",
+        "02:45 PM",
+        "02:50 PM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-85-JFK-SFO",
+        "03:05 PM",
+        "03:36 PM",
+        "06:30 PM",
+        "06:43 PM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-404-MIA-MCO",
+        "06:45 AM",
+        "06:57 AM",
+        "07:45 AM",
+        "07:40 AM",
+        "early"
+      ],
+      [
+        "boston",
+        "CO-1586-IAH-MCO",
+        "07:00 PM",
+        "07:14 PM",
+        "10:15 PM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "boston",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-446-DFW-PHL",
+        "11:50 AM",
+        "12:12 PM",
+        "03:50 PM",
+        "04:09 PM",
+        "late"
+      ],
+      [
+        "boston",
+        "UA-938-DEN-ORD",
+        "04:16 PM",
+        "04:15 PM",
+        "07:35 PM",
+        "07:36 PM",
+        "on_time"
+      ],
+      [
+        "boston",
+        "AA-3823-LAX-DEN",
+        "09:00 PM",
+        "09:00 PM",
+        "12:15 AM",
+        "12:15 AM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "weather",
+        "AA-3979-CVG-ORD",
+        "07:30 AM",
+        "08:04 AM",
+        "08:00 AM",
+        "08:06 AM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-204-LAX-MCO",
+        "11:25 PM",
+        "11:25 PM",
+        "06:55 AM",
+        "06:55 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39 PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "UA-2945-PHL-CLT",
+        "12:00 AM",
+        "03:11 AM",
+        "01:45 PM",
+        "01:15 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "AA-1221-MCO-ORD",
+        "08:00 PM",
+        "08:23 PM",
+        "09:45 PM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "UA-233-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 AM",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-649-ORD-SNA",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 PM",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "11:15 AM",
+        "01:40 PM",
+        "02:00 PM",
+        "late"
+      ],
+      [
+        "flightview",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-3979-CVG-ORD",
+        "07:30 AM",
+        "08:04 AM",
+        "08:00 AM",
+        "08:06 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-2525-DFW-MIA",
+        "07:25 AM",
+        "07:39 AM",
+        "11:10 AM",
+        "11:06 AM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "CO-1586-IAH-MCO",
+        "07:00 PM",
+        "07:14 PM",
+        "10:15 PM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "CO-47-IAH-LAX",
+        "07:10 PM",
+        "08:25 PM",
+        "08:56 PM",
+        "09:52 PM",
+        "late"
+      ],
+      [
+        "flightstats",
+        "UA-248-PHX-ORD",
+        "12:57 PM",
+        "01:32 PM",
+        "05:15 PM",
+        "05:34 PM",
+        "late"
+      ],
+      [
+        "flightstats",
+        "CO-1694-LAX-IAH",
+        "07:15 PM",
+        "07:15 PM",
+        "12:21 AM",
+        "12:21 AM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "AA-1007-MIA-PHX",
+        "04:55 PM",
+        "05:08 PM",
+        "08:05 PM",
+        "07:55 PM",
+        "early"
+      ],
+      [
+        "flightstats",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "panynj",
+        "AA-3859-IAH-ORD",
+        "07:10 AM",
+        "07:16 AM",
+        "09:40 AM",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "panynj",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "panynj",
+        "UA-3050-PHX-CLT",
+        "11:05 AM",
+        "11:30 AM",
+        "04:57 PM",
+        "05:05 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "UA-3373-IAD-PHL",
+        "08:29 AM",
+        "08:26 AM",
+        "09:24 AM",
+        "09:13 AM",
+        "early"
+      ],
+      [
+        "panynj",
+        "AA-649-ORD-SNA",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 PM",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "flightexplorer",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "flightexplorer",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "flightexplorer",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "flightexplorer",
+        "AA-222-LAX-BOS",
+        "07:10 AM",
+        "07:31 AM",
+        "03:30 PM",
+        "03:14 PM",
+        "early"
+      ],
+      [
+        "dfw",
+        "AA-1279-DFW-PHX",
+        "01:00 PM",
+        "02:04 PM",
+        "02:35 PM",
+        "03:30 PM",
+        "late"
+      ],
+      [
+        "mco",
+        "AA-404-MIA-MCO",
+        "06:45 AM",
+        "06:57 AM",
+        "07:45 AM",
+        "07:40 AM",
+        "early"
+      ],
+      [
+        "flights",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "flights",
+        "AA-484-DFW-MIA",
+        "04:15 PM",
+        "04:29 PM",
+        "07:55 PM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "CO-89-IAH-EWR",
+        "06:00 AM",
+        "06:02 AM",
+        "10:20 AM",
+        "10:27 AM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39 PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "AA-2050-ORD-MIA",
+        "10:40 AM",
+        "11:05 AM",
+        "02:45 PM",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "UA-248-PHX-ORD",
+        "12:57 PM",
+        "01:32 PM",
+        "05:15 PM",
+        "05:34 PM",
+        "late"
+      ],
+      [
+        "flights",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "AA-3756-ORD-SLC",
+        "12:15 PM",
+        "12:41 PM",
+        "02:45 PM",
+        "02:50 PM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "flightarrival",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "flightarrival",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "flightarrival",
+        "AA-222-LAX-BOS",
+        "07:10 AM",
+        "07:31 AM",
+        "03:30 PM",
+        "03:14 PM",
+        "early"
+      ],
+      [
+        "flightwise",
+        "AA-3859-IAH-ORD",
+        "07:10 AM",
+        "07:16 AM",
+        "09:40 AM",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "flightwise",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "CO-1586-IAH-MCO",
+        "07:00 PM",
+        "07:14 PM",
+        "10:15 PM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "CO-1090-BOS-IAH",
+        "09:45 AM",
+        "10:19 AM",
+        "01:16 PM",
+        "01:19 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39 PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "AA-3823-LAX-DEN",
+        "09:00 PM",
+        "09:00 PM",
+        "12:15 AM",
+        "12:15 AM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "AA-271-MIA-LAX",
+        "11:35 AM",
+        "11:52 AM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "CO-45-EWR-MIA",
+        "04:00 PM",
+        "03:58 PM",
+        "07:05 PM",
+        "06:36 PM",
+        "early"
+      ],
+      [
+        "usatoday",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "usatoday",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "UA-828-SFO-ORD",
+        "11:08 PM",
+        "11:08 PM",
+        "05:11 AM",
+        "05:11 AM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "UA-2314-ATL-PHL",
+        "02:55 PM",
+        "02:55 PM",
+        "05:00 PM",
+        "04:47 PM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "UA-3050-PHX-CLT",
+        "11:05 AM",
+        "11:30 AM",
+        "04:57 PM",
+        "05:05 PM",
+        "on_time"
+      ],
+      [
+        "myrateplan",
+        "UA-257-JFK-SFO",
+        "02:30 PM",
+        "02:26 PM",
+        "06:15 PM",
+        "05:42 PM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-4277-CVG-JFK",
+        "12:10 PM",
+        "12:10 PM",
+        "02:15 PM",
+        "01:43 PM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "myrateplan",
+        "UA-37-EDI-EWR",
+        "09:05 AM",
+        "08:52 AM",
+        "11:53 AM",
+        "12:09 PM",
+        "late"
+      ],
+      [
+        "myrateplan",
+        "AA-404-MIA-MCO",
+        "06:45 AM",
+        "06:57 AM",
+        "07:45 AM",
+        "07:40 AM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "CO-1614-LAX-IAH",
+        "12:30 AM",
+        "12:41 AM",
+        "05:35 AM",
+        "05:26 AM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "AA-484-DFW-MIA",
+        "04:15 PM",
+        "04:29 PM",
+        "07:55 PM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "AA-271-MIA-LAX",
+        "11:35 AM",
+        "11:52 AM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "phl",
+        "AA-446-DFW-PHL",
+        "11:50 AM",
+        "12:12 PM",
+        "03:50 PM",
+        "04:09 PM",
+        "late"
+      ],
+      [
+        "CO",
+        "CO-1193-EWR-MCO",
+        "09:15 AM",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "CO",
+        "CO-1250-MIA-IAH",
+        "02:53 PM",
+        "03:01 PM",
+        "04:48 PM",
+        "04:59 PM",
+        "on_time"
+      ],
+      [
+        "ifly",
+        "UA-2906-PHL-MCO",
+        "03:50 PM",
+        "04:28 PM",
+        "06:23 PM",
+        "06:38 PM",
+        "on_time"
+      ],
+      [
+        "ifly",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "ifly",
+        "AA-3823-LAX-DEN",
+        "09:00 PM",
+        "09:00 PM",
+        "12:15 AM",
+        "12:15 AM",
+        "on_time"
+      ],
+      [
+        "ifly",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "ifly",
+        "UA-3099-PHX-PHL",
+        "11:55 AM",
+        "11:55 AM",
+        "06:17 PM",
+        "05:38 PM",
+        "early"
+      ],
+      [
+        "ifly",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "UA-382-IAD-LAX",
+        "12:30 PM",
+        "12:35 PM",
+        "03:19 PM",
+        "03:21 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "UA-248-PHX-ORD",
+        "12:57 PM",
+        "01:32 PM",
+        "05:15 PM",
+        "05:34 PM",
+        "late"
+      ],
+      [
+        "flytecomm",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "UA-828-SFO-ORD",
+        "11:08 PM",
+        "11:08 PM",
+        "05:11 AM",
+        "05:11 AM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "11:15 AM",
+        "01:40 PM",
+        "02:00 PM",
+        "late"
+      ],
+      [
+        "mytripandmore",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "mytripandmore",
+        "CO-1023-IAH-DEN",
+        "11:40 AM",
+        "11:56 AM",
+        "01:17 PM",
+        "01:14 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "AA-643-MIA-ORD",
+        "07:10 AM",
+        "07:30 AM",
+        "09:35 AM",
+        "09:31 AM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "AA-649-ORD-SNA",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 PM",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "UA-828-SFO-ORD",
+        "11:08 PM",
+        "11:08 PM",
+        "05:11 AM",
+        "05:11 AM",
+        "on_time"
+      ],
+      [
+        "ord",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "ord",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "wunderground",
+        "CO-1586-IAH-MCO",
+        "07:00 PM",
+        "07:14 PM",
+        "10:15 PM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "wunderground",
+        "CO-52-IAH-LAX",
+        "07:35 AM",
+        "07:29 AM",
+        "09:21 AM",
+        "09:14 AM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "AA-271-MIA-LAX",
+        "11:35 AM",
+        "11:52 AM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "wunderground",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "06:55 PM",
+        "09:10 PM",
+        "08:53 PM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "AA-3842-MSP-ORD",
+        "06:00 AM",
+        "06:56 AM",
+        "07:30 AM",
+        "07:51 AM",
+        "late"
+      ],
+      [
+        "wunderground",
+        "AA-1165-JFK-MIA",
+        "06:59 AM",
+        "07:22 AM",
+        "10:34 AM",
+        "10:04 AM",
+        "early"
+      ],
+      [
+        "ua",
+        "UA-843-LAX-ORD",
+        "01:55 PM",
+        "02:10 PM",
+        "07:53 PM",
+        "07:58 PM",
+        "on_time"
+      ],
+      [
+        "ua",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "UA-938-DEN-ORD",
+        "04:16 PM",
+        "04:15 PM",
+        "07:35 PM",
+        "07:36 PM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "UA-2708-EWR-CLT",
+        "02:55 PM",
+        "02:55 PM",
+        "04:53 PM",
+        "04:44 PM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "AA-415-BOS-ORD",
+        "08:35 AM",
+        "08:56 AM",
+        "10:40 AM",
+        "10:16 AM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "CO-50-CLE-EWR",
+        "02:55 PM",
+        "03:31 PM",
+        "04:49 PM",
+        "05:26 PM",
+        "late"
+      ],
+      [
+        "flylouisville",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "UA-248-PHX-ORD",
+        "12:57 PM",
+        "01:32 PM",
+        "05:15 PM",
+        "05:34 PM",
+        "late"
+      ],
+      [
+        "quicktrip",
+        "CO-1561-PHX-IAH",
+        "08:05 AM",
+        "08:00 AM",
+        "11:35 AM",
+        "11:32 AM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "AA-3804-PHL-ORD",
+        "02:35 PM",
+        "02:44 PM",
+        "04:05 PM",
+        "03:43 PM",
+        "early"
+      ],
+      [
+        "allegiantair",
+        "UA-397-JFK-SFO",
+        "08:00 AM",
+        "08:29 AM",
+        "11:55 AM",
+        "11:58 AM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "CO-58-DEN-IAH",
+        "11:25 AM",
+        "11:32 AM",
+        "02:50 PM",
+        "03:31 PM",
+        "late"
+      ],
+      [
+        "allegiantair",
+        "UA-5487-SFO-MRY",
+        "10:39 AM",
+        "10:33 AM",
+        "11:19 AM",
+        "11:21 AM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "AA-2312-DFW-DTW",
+        "08:25 PM",
+        "08:25 PM",
+        "11:50 PM",
+        "11:50 PM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "AA-431-MIA-SFO",
+        "08:35 AM",
+        "08:51 AM",
+        "11:50 AM",
+        "11:44 AM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "UA-843-LAX-ORD",
+        "01:55 PM",
+        "02:10 PM",
+        "07:53 PM",
+        "07:58 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "UA-37-EWR-MCO",
+        "01:29 PM",
+        "01:48 PM",
+        "04:17 PM",
+        "04:17 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "UA-6273-YYC-SFO",
+        "07:35 AM",
+        "07:27 AM",
+        "09:43 AM",
+        "08:45 AM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "UA-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "AA-271-MIA-LAX",
+        "11:35 AM",
+        "11:52 AM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "CO-50-CLE-EWR",
+        "02:55 PM",
+        "03:31 PM",
+        "04:49 PM",
+        "05:26 PM",
+        "late"
+      ],
+      [
+        "gofox",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "CO-58-DEN-IAH",
+        "11:25 AM",
+        "11:32 AM",
+        "02:50 PM",
+        "03:31 PM",
+        "late"
+      ],
+      [
+        "gofox",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "gofox",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "gofox",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "gofox",
+        "UA-37-EWR-MCO",
+        "01:29 PM",
+        "01:48 PM",
+        "04:17 PM",
+        "04:17 PM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "UA-3373-IAD-PHL",
+        "08:29 AM",
+        "08:26 AM",
+        "09:24 AM",
+        "09:13 AM",
+        "early"
+      ],
+      [
+        "gofox",
+        "UA-6273-YYC-SFO",
+        "07:35 AM",
+        "07:27 AM",
+        "09:43 AM",
+        "08:45 AM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "UA-382-IAD-LAX",
+        "12:30 PM",
+        "12:35 PM",
+        "03:19 PM",
+        "03:21 PM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-2050-ORD-MIA",
+        "10:40 AM",
+        "11:05 AM",
+        "02:45 PM",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-643-MIA-ORD",
+        "07:10 AM",
+        "07:30 AM",
+        "09:35 AM",
+        "09:31 AM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-643-MIA-ORD",
+        "07:10 AM",
+        "07:30 AM",
+        "09:35 AM",
+        "09:31 AM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-2312-DFW-DTW",
+        "08:25 PM",
+        "08:25 PM",
+        "11:50 PM",
+        "11:50 PM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "UA-3099-PHX-PHL",
+        "11:55 AM",
+        "11:55 AM",
+        "06:17 PM",
+        "05:38 PM",
+        "early"
+      ]
+    ]
+  },
+  "selection": {
+    "columns": [
+      "src",
+      "flight",
+      "sched_dep_time",
+      "act_dep_time",
+      "sched_arr_time",
+      "act_arr_time",
+      "arrival_delay_bucket"
+    ],
+    "data": [
+      [
+        "flylouisville",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "flytecomm",
+        "AA-1544-SAN-ORD",
+        "11:25 AM",
+        "11:40 AM",
+        "05:25 PM",
+        "04:56 PM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "AA-518-MIA-JFK",
+        "06:40 AM",
+        "06:54 AM",
+        "09:25 AM",
+        "09:28 AM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "AA-484-DFW-MIA",
+        "04:15 PM",
+        "04:29 PM",
+        "07:55 PM",
+        "07:39 PM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "AA-3786-IAH-ORD",
+        "04:00 PM",
+        "04:12 PM",
+        "06:40 PM",
+        "06:15 PM",
+        "early"
+      ],
+      [
+        "weather",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "CO-4888-IAH-DAL",
+        "05:30 PM",
+        "05:30 PM",
+        "06:40 PM",
+        "06:40 PM",
+        "on_time"
+      ],
+      [
+        "myrateplan",
+        "AA-1886-BOS-MIA",
+        "10:45 AM",
+        "10:55 AM",
+        "02:20 PM",
+        "01:40 PM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "UA-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "UA-5487-SFO-MRY",
+        "10:39 AM",
+        "10:33 AM",
+        "11:19 AM",
+        "11:21 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-204-LAX-MCO",
+        "11:25 PM",
+        "11:25 PM",
+        "06:55 AM",
+        "06:55 AM",
+        "on_time"
+      ],
+      [
+        "aa",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "CO-63-EWR-IAH",
+        "05:25 PM",
+        "05:22 PM",
+        "08:22 PM",
+        "08:03 PM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-789-ORD-DEN",
+        "01:05 PM",
+        "01:19 PM",
+        "02:35 PM",
+        "03:13 PM",
+        "late"
+      ],
+      [
+        "flylouisville",
+        "AA-1165-JFK-MIA",
+        "06:59 AM",
+        "07:22 AM",
+        "10:34 AM",
+        "10:04 AM",
+        "early"
+      ],
+      [
+        "flights",
+        "UA-2314-ATL-PHL",
+        "02:55 PM",
+        "02:55 PM",
+        "05:00 PM",
+        "04:47 PM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "CO-1088-CLE-IAH",
+        "08:40 AM",
+        "08:40 AM",
+        "10:54 AM",
+        "10:56 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "CO-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "AA-431-MIA-SFO",
+        "08:35 AM",
+        "08:51 AM",
+        "11:50 AM",
+        "11:44 AM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "UA-233-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 AM",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "boston",
+        "CO-58-DEN-IAH",
+        "11:25 AM",
+        "11:32 AM",
+        "02:50 PM",
+        "03:31 PM",
+        "late"
+      ],
+      [
+        "gofox",
+        "UA-2708-EWR-CLT",
+        "02:55 PM",
+        "02:55 PM",
+        "04:53 PM",
+        "04:44 PM",
+        "early"
+      ],
+      [
+        "ua",
+        "UA-2708-EWR-CLT",
+        "02:55 PM",
+        "02:55 PM",
+        "04:53 PM",
+        "04:44 PM",
+        "early"
+      ],
+      [
+        "usatoday",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "11:15 AM",
+        "01:40 PM",
+        "02:00 PM",
+        "late"
+      ],
+      [
+        "airtravelcenter",
+        "UA-6273-YYC-SFO",
+        "07:35 AM",
+        "07:27 AM",
+        "09:43 AM",
+        "08:45 AM",
+        "early"
+      ],
+      [
+        "flightview",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "world-flight-tracker",
+        "CO-1193-EWR-MCO",
+        "09:15 AM",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "flightstats",
+        "UA-382-IAD-LAX",
+        "12:30 PM",
+        "12:35 PM",
+        "03:19 PM",
+        "03:21 PM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-1917-JFK-MCO",
+        "02:55 PM",
+        "03:27 PM",
+        "05:55 PM",
+        "05:43 PM",
+        "early"
+      ],
+      [
+        "gofox",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39 PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "CO-1193-EWR-MCO",
+        "09:15 AM",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "AA-1007-MIA-PHX",
+        "04:55 PM",
+        "05:08 PM",
+        "08:05 PM",
+        "07:55 PM",
+        "early"
+      ],
+      [
+        "usatoday",
+        "UA-1500-IAH-GUA",
+        "08:55 AM",
+        "09:16 AM",
+        "11:45 AM",
+        "11:56 AM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AA-3809-PHX-LAX",
+        "06:00 AM",
+        "06:10 AM",
+        "06:40 AM",
+        "06:19 AM",
+        "early"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "AA-3756-ORD-SLC",
+        "12:15 PM",
+        "12:41 PM",
+        "02:45 PM",
+        "02:50 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "11:15 AM",
+        "01:40 PM",
+        "02:00 PM",
+        "late"
+      ],
+      [
+        "flylouisville",
+        "AA-431-MIA-SFO",
+        "08:35 AM",
+        "08:51 AM",
+        "11:50 AM",
+        "11:44 AM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "CO-1193-EWR-MCO",
+        "09:15 AM",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "CO",
+        "CO-1694-LAX-IAH",
+        "07:15 PM",
+        "07:15 PM",
+        "12:21 AM",
+        "12:21 AM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-3979-CVG-ORD",
+        "07:30 AM",
+        "08:04 AM",
+        "08:00 AM",
+        "08:06 AM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-3063-SLC-LAX",
+        "08:20 PM",
+        "08:39 PM",
+        "09:20 PM",
+        "09:20 PM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "AA-2312-DFW-DTW",
+        "08:25 PM",
+        "08:25 PM",
+        "11:50 PM",
+        "11:50 PM",
+        "on_time"
+      ],
+      [
+        "ua",
+        "UA-3050-PHX-CLT",
+        "11:05 AM",
+        "11:30 AM",
+        "04:57 PM",
+        "05:05 PM",
+        "on_time"
+      ],
+      [
+        "ord",
+        "AA-3859-IAH-ORD",
+        "07:10 AM",
+        "07:16 AM",
+        "09:40 AM",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "orbitz",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-4198-ORD-CLE",
+        "10:40 AM",
+        "10:54 AM",
+        "12:55 PM",
+        "12:50 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "AA-1917-JFK-MCO",
+        "02:55 PM",
+        "03:27 PM",
+        "05:55 PM",
+        "05:43 PM",
+        "early"
+      ],
+      [
+        "gofox",
+        "AA-431-MIA-SFO",
+        "08:35 AM",
+        "08:51 AM",
+        "11:50 AM",
+        "11:44 AM",
+        "early"
+      ],
+      [
+        "weather",
+        "AA-1544-SAN-ORD",
+        "11:25 AM",
+        "11:40 AM",
+        "05:25 PM",
+        "04:56 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "UA-828-SFO-ORD",
+        "11:08 PM",
+        "11:08 PM",
+        "05:11 AM",
+        "05:11 AM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "CO-1023-IAH-DEN",
+        "11:40 AM",
+        "11:56 AM",
+        "01:17 PM",
+        "01:14 PM",
+        "on_time"
+      ],
+      [
+        "orbitz",
+        "AA-2312-DFW-DTW",
+        "08:25 PM",
+        "08:25 PM",
+        "11:50 PM",
+        "11:50 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "06:55 PM",
+        "09:10 PM",
+        "08:53 PM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "UA-5487-SFO-MRY",
+        "10:39 AM",
+        "10:33 AM",
+        "11:19 AM",
+        "11:21 AM",
+        "on_time"
+      ],
+      [
+        "wunderground",
+        "UA-37-EWR-MCO",
+        "01:29 PM",
+        "01:48 PM",
+        "04:17 PM",
+        "04:17 PM",
+        "on_time"
+      ],
+      [
+        "quicktrip",
+        "AA-1522-SFO-ORD",
+        "11:55 PM",
+        "11:55 PM",
+        "05:50 AM",
+        "05:50 AM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "AA-204-LAX-MCO",
+        "11:25 PM",
+        "11:25 PM",
+        "06:55 AM",
+        "06:55 AM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "UA-858-PVG-SFO",
+        "01:45 PM",
+        "01:32 PM",
+        "08:27 AM",
+        "08:02 AM",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "UA-2704-DTW-PHX",
+        "11:15 AM",
+        "11:15 AM",
+        "01:40 PM",
+        "02:00 PM",
+        "late"
+      ],
+      [
+        "quicktrip",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "CO-45-EWR-MIA",
+        "04:00 PM",
+        "03:58 PM",
+        "07:05 PM",
+        "06:36 PM",
+        "early"
+      ],
+      [
+        "flightexplorer",
+        "AA-2268-PHX-ORD",
+        "07:15 AM",
+        "07:22 AM",
+        "11:35 AM",
+        "11:06 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-1544-SAN-ORD",
+        "11:25 AM",
+        "11:40 AM",
+        "05:25 PM",
+        "04:56 PM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-3859-IAH-ORD",
+        "07:10 AM",
+        "07:16 AM",
+        "09:40 AM",
+        "09:32 AM",
+        "early"
+      ],
+      [
+        "orbitz",
+        "CO-63-EWR-IAH",
+        "05:25 PM",
+        "05:22 PM",
+        "08:22 PM",
+        "08:03 PM",
+        "early"
+      ],
+      [
+        "flightstats",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "aa",
+        "AA-1522-SFO-ORD",
+        "11:55 PM",
+        "11:55 PM",
+        "05:50 AM",
+        "05:50 AM",
+        "on_time"
+      ],
+      [
+        "aa",
+        "AA-466-IAH-MIA",
+        "06:00 AM",
+        "06:08 AM",
+        "09:20 AM",
+        "09:05 AM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "AA-649-ORD-SNA",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 PM",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "AA-4330-CVG-ORD",
+        "03:35 PM",
+        "03:36 PM",
+        "04:00 PM",
+        "03:33 PM",
+        "early"
+      ],
+      [
+        "ua",
+        "UA-2726-FLL-PHL",
+        "04:00 PM",
+        "04:00 PM",
+        "06:46 PM",
+        "06:28 PM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "CO-1586-IAH-MCO",
+        "07:00 PM",
+        "07:14 PM",
+        "10:15 PM",
+        "10:29 PM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "CO-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "AA-1544-SAN-ORD",
+        "11:25 AM",
+        "11:40 AM",
+        "05:25 PM",
+        "04:56 PM",
+        "early"
+      ],
+      [
+        "flights",
+        "AA-1007-MIA-PHX",
+        "04:55 PM",
+        "05:08 PM",
+        "08:05 PM",
+        "07:55 PM",
+        "early"
+      ],
+      [
+        "wunderground",
+        "CO-4888-IAH-DAL",
+        "05:30 PM",
+        "05:30 PM",
+        "06:40 PM",
+        "06:40 PM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "UA-664-ORD-PHL",
+        "01:33 PM",
+        "01:31 PM",
+        "04:31 PM",
+        "04:23 PM",
+        "early"
+      ],
+      [
+        "ifly",
+        "AA-789-ORD-DEN",
+        "01:05 PM",
+        "01:19 PM",
+        "02:35 PM",
+        "03:13 PM",
+        "late"
+      ],
+      [
+        "usatoday",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "usatoday",
+        "AA-3804-PHL-ORD",
+        "02:35 PM",
+        "02:44 PM",
+        "04:05 PM",
+        "03:43 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "CO-1614-LAX-IAH",
+        "12:30 AM",
+        "12:41 AM",
+        "05:35 AM",
+        "05:26 AM",
+        "early"
+      ],
+      [
+        "airtravelcenter",
+        "AA-649-ORD-SNA",
+        "01:30 PM",
+        "01:30 PM",
+        "03:50 PM",
+        "03:50 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "AA-446-DFW-PHL",
+        "11:50 AM",
+        "12:12 PM",
+        "03:50 PM",
+        "04:09 PM",
+        "late"
+      ],
+      [
+        "panynj",
+        "AA-85-JFK-SFO",
+        "03:05 PM",
+        "03:36 PM",
+        "06:30 PM",
+        "06:43 PM",
+        "on_time"
+      ],
+      [
+        "flightexplorer",
+        "AA-1733-ORD-PHX",
+        "07:45 PM",
+        "07:58 PM",
+        "10:30 PM",
+        "10:30 PM",
+        "on_time"
+      ],
+      [
+        "boston",
+        "CO-1561-PHX-IAH",
+        "08:05 AM",
+        "08:00 AM",
+        "11:35 AM",
+        "11:32 AM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "UA-2314-ATL-PHL",
+        "02:55 PM",
+        "02:55 PM",
+        "05:00 PM",
+        "04:47 PM",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "UA-3515-IAD-MSP",
+        "08:15 AM",
+        "08:12 AM",
+        "10:06 AM",
+        "09:56 AM",
+        "early"
+      ],
+      [
+        "flytecomm",
+        "AA-518-MIA-JFK",
+        "06:40 AM",
+        "06:54 AM",
+        "09:25 AM",
+        "09:28 AM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "UA-233-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 AM",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "flightexplorer",
+        "UA-397-JFK-SFO",
+        "08:00 AM",
+        "08:29 AM",
+        "11:55 AM",
+        "11:58 AM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "UA-938-DEN-ORD",
+        "04:16 PM",
+        "04:15 PM",
+        "07:35 PM",
+        "07:36 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "AA-415-BOS-ORD",
+        "08:35 AM",
+        "08:56 AM",
+        "10:40 AM",
+        "10:16 AM",
+        "early"
+      ],
+      [
+        "gofox",
+        "CO-1090-BOS-IAH",
+        "09:45 AM",
+        "10:19 AM",
+        "01:16 PM",
+        "01:19 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "UA-233-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 AM",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-2050-ORD-MIA",
+        "10:40 AM",
+        "11:05 AM",
+        "02:45 PM",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "UA-3099-PHX-PHL",
+        "11:55 AM",
+        "11:55 AM",
+        "06:17 PM",
+        "05:38 PM",
+        "early"
+      ],
+      [
+        "aa",
+        "AA-3756-ORD-SLC",
+        "12:15 PM",
+        "12:41 PM",
+        "02:45 PM",
+        "02:50 PM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "UA-382-IAD-LAX",
+        "12:30 PM",
+        "12:35 PM",
+        "03:19 PM",
+        "03:21 PM",
+        "on_time"
+      ],
+      [
+        "flightarrival",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "aa",
+        "AA-446-DFW-PHL",
+        "11:50 AM",
+        "12:12 PM",
+        "03:50 PM",
+        "04:09 PM",
+        "late"
+      ],
+      [
+        "wunderground",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "boston",
+        "AA-3804-PHL-ORD",
+        "02:35 PM",
+        "02:44 PM",
+        "04:05 PM",
+        "03:43 PM",
+        "early"
+      ],
+      [
+        "helloflight",
+        "UA-37-EDI-EWR",
+        "09:05 AM",
+        "08:52 AM",
+        "11:53 AM",
+        "12:09 PM",
+        "late"
+      ],
+      [
+        "businesstravellogue",
+        "UA-828-SFO-ORD",
+        "11:08 PM",
+        "11:08 PM",
+        "05:11 AM",
+        "05:11 AM",
+        "on_time"
+      ],
+      [
+        "myrateplan",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "flights",
+        "UA-257-JFK-SFO",
+        "02:30 PM",
+        "02:26 PM",
+        "06:15 PM",
+        "05:42 PM",
+        "early"
+      ],
+      [
+        "boston",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "flightexplorer",
+        "AA-404-MIA-MCO",
+        "06:45 AM",
+        "06:57 AM",
+        "07:45 AM",
+        "07:40 AM",
+        "early"
+      ],
+      [
+        "mytripandmore",
+        "UA-233-LAX-JFK",
+        "04:25 PM",
+        "04:25 PM",
+        "12:29 AM",
+        "12:29 AM",
+        "on_time"
+      ],
+      [
+        "flights",
+        "AA-3823-LAX-DEN",
+        "09:00 PM",
+        "09:00 PM",
+        "12:15 AM",
+        "12:15 AM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "CO-47-IAH-LAX",
+        "07:10 PM",
+        "08:25 PM",
+        "08:56 PM",
+        "09:52 PM",
+        "late"
+      ],
+      [
+        "allegiantair",
+        "AA-3979-CVG-ORD",
+        "07:30 AM",
+        "08:04 AM",
+        "08:00 AM",
+        "08:06 AM",
+        "on_time"
+      ],
+      [
+        "flightaware",
+        "AA-2957-DFW-CVG",
+        "07:55 AM",
+        "08:04 AM",
+        "11:05 AM",
+        "11:01 AM",
+        "on_time"
+      ],
+      [
+        "flightarrival",
+        "UA-858-PVG-SFO",
+        "01:45 PM",
+        "01:32 PM",
+        "08:27 AM",
+        "08:02 AM",
+        "early"
+      ],
+      [
+        "foxbusiness",
+        "UA-2945-PHL-CLT",
+        "12:00 AM",
+        "03:11 AM",
+        "01:45 PM",
+        "01:15 PM",
+        "early"
+      ],
+      [
+        "businesstravellogue",
+        "UA-858-PVG-SFO",
+        "01:45 PM",
+        "01:32 PM",
+        "08:27 AM",
+        "08:02 AM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-1221-MCO-ORD",
+        "08:00 PM",
+        "08:23 PM",
+        "09:45 PM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "mytripandmore",
+        "CO-50-CLE-EWR",
+        "02:55 PM",
+        "03:31 PM",
+        "04:49 PM",
+        "05:26 PM",
+        "late"
+      ],
+      [
+        "aa",
+        "AA-1221-MCO-ORD",
+        "08:00 PM",
+        "08:23 PM",
+        "09:45 PM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "UA-2945-PHL-CLT",
+        "12:00 AM",
+        "03:11 AM",
+        "01:45 PM",
+        "01:15 PM",
+        "early"
+      ],
+      [
+        "gofox",
+        "AA-1917-JFK-MCO",
+        "02:55 PM",
+        "03:27 PM",
+        "05:55 PM",
+        "05:43 PM",
+        "early"
+      ],
+      [
+        "weather",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "06:55 PM",
+        "09:10 PM",
+        "08:53 PM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "AA-1165-JFK-MIA",
+        "06:59 AM",
+        "07:22 AM",
+        "10:34 AM",
+        "10:04 AM",
+        "early"
+      ],
+      [
+        "panynj",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "AA-1279-DFW-PHX",
+        "01:00 PM",
+        "02:04 PM",
+        "02:35 PM",
+        "03:30 PM",
+        "late"
+      ],
+      [
+        "world-flight-tracker",
+        "UA-397-JFK-SFO",
+        "08:00 AM",
+        "08:29 AM",
+        "11:55 AM",
+        "11:58 AM",
+        "on_time"
+      ],
+      [
+        "allegiantair",
+        "CO-1561-PHX-IAH",
+        "08:05 AM",
+        "08:00 AM",
+        "11:35 AM",
+        "11:32 AM",
+        "on_time"
+      ],
+      [
+        "orbitz",
+        "AA-431-MIA-SFO",
+        "08:35 AM",
+        "08:51 AM",
+        "11:50 AM",
+        "11:44 AM",
+        "early"
+      ],
+      [
+        "myrateplan",
+        "AA-1434-DFW-MCO",
+        "07:15 AM",
+        "07:21 AM",
+        "10:35 AM",
+        "10:36 AM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "UA-3373-IAD-PHL",
+        "08:29 AM",
+        "08:26 AM",
+        "09:24 AM",
+        "09:13 AM",
+        "early"
+      ],
+      [
+        "quicktrip",
+        "AA-1917-JFK-MCO",
+        "02:55 PM",
+        "03:27 PM",
+        "05:55 PM",
+        "05:43 PM",
+        "early"
+      ],
+      [
+        "flylouisville",
+        "AA-204-LAX-MCO",
+        "11:25 PM",
+        "11:25 PM",
+        "06:55 AM",
+        "06:55 AM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-2050-ORD-MIA",
+        "10:40 AM",
+        "11:05 AM",
+        "02:45 PM",
+        "02:46 PM",
+        "on_time"
+      ],
+      [
+        "world-flight-tracker",
+        "AA-4307-ORD-DTW",
+        "06:45 PM",
+        "06:55 PM",
+        "09:10 PM",
+        "08:53 PM",
+        "early"
+      ],
+      [
+        "flightview",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "weather",
+        "AA-271-MIA-LAX",
+        "11:35 AM",
+        "11:52 AM",
+        "02:25 PM",
+        "02:27 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "AA-2525-DFW-MIA",
+        "07:25 AM",
+        "07:39 AM",
+        "11:10 AM",
+        "11:06 AM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "CO-52-IAH-LAX",
+        "07:35 AM",
+        "07:29 AM",
+        "09:21 AM",
+        "09:14 AM",
+        "early"
+      ],
+      [
+        "flightwise",
+        "AA-789-ORD-DEN",
+        "01:05 PM",
+        "01:19 PM",
+        "02:35 PM",
+        "03:13 PM",
+        "late"
+      ],
+      [
+        "wunderground",
+        "AA-1640-MIA-MCO",
+        "06:30 PM",
+        "06:30 PM",
+        "07:25 PM",
+        "07:25 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "UA-397-JFK-SFO",
+        "08:00 AM",
+        "08:29 AM",
+        "11:55 AM",
+        "11:58 AM",
+        "on_time"
+      ],
+      [
+        "helloflight",
+        "AA-3063-SLC-LAX",
+        "08:20 PM",
+        "08:39 PM",
+        "09:20 PM",
+        "09:20 PM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "UA-3925-IAD-ORF",
+        "08:41 AM",
+        "08:42 AM",
+        "09:54 AM",
+        "09:43 AM",
+        "early"
+      ],
+      [
+        "ifly",
+        "CO-58-DEN-IAH",
+        "11:25 AM",
+        "11:32 AM",
+        "02:50 PM",
+        "03:31 PM",
+        "late"
+      ],
+      [
+        "quicktrip",
+        "AA-4198-ORD-CLE",
+        "10:40 AM",
+        "10:54 AM",
+        "12:55 PM",
+        "12:50 PM",
+        "early"
+      ],
+      [
+        "flytecomm",
+        "AA-1221-MCO-ORD",
+        "08:00 PM",
+        "08:23 PM",
+        "09:45 PM",
+        "09:53 PM",
+        "on_time"
+      ],
+      [
+        "flytecomm",
+        "UA-843-LAX-ORD",
+        "01:55 PM",
+        "02:10 PM",
+        "07:53 PM",
+        "07:58 PM",
+        "on_time"
+      ],
+      [
+        "flylouisville",
+        "AA-3063-SLC-LAX",
+        "08:20 PM",
+        "08:39 PM",
+        "09:20 PM",
+        "09:20 PM",
+        "on_time"
+      ],
+      [
+        "flightstats",
+        "AA-4344-ORD-DTW",
+        "11:45 AM",
+        "12:13 PM",
+        "02:00 PM",
+        "02:10 PM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "UA-854-SFO-IAH",
+        "07:53 AM",
+        "07:49 AM",
+        "01:39 PM",
+        "01:30 PM",
+        "early"
+      ],
+      [
+        "flytecomm",
+        "UA-414-LAX-SFO",
+        "06:00 AM",
+        "05:56 AM",
+        "07:23 AM",
+        "07:17 AM",
+        "early"
+      ],
+      [
+        "panynj",
+        "CO-1561-PHX-IAH",
+        "08:05 AM",
+        "08:00 AM",
+        "11:35 AM",
+        "11:32 AM",
+        "on_time"
+      ],
+      [
+        "businesstravellogue",
+        "AA-3468-CVG-MIA",
+        "07:00 AM",
+        "07:25 AM",
+        "09:55 AM",
+        "09:45 AM",
+        "early"
+      ],
+      [
+        "mytripandmore",
+        "AA-1664-MIA-ATL",
+        "10:15 AM",
+        "10:18 AM",
+        "12:10 PM",
+        "11:56 AM",
+        "early"
+      ],
+      [
+        "usatoday",
+        "CO-1193-EWR-MCO",
+        "09:15 AM",
+        "09:14 AM",
+        "12:18 PM",
+        "12:09 PM",
+        "early"
+      ],
+      [
+        "travelocity",
+        "AA-400-DFW-JFK",
+        "10:40 AM",
+        "11:01 AM",
+        "02:59 PM",
+        "03:04 PM",
+        "on_time"
+      ],
+      [
+        "foxbusiness",
+        "AA-3-JFK-LAX",
+        "12:00 PM",
+        "12:11 PM",
+        "03:15 PM",
+        "03:16 PM",
+        "on_time"
+      ],
+      [
+        "panynj",
+        "AA-404-MIA-MCO",
+        "06:45 AM",
+        "06:57 AM",
+        "07:45 AM",
+        "07:40 AM",
+        "early"
+      ],
+      [
+        "flightaware",
+        "AA-789-ORD-DEN",
+        "01:05 PM",
+        "01:19 PM",
+        "02:35 PM",
+        "03:13 PM",
+        "late"
+      ],
+      [
+        "airtravelcenter",
+        "AA-2525-DFW-MIA",
+        "07:25 AM",
+        "07:39 AM",
+        "11:10 AM",
+        "11:06 AM",
+        "on_time"
+      ],
+      [
+        "gofox",
+        "UA-62-IAH-EWR",
+        "02:30 PM",
+        "02:48 PM",
+        "07:03 PM",
+        "07:10 PM",
+        "on_time"
+      ],
+      [
+        "flightview",
+        "AA-616-DFW-DTW",
+        "09:05 AM",
+        "10:10 AM",
+        "12:35 PM",
+        "01:27 PM",
+        "late"
+      ],
+      [
+        "ifly",
+        "AA-3979-CVG-ORD",
+        "07:30 AM",
+        "08:04 AM",
+        "08:00 AM",
+        "08:06 AM",
+        "on_time"
+      ],
+      [
+        "orbitz",
+        "UA-2830-MCO-CLT",
+        "03:27 PM",
+        "03:27 PM",
+        "05:05 PM",
+        "05:17 PM",
+        "on_time"
+      ],
+      [
+        "airtravelcenter",
+        "AA-415-BOS-ORD",
+        "08:35 AM",
+        "08:56 AM",
+        "10:40 AM",
+        "10:16 AM",
+        "early"
+      ],
+      [
+        "aa",
+        "AA-616-DFW-DTW",
+        "09:05 AM",
+        "10:10 AM",
+        "12:35 PM",
+        "01:27 PM",
+        "late"
+      ]
+    ]
+  },
+  "encoder": {
+    "features": [
+      "src",
+      "flight",
+      "sched_dep_time",
+      "act_dep_time",
+      "sched_arr_time",
+      "act_arr_time"
+    ],
+    "label": "arrival_delay_bucket",
+    "columns": {
+      "src": {
+        "kind": "categorical",
+        "vocabulary": [
+          "aa",
+          "",
+          "ba",
+          "a",
+          "helloflight",
+          "jellofipght",
+          "helbloflight",
+          "hellozlight",
+          "boston",
+          "bston",
+          "bostocn",
+          "weather",
+          "weathr",
+          "weatheq",
+          "airtravelcenter",
+          "flightview",
+          "flightstatj",
+          "flightstpats",
+          "flightsats",
+          "ligtstats",
+          "flightstats",
+          "panynj",
+          "paynj",
+          "panyngj",
+          "zpanynj",
+          "flightexplorer",
+          "flights",
+          "fxlights",
+          "flghts",
+          "flightarrival",
+          "fligharrivla",
+          "flightwise",
+          "travelocity",
+          "traveloctiy",
+          "travelociyt",
+          "foxbusiness",
+          "fobxusines",
+          "afoxbusinass",
+          "foxbusinses",
+          "foxbussness",
+          "foxbusniess",
+          "usatoday",
+          "myrateplan",
+          "mnrateplan",
+          "myateplan",
+          "orbiz",
+          "rrbtz",
+          "oobitz",
+          "orbitz",
+          "oribitz",
+          "orbtz",
+          "OC",
+          "ifly",
+          "flytecomm",
+          "mytripjandmore",
+          "mytripandmore",
+          "or",
+          "orj",
+          "ord",
+          "wunderground",
+          "wnunderground",
+          "ua",
+          "flylouisville",
+          "flyouisvill",
+          "flyluoisville",
+          "flylouivsille",
+          "flyloisville",
+          "quicktrip",
+          "quicktrvip",
+          "allegiantair",
+          "llegiantair",
+          "allegidantaiqr",
+          "lalegiantair",
+          "allegianttair",
+          "aullegiantair",
+          "allgiantair",
+          "wallegiantair",
+          "businesstravellogue",
+          "bsinesstravellogue",
+          "businesstavellogue",
+          "den",
+          "gobfox",
+          "gofox",
+          "gofolx",
+          "flightaware",
+          "olightaware",
+          "world-flight-tracker",
+          "mco",
+          "CO",
+          "dfw",
+          "phl"
+        ],
+        "unknown": -1
+      },
+      "flight": {
+        "kind": "categorical",
+        "vocabulary": [
+          "",
+          "dAA-3979-CVG-ORD",
+          "AA-4344-ORD-DTW",
+          "AA-2050-ORD-zMIA",
+          "AA-3823-pLAX-DEN",
+          "AA-3809-PHX-LAX",
+          "AA-518-MIA-JFK",
+          "AA-204-LAX-MCO",
+          "UA-248-PHX-ORD",
+          "UA-843-LAX-ORD",
+          "UA-858-PjG-SFO",
+          "AA-228-PHX-ORD",
+          "AA-2957-DFW-CVpG",
+          "UA2-8u0-MCO-CLT",
+          "UA-382-IADt-LAX",
+          "AA-x330-CVG-ORD",
+          "AA-3756-ORD-SLC",
+          "CO-4888-IqAH-DAL",
+          "AA-3063-SLC-LAX",
+          "UA-62-IAH-oEWR",
+          "AA-415-BOS-ORD",
+          "AA-59-JFK-SFO",
+          "AA-3859-IAH-ORD",
+          "AA-3468-CVG-MIA",
+          "AA-484-DFW-MIA",
+          "AA-2525-DFW-MIA",
+          "AA-1434-DFW-MCO",
+          "AA-3-JFK-LAg",
+          "AA-1221-MCO-ORD",
+          "UA-233-LAX-JFK",
+          "AA-2050-ORD-MIA",
+          "AA-85-JFK-SFO",
+          "AA-222-LAX-BOS",
+          "sAA-3-JFK-LAX",
+          "UA-2830-MCO-CLT",
+          "AA-4b4-DFW-MIA",
+          "UA-2314-ATL-PHL",
+          "AA-400-DFW-JFK",
+          "AA-a04-bMIA-MCO",
+          "UA-938-DEN-ORD",
+          "UA-2515-DFW-CLT",
+          "AA-1522-SFO-ORD",
+          "UA-3515-IAD-MSP",
+          "UA-257-JFK-SFO",
+          "AA-4330-CVG-ORD",
+          "AA-3756-ORD-SL",
+          "UA-6h273-YYC-SFO",
+          "UA-858-PVG-SFO",
+          "AA-2268-PHX-pORD",
+          "AA-2957-DFW-CVG",
+          "AA-4307-ORD-DTW",
+          "AA-3809-PeHXLAX",
+          "Cd-58-DEN-IAH",
+          "UA-2945-PHL-CLT",
+          "UA-233-LAX-JK",
+          "wAA-3979-CVG-ORD",
+          "UA-3099-PHX-PHL",
+          "AA-3859-IAH-OlD",
+          "CO-50nCL-EEWR",
+          "A-A2050-ORD-MIA",
+          "UA-37-EWR-MCO",
+          "AA-1544-SAN-ORD",
+          "AA-3k86-IAH-ORD",
+          "AA-4198-ORD-CLE",
+          "UA-325-IADO-RF",
+          "AAs3809-PHX-LAX",
+          "CO-62-IAH-EWR",
+          "AA-404-MIA-MCO",
+          "UA-414-LAX-SFO",
+          "CO-161i4-LAX-IAH",
+          "AA-44-DFaW-MIA",
+          "CO-1561-PHX-IA",
+          "A-46lqIAH-MIA",
+          "AA-1279-DFW-PHX",
+          "CO-16-LAX-EWR",
+          "UA-23e3-LAX-JFK",
+          "AA-2312-DFW-DTW",
+          "AA-2268-PHX-ORD",
+          "AA-44-DFW-MIA",
+          "AA-466-IAH-MIA",
+          "UA-854-SFO-IAH",
+          "AA-3859-IAH-OR",
+          "CO-1090-BOS-IAH",
+          "CO-62-IAfH-EWR",
+          "AA-1522aSFO-ORD",
+          "UA-6273-YYC-SFO",
+          "UA-62-IAH-EWR",
+          "AA-789-ORD-DEN",
+          "CO-1561-PHX-IAH",
+          "UA-664-ORD-PHL",
+          "UA-2704-DTW-PHX",
+          "CO-47-IAH-LAX",
+          "AA-303-SLC-LAX",
+          "AU-938-DEN-RD",
+          "AA-1640-MIA-MCO",
+          "CO-62-IAHEWR",
+          "CO-1250-MIA-IAH",
+          "AA-1917-JFK-MCO",
+          "AA-3786-IAH-ORD",
+          "AA-39x9-CVG-ORD",
+          "AA-3-JFK-LaX",
+          "AA-378-6IAH-ORD",
+          "UA-3925-IAD-ORF",
+          "CO-52-IAH-LAX",
+          "CO-15y1-PHX-IAH",
+          "UA-3373-IAD-PHL",
+          "AA-3804-PHL-ORD",
+          "CO-58-DEN-IAH",
+          "CO-1023-IAH-DEN",
+          "AA-1664-MIA-ATL",
+          "UA-u382-IAD-LAX",
+          "UA-828-SFO-ORD",
+          "U-A62-IAH-EWR",
+          "AA-271-MgIA-LAX",
+          "AA-446-DFW-PHL",
+          "CO-1694-LAX-IAH",
+          "UA-2906-PHL-MCO",
+          "UA-d664-ORD-PxHL",
+          "AA-4277-CVG-JFK",
+          "mA-3786I-AH-ORD",
+          "CO-58-DEN-iIAH",
+          "UA-3515-IAD-qMSP",
+          "AA-3468C-VG-MIA",
+          "CO-1193-EWR-MCO",
+          "AAw58-JFK-SFO",
+          "CO-45-EWR-MIA",
+          "AA-h375-ORD-SLC",
+          "AA-1221-MCO-OdD",
+          "AAz3823-LAX-DEN",
+          "AA-271-MIA-LAX",
+          "UA-2726-FLL-PHL",
+          "AA-3823-LAX-DEN",
+          "AA-649-ORD-SNA",
+          "AA-3979-CVG-ORD",
+          "UA-3050-PHX-CLT",
+          "CO-1586-IAH-MCO",
+          "UA-382-IAD-LAX",
+          "UA-2708-EWR-CLT",
+          "AA-1733-ORD-PHX",
+          "UA-397-JFK-SFO",
+          "UA-5487-SFO-MRY",
+          "AA-431-MIA-SFO",
+          "AA-643-MIA-ORD",
+          "AA-1165-JFK-MIA",
+          "AA-1007-MIA-PHX",
+          "CO-89-IAH-EWR",
+          "UA-37-EDI-EWR",
+          "CO-1614-LAX-IAH",
+          "AA-3-JFK-LAX",
+          "AA-3842-MSP-ORD",
+          "CO-50-CLE-EWR"
+        ],
+        "unknown": -1
+      },
+      "sched_dep_time": {
+        "kind": "categorical",
+        "vocabulary": [
+          "07:10 AM",
+          "7:3f AM",
+          "11:45 AM",
+          "10:40 AM",
+          "",
+          "0v6:00 AM",
+          "06:40 AM",
+          "11u:25 PM",
+          "12:57 MP",
+          "07:15 PM",
+          "01:55 aM",
+          "01:45 PM",
+          "02:35 PM",
+          "07:55 AM",
+          "07:1 AM",
+          "07:z10 AM",
+          "03:27 PM",
+          "06:30 PM",
+          "07:35 AM",
+          "12:15 PM",
+          "05t30 PM",
+          "80:20 PM",
+          "11:25 PM",
+          "11:p25 PM",
+          "07:r0 oM",
+          "04:15 PM",
+          "04:x16 PM",
+          "10:40 A",
+          "12:57 PM",
+          "03:05 PM",
+          "11:55 PM",
+          "12:00 PM",
+          "r0327 PM",
+          "04:15k PM",
+          "09:45 AM",
+          "9:45 AM",
+          "07:15 AM",
+          "07:05 AM",
+          "10:40 xAM",
+          "1a1:40 AM",
+          "08:15 AM",
+          "0335 PM",
+          "01:55 PM",
+          "08:25 PM",
+          "08:41 AM",
+          "02:55 PM",
+          "06:45 P",
+          "11:p0 AM",
+          "04:25 PM",
+          "07:25 AM",
+          "11:55 AM",
+          "06s:00 AM",
+          "11:25 AM",
+          "06:45 PM",
+          "06:00 AM",
+          "02:30 PM",
+          "06:45s AcM",
+          "08:05 AM",
+          "0u:00 PM",
+          "10:40 Ad",
+          "10:25 AM",
+          "rs08:25 PsM",
+          "01:30 PM",
+          "0:5y PM",
+          "07f15 AM",
+          "06:45 Pf",
+          "07:53 AM",
+          "01:05 PM",
+          "0305 PM",
+          "0:53 PM",
+          "09g45 MA",
+          "0d:n05 AM",
+          "11:15 AM",
+          "04:00 PM",
+          "0g:33 qM",
+          "07x10 PM",
+          "08:29 AM",
+          "08:20 PM",
+          "04:15 Pc",
+          "04:16 PM",
+          "0:30 PM",
+          "40:00 PM",
+          "01:33 PM",
+          "08:35 AM",
+          "04:b00 PM",
+          "08:41 fM",
+          "03:50 PM",
+          "01:29 PuM",
+          "v07:5 AM",
+          "07:10 PM",
+          "03:35 PM",
+          "03:5g0 PM",
+          "11:08 PM",
+          "08:29 Ap",
+          "08:55 AM",
+          "11:55 Pb",
+          "11:40 AM",
+          "12:30 PM",
+          "01:29 PM",
+          "02:53 PM",
+          "07:00 AM",
+          "b11:40 AM",
+          "01:29 d",
+          "2:30 PM",
+          "07:00 PM",
+          "03:27iM",
+          "11:50 AM",
+          "07:05 A",
+          "12:10 PM",
+          "04:00a PM",
+          "11:05 pM",
+          "09:15 AqM",
+          "03:05 Py",
+          "12:15 lM",
+          "04i:5u5 PM",
+          "08:00 PM",
+          "06:45 AM",
+          "09:00 PM",
+          "12:00 AM",
+          "07:30 AM",
+          "11:05 AM",
+          "10:15 AM",
+          "11:35 AM",
+          "09:15 AM",
+          "07:45 PM",
+          "08:00 AM",
+          "10:39 AM",
+          "06:59 AM",
+          "04:55 PM",
+          "01:00 PM",
+          "09:05 AM",
+          "12:30 AM"
+        ],
+        "unknown": -1
+      },
+      "act_dep_time": {
+        "kind": "categorical",
+        "vocabulary": [
+          "",
+          "08:04 AM",
+          "12:13 PM",
+          "07:14 PM",
+          "06:10 AM",
+          "06:54 AM",
+          "11:25 PM",
+          "09:14 AM",
+          "01:32 PM",
+          "08:0 AM",
+          "07:39 A",
+          "07:31 AM",
+          "06:30 PM",
+          "12:41 PM",
+          "08:39 PM",
+          "0v2:48 PM",
+          "08:56 AM",
+          "07:16 AM",
+          "11:25w PM",
+          "07:25 AM",
+          "072:1 AM",
+          "12:u11 PM",
+          "04:25 PM",
+          "024:4 PM",
+          "06:02 AM",
+          "02:44 PM",
+          "05:08 PM",
+          "03:36 PM",
+          "70:31 AM",
+          "12:11 Pb",
+          "03:27 PM",
+          "02:55 PM",
+          "11:01 AM",
+          "05:56 AM",
+          "10:19 AM",
+          "07:21 AM",
+          "07:05 AM",
+          "1h:55 PM",
+          "x8:12 AM",
+          "02:26 PM",
+          "08:00 AM",
+          "07:30 AM",
+          "08:25 vM",
+          "07:2a7 AM",
+          "01:48 Pi",
+          "0k:04 AM",
+          "03:31 PM",
+          "10:54 AM",
+          "04:e9 PM",
+          "06:55PM",
+          "08:23 PM",
+          "60:10 AM",
+          "11:32 MA",
+          "03:11AM",
+          "07:39 AM",
+          "0u6:10 AM",
+          "01:48 PM",
+          "11:40 AM",
+          "04:j12 PM",
+          "11:15 AM",
+          "02:48 PM",
+          "06:57 Az",
+          "12:41 AM",
+          "04:29 PM",
+          "06:08 AM",
+          "11:05 AM",
+          "02:01 PM",
+          "04:15 PM",
+          "05:56 M",
+          "11:55 PM",
+          "12:10 PM",
+          "01:30 PM",
+          "06d:10 AM",
+          "04:k29 PM",
+          "06:55 PM",
+          "07:49 AM",
+          "12:41 sPM",
+          "11:55PM",
+          "07:2hAM",
+          "08:42 AM",
+          "10:10 AM",
+          "01:31 PM",
+          "072:7 AM",
+          "03:58 PM",
+          "z0:18 AM",
+          "10:20 AM",
+          "7:16 AM",
+          "04:1y PM",
+          "08:2z6 AM",
+          "10:b1 PM",
+          "02:0 4PM",
+          "12:11 PM",
+          "04:12 PM",
+          "0:248PM",
+          "07:29 AM",
+          "08:25 PM",
+          "03:3 PwM",
+          "07:15 PM",
+          "11:32 AM",
+          "11:30 AM",
+          "12:3 5PM",
+          "03:01 PM",
+          "10i:48 PM",
+          "07:22 xA",
+          "g2:04 PM",
+          "2:12 PM",
+          "0n7:15 PM",
+          "u11:30 AM",
+          "9:14d AM",
+          "02:26 MP",
+          "09:00 PM",
+          "11:52 AM",
+          "07:22 AM",
+          "06:57 AM",
+          "04:00 PM",
+          "12:12 PM",
+          "03:11 AM",
+          "08:26 AM",
+          "10:18 AM",
+          "11:08 PM",
+          "12:35 PM",
+          "11:56 AM",
+          "07:58 PM",
+          "08:29 AM",
+          "10:33 AM",
+          "08:51 AM",
+          "07:27 AM",
+          "02:04 PM",
+          "08:52 AM",
+          "04:28 PM",
+          "11:55 AM",
+          "06:56 AM",
+          "02:10 PM"
+        ],
+        "unknown": -1
+      },
+      "sched_arr_time": {
+        "kind": "categorical",
+        "vocabulary": [
+          "",
+          "08:00 AM",
+          "02:45 M",
+          "09:25 AM",
+          "06n5 AM",
+          "04d:57 PM",
+          "7:53 PM",
+          "12:18 PM",
+          "08:27 AM",
+          "11:05 AM",
+          "05:05 PM",
+          "07:23 Ap",
+          "07:25 PM",
+          "05:15 PdM",
+          "09:0 PM",
+          "10:45 AM",
+          "03:30 PM",
+          "06:55 AM",
+          "0b:55 AM",
+          "10:35 AM",
+          "03:15 PM",
+          "09:35 AM",
+          "09:45 PM",
+          "10:20 AM",
+          "03:30 lM",
+          "03:15b PM",
+          "07:55 PM",
+          "02:59 PM",
+          "01:16 PM",
+          "07:45 AM",
+          "12:55 PM",
+          "07:35 PM",
+          "10:31 AM",
+          "05:50 AM",
+          "06:15 PM",
+          "1:50 PM",
+          "09:43 MA",
+          "04:05 PM",
+          "11:35 AM",
+          "09:40 AM",
+          "09:10 PM",
+          "09:55 AM",
+          "02:50 PM",
+          "01:45 MP",
+          "12:29 M",
+          "11:10 A",
+          "06:17 PM",
+          "06:40v AM",
+          "0:45 AM",
+          "04:17 PM",
+          "09:54 AM",
+          "07:23 AM",
+          "05:35 AM",
+          "70:55 PM",
+          "09:02 AM",
+          "02:54 PM",
+          "0753 PM",
+          "09w45 PM",
+          "06:44 PM",
+          "50:50 AM",
+          "11:50 PM",
+          "03:50 Pj",
+          "04:53 PM",
+          "06:40 AM",
+          "07:55 M",
+          "01:39PM",
+          "03:f19 PM",
+          "01:6 PM",
+          "02:00 PM",
+          "02:45 PM",
+          "0725 PM",
+          "02:35 P",
+          "12:35 PM",
+          "02:20 PM",
+          "40:31 Pl",
+          "09:43 AM",
+          "07:05 PM",
+          "09:24A M",
+          "05:00P M",
+          "09:20 PM",
+          "12:21 Ax",
+          "033:0 PM",
+          "7:03 PM",
+          "04:48 PM",
+          "05:55 PM",
+          "06:40 PM",
+          "06:23 PM",
+          "04:31 PM",
+          "01:40 PM",
+          "90:21 AM",
+          "11:45 AM",
+          "01:1m PM",
+          "04:7 PM",
+          "1q:10 PM",
+          "03:19 PM",
+          "04:00 PM",
+          "12:3 PM",
+          "07:03 PM",
+          "01:17 PM",
+          "09:20 hA",
+          "09:1 PM",
+          "05:11 AM",
+          "02:25 PM",
+          "03:50 PM",
+          "06:t4 Px",
+          "10:06 AM",
+          "07:03PM",
+          "04:57 PM",
+          "06:30 MP",
+          "0:245 PM",
+          "06:15PM",
+          "09:4 5dM",
+          "12:15 AM",
+          "06:30 PM",
+          "06:46 PM",
+          "01:39 PM",
+          "01:45 PM",
+          "12:29 AM",
+          "11:10 AM",
+          "08:56 PM",
+          "05:15 PM",
+          "09:24 AM",
+          "12:10 PM",
+          "10:15 PM",
+          "09:20 AM",
+          "02:15 PM",
+          "10:40 AM",
+          "10:30 PM",
+          "11:55 AM",
+          "11:19 AM",
+          "11:50 AM",
+          "10:34 AM",
+          "05:00 PM",
+          "08:05 PM",
+          "12:21 AM",
+          "02:35 PM",
+          "11:53 AM",
+          "09:21 AM",
+          "07:30 AM",
+          "07:53 PM",
+          "04:49 PM"
+        ],
+        "unknown": -1
+      },
+      "act_arr_time": {
+        "kind": "categorical",
+        "vocabulary": [
+          "09:32 AM",
+          "",
+          "02:10 PM",
+          "12:15 AM",
+          "06:55 MA",
+          "11:32 AM",
+          "07:58 PM",
+          "12:09 PM",
+          "0:802n AM",
+          "11:06 AM",
+          "11:01 AM",
+          "11:12 AM",
+          "03:1 P4M",
+          "09:14 AM",
+          "02:50 PM",
+          "06:40 PnM",
+          "0g:20 PM",
+          "07:10 PM",
+          "10:1k6 AM",
+          "06:55 xAM",
+          "11:o6 AM",
+          "05m42 PM",
+          "03:16 PM",
+          "09:31 AM",
+          "09:53 MP",
+          "12:29 AM",
+          "10:27 AM",
+          "05:34 PM",
+          "07:55 PM",
+          "06:4f MP",
+          "05e17 MP",
+          "07:39 PM",
+          "04:47 PM",
+          "03:04 PM",
+          "07:17 AM",
+          "01:19 PM",
+          "10:36 AM",
+          "07:36 PM",
+          "02:46 PM",
+          "09:56 AM",
+          "05:4r2 PM",
+          "06:43 PM",
+          "10:16 An",
+          "11:0 PM",
+          "00: 2AM",
+          "0:343 PM",
+          "09:32m AM",
+          "08:53 PM",
+          "09:53 PM",
+          "0:19 AM",
+          "04:09 PM",
+          "01:15 PM",
+          "07:25 PM",
+          "11z:06 AM",
+          "053:8lPM",
+          "06:19 AM",
+          "11:12 zM",
+          "05:2j6 PM",
+          "04:17 PM",
+          "04:56 PmM",
+          "06:15 PM",
+          "12:50 PM",
+          "09:43 AM",
+          "k09:32 AM",
+          "11:0 AM",
+          "07:10 oM",
+          "09z:05 AM",
+          "09:c3 PM",
+          "12:9 AM",
+          "1:50 PM",
+          "03:50 PM",
+          "04:44 PM",
+          "01:30 PM",
+          "07j:17 AM",
+          "09:28 AM",
+          "01:27 PM",
+          "01:40 PM",
+          "03:04nPM",
+          "06:36 PM",
+          "09:13 AM",
+          "044:7 PM",
+          "09:20 PM",
+          "05:50 AM",
+          "12:21A M",
+          "06p34 PM",
+          "03:14 PM",
+          "05:43jjPM",
+          "04:23 PM",
+          "11:23s AM",
+          "09:5 PM",
+          "03:33 tM",
+          "m9:31 AM",
+          "12b:09 PM",
+          "08:q3 PM",
+          "03:31 PM",
+          "01:14 PM",
+          "09:14 MA",
+          "d7:10 PM",
+          "01:1 PM",
+          "09:05 AM",
+          "08:5g3 PM",
+          "02:27 PM",
+          "05:11 Ay",
+          "10:29 PM",
+          "05:17 PM",
+          "12m2 1AM",
+          "10:47 AM",
+          "01:43 PM",
+          "03:31 PsM",
+          "09:45 AM",
+          "0:42 PM",
+          "07:40 AM",
+          "06:28 PM",
+          "02:00 PM",
+          "08:06 AM",
+          "09:52 PM",
+          "05:05 PM",
+          "11:56 AM",
+          "05:11 AM",
+          "05:42 PM",
+          "03:21 PM",
+          "10:16 AM",
+          "10:30 PM",
+          "11:58 AM",
+          "11:21 AM",
+          "11:50 PM",
+          "11:44 AM",
+          "08:45 AM",
+          "10:04 AM",
+          "06:55 AM",
+          "12:21 AM",
+          "03:30 PM",
+          "05:26 AM",
+          "04:59 PM",
+          "06:38 PM",
+          "05:38 PM",
+          "07:51 AM",
+          "05:26 PM",
+          "03:43 PM"
+        ],
+        "unknown": -1
+      }
+    },
+    "labels": [
+      "early",
+      "late",
+      "on_time"
+    ]
+  },
+  "label": "arrival_delay_bucket",
+  "features": [
+    "src",
+    "flight",
+    "sched_dep_time",
+    "act_dep_time",
+    "sched_arr_time",
+    "act_arr_time"
+  ],
+  "training_config": {
+    "finetune_epochs": 3,
+    "finetune_lr": 1e-05,
+    "finetune_steps_per_epoch": 8,
+    "finetune_query_fraction": 0.3,
+    "finetune_n_estimators": 1,
+    "context_sampling": true,
+    "early_stop_patience": 3,
+    "seed": 0
+  },
+  "checkpoint_reference_indices": [
+    2,
+    3,
+    8,
+    10,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    49,
+    51,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    64,
+    66,
+    68,
+    71,
+    73,
+    75,
+    77,
+    78,
+    79,
+    80,
+    81,
+    83,
+    85,
+    87,
+    88,
+    90,
+    96,
+    104,
+    105,
+    106,
+    108,
+    110,
+    111,
+    113,
+    119,
+    124,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    136,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    146,
+    147,
+    151,
+    153,
+    154,
+    157,
+    161,
+    164
+  ],
+  "selection_reference_indices": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    14,
+    21,
+    22,
+    23,
+    33,
+    36,
+    37,
+    38,
+    40,
+    46,
+    47,
+    48,
+    50,
+    52,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65,
+    67,
+    69,
+    70,
+    72,
+    74,
+    76,
+    82,
+    84,
+    86,
+    89,
+    91,
+    92,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    107,
+    109,
+    112,
+    114,
+    115,
+    116,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    127,
+    132,
+    135,
+    137,
+    144,
+    145,
+    148,
+    149,
+    150,
+    152,
+    155,
+    156,
+    158,
+    159,
+    160,
+    162,
+    163,
+    165,
+    166,
+    167
+  ],
+  "query_role_override": "retrospective_ideal_test_visualization",
+  "not_deployable": true
+}

@@ -1,0 +1,6 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+tax,support_set,mixture,0.4,0,nofix,0.8683,900,0,0,0,0,0,0.0,,22.15,,ok,,0,nan,,0,e9b_tabicl,0.8688,,600,500,0,0.0,22.15
+tax,support_set,mixture,0.4,0,clean,0.8683,900,900,0,0,900,5903,0.0,,19.53,,ok,,0,nan,,0,e9b_tabicl,0.8688,,600,500,0,0.0,19.53
+tax,support_set,mixture,0.4,0,rho_loss,0.7817,900,0,270,0,270,0,0.0,,15.93,rho_loss,ok,,0,nan,,0,e9b_tabicl,0.7809,,600,500,0,0.33,15.6
+tax,support_set,mixture,0.4,0,influence,0.8217,900,0,270,0,270,0,0.0,,15.47,influence,ok,,0,nan,,0,e9b_tabicl,0.8212,,600,500,0,0.34,15.12
+tax,support_set,mixture,0.4,0,carveprep,0.8683,900,0,0,0,0,0,0.0,,1506.0,nofix,ok,,0,nan,,0,e9b_tabicl,0.8688,,600,500,0,1486.68,19.32

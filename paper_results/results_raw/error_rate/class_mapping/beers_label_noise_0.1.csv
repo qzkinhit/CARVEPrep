@@ -1,0 +1,3 @@
+dataset,consumer,error_type,rho,seed,strategy,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,wall_seconds,chosen_policy,status,error,balanced_acc,cells_changed,mis_rewrite_rate,actual_cell_error_rate,actual_record_error_rate,actual_label_error_rate
+beers,train_set,label_noise,0.1,0,carveprep,0.5717,900,0,135,0,529.76,carveprep@0.15,ok,,0.23387207058174803,0,nan,0.025,0.1,0.1
+beers,support_set,label_noise,0.1,0,carveprep,0.575,900,0,135,0,516.86,carveprep@0.15,ok,,0.23975440509311477,0,nan,0.025,0.1,0.1

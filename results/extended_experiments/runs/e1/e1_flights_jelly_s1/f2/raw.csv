@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+flights,train_set,mixture,0.4,1,jellyfish,0.7617,900,899,0,0,899,3039,0.6729,,470.72,jellyfish,ok,,0,0.796,3,0,ms,0.7271,0.72,600,500,0,432.75,37.97
+flights,train_set,mixture,0.4,1,jellyfish,0.775,900,899,0,0,899,3039,0.6729,,470.97,jellyfish,ok,,1,0.794,3,0,ms,0.7061,0.7149,600,500,0,432.75,38.21
+flights,train_set,mixture,0.4,1,jellyfish,0.755,900,899,0,0,899,3039,0.6729,,454.62,jellyfish,ok,,2,0.77,0,0,ms,0.667,0.6782,600,500,0,432.75,21.86

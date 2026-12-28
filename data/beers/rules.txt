@@ -1,0 +1,24 @@
+# Beers rules cover the source columns, including brewery identifiers and locations.
+
+[HOLOCLEAN_DC]
+t1&t2&EQ(t1.brewery_id,t2.brewery_id)&IQ(t1.brewery_name,t2.brewery_name)
+t1&t2&EQ(t1.brewery_id,t2.brewery_id)&IQ(t1.city,t2.city)
+t1&t2&EQ(t1.brewery_id,t2.brewery_id)&IQ(t1.state,t2.state)
+t1&t2&EQ(t1.city,t2.city)&IQ(t1.state,t2.state)
+
+[UNICLEAN]
+Number("ounces")
+Number("abv")
+AttrRelation(["brewery_id"], ["brewery_name"], "0")
+AttrRelation(["brewery_id"], ["city"], "1")
+AttrRelation(["brewery_id"], ["state"], "2")
+
+[HORIZON_FD]
+brewery_id => brewery_name
+brewery_id => city
+brewery_id => state
+city => state
+
+[MSE_ATTRIBUTES]
+ibu
+abv

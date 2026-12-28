@@ -1,0 +1,16 @@
+{
+  "dataset": "tep",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "raha_baran",
+  "status": "ok",
+  "error": "",
+  "n_rows": 402,
+  "n_repaired": 402,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 402,
+  "cells_changed": 7248,
+  "chosen_policy": "raha_baran"
+}

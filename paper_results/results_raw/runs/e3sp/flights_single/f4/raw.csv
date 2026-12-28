@@ -1,0 +1,2 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+flights,1,mixture,0.4,bootstrap,0,carveprep@0.2,1,0.662,0.6367,1.0384107418565287,0,180,0,720,2114.8612871170044,ok,,0.6367,,,,,alternating,0.5364,24,sp_single,real,0.64,,0.4333

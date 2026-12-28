@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+beers,train_set,mixture,0.4,0,nofix,0.5383,900,0,0,0,0,0,0.0,,45.93,,ok,,0,0.52,0,0,anchors
+beers,train_set,mixture,0.4,0,nofix,0.5467,900,0,0,0,0,0,0.0,,57.49,,ok,,1,0.532,2,0,anchors
+beers,train_set,mixture,0.4,0,nofix,0.54,900,0,0,0,0,0,0.0,,36.22,,ok,,2,0.52,0,0,anchors
+beers,train_set,mixture,0.4,0,clean,0.565,900,835,0,0,835,1852,0.0,,26.86,,ok,,0,0.586,0,0,anchors
+beers,train_set,mixture,0.4,0,clean,0.57,900,835,0,0,835,1852,0.0,,41.64,,ok,,1,0.588,3,0,anchors
+beers,train_set,mixture,0.4,0,clean,0.5717,900,835,0,0,835,1852,0.0,,24.11,,ok,,2,0.582,0,0,anchors
+beers,train_set,mixture,0.4,0,deleteall,0.55,900,0,820,0,820,0,0.0,,54.32,,ok,,0,0.55,9,0,anchors
+beers,train_set,mixture,0.4,0,deleteall,0.525,900,0,820,0,820,0,0.0,,20.72,,ok,,1,0.534,0,0,anchors
+beers,train_set,mixture,0.4,0,deleteall,0.5383,900,0,820,0,820,0,0.0,,33.85,,ok,,2,0.536,2,0,anchors
+beers,train_set,mixture,0.4,0,repairall,0.5383,900,4,0,0,4,4,1.0,,38.54,,ok,,0,0.52,0,0,anchors
+beers,train_set,mixture,0.4,0,repairall,0.5467,900,4,0,0,4,4,1.0,,55.97,,ok,,1,0.53,2,0,anchors
+beers,train_set,mixture,0.4,0,repairall,0.54,900,4,0,0,4,4,1.0,,44.37,,ok,,2,0.52,0,0,anchors
+beers,train_set,mixture,0.4,0,downweightall,0.5383,900,0,0,820,820,0,0.0,,61.91,,ok,,0,0.524,3,0,anchors
+beers,train_set,mixture,0.4,0,downweightall,0.54,900,0,0,820,820,0,0.0,,35.59,,ok,,1,0.52,1,0,anchors
+beers,train_set,mixture,0.4,0,downweightall,0.535,900,0,0,820,820,0,0.0,,61.79,,ok,,2,0.53,5,0,anchors

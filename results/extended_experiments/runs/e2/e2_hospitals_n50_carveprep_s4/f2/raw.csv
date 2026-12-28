@@ -1,0 +1,7 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,4,carveprep,0.8433,420,0,63,0,63,0,0.0,,755.7,carveprep@0.15,ok,,0,0.92,0,0,e2n50,0.6615,0.6697,300,50,21,740.88,14.82
+hospitals,train_set,mixture,0.4,4,carveprep,0.86,420,0,63,0,63,0,0.0,,755.81,carveprep@0.15,ok,,1,0.94,0,0,e2n50,0.6662,0.6787,300,50,21,740.88,14.93
+hospitals,train_set,mixture,0.4,4,carveprep,0.85,420,0,63,0,63,0,0.0,,755.64,carveprep@0.15,ok,,2,0.92,0,0,e2n50,0.6582,0.672,300,50,21,740.88,14.76
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,,,,,,,,,,,,skipped,ref_fit of 50 records lacks classes ['children s asthma care'],0,,,,e2n50,,,,,,,
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,,,,,,,,,,,,skipped,ref_fit of 50 records lacks classes ['children s asthma care'],1,,,,e2n50,,,,,,,
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,,,,,,,,,,,,skipped,ref_fit of 50 records lacks classes ['children s asthma care'],2,,,,e2n50,,,,,,,

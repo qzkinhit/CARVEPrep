@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the conference paper when using CARVEPrep."
+type: software
+title: CARVEPrep
+repository-code: https://github.com/qzkinhit/CARVEPrep
+license: MIT
+authors: &authors
+  - family-names: Qian
+    given-names: Zekai
+  - family-names: Ding
+    given-names: Xiaoou
+  - family-names: Cheng
+    given-names: Haifeng
+  - family-names: Zhou
+    given-names: Muyun
+  - family-names: Wang
+    given-names: Chen
+  - family-names: Wang
+    given-names: Hongzhi
+preferred-citation:
+  type: conference-paper
+  authors: *authors
+  title: "CARVEPrep: Model-Aware Data Preparation for Tabular Foundation Model Post-Training"
+  collection-title: The Fifteenth International Conference on Learning Representations (ICLR)
+  year: 2027
+  url: https://openreview.net/forum?id=b46UkkoZIT

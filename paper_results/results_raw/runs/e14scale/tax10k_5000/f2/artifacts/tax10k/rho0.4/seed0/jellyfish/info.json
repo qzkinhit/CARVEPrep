@@ -1,0 +1,17 @@
+{
+  "dataset": "tax10k",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "jellyfish",
+  "status": "ok",
+  "error": "",
+  "tag": "scale5000",
+  "n_rows": 3000,
+  "n_repaired": 2999,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 2999,
+  "cells_changed": 16787,
+  "chosen_policy": "jellyfish"
+}

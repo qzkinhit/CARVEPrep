@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,1,nofix,0.84,420,0,0,0,0,0,0.0,,13.61,,ok,,0,0.84,0,0,e2n25,0.6765,0.6797,300,25,0,0.0,13.61
+hospitals,train_set,mixture,0.4,1,nofix,0.87,420,0,0,0,0,0,0.0,,28.57,,ok,,1,0.84,3,0,e2n25,0.6949,0.6971,300,25,0,0.0,28.57
+hospitals,train_set,mixture,0.4,1,nofix,0.8533,420,0,0,0,0,0,0.0,,17.12,,ok,,2,0.84,0,0,e2n25,0.6857,0.6876,300,25,0,0.0,17.12
+hospitals,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],0,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],1,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],2,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,clean,0.9933,420,420,0,0,420,4391,0.0,,16.52,,ok,,0,1.0,0,0,e2n25,0.9931,0.9941,300,25,0,0.0,16.51
+hospitals,train_set,mixture,0.4,1,clean,0.9867,420,420,0,0,420,4391,0.0,,15.97,,ok,,1,1.0,0,0,e2n25,0.9886,0.9897,300,25,0,0.0,15.97
+hospitals,train_set,mixture,0.4,1,clean,0.9933,420,420,0,0,420,4391,0.0,,16.11,,ok,,2,1.0,0,0,e2n25,0.9935,0.994,300,25,0,0.0,16.1
+hospitals,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],0,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],1,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],2,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],0,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],1,,,,e2n25,,,,,,,
+hospitals,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,ref_fit of 25 records lacks classes ['children s asthma care'],2,,,,e2n25,,,,,,,

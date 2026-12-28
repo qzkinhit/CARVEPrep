@@ -1,0 +1,2 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+hospitals,0,mixture,0.4,bootstrap,0,carveprep@0.25,1,0.9857142857142858,0.9767,1.5510082706572517,0,105,0,315,2682.176608800888,ok,,0.9767,,,,,alternating,0.5711,24,sp_single,real,0.8845,,0.6655

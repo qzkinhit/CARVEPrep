@@ -1,0 +1,13 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+tep/fault04,train_set,mixture,0.4,0,nofix,0.8897,402,0,0,0,0,0,0.0,,69.87,,ok,,0,0.8209,1,0,e8b,0.5556,0.5704,290,268,0,0.0,69.86
+tep/fault04,train_set,mixture,0.4,0,nofix,0.9,402,0,0,0,0,0,0.0,,54.19,,ok,,1,0.806,0,0,e8b,0.5,0.4737,290,268,0,0.0,54.19
+tep/fault04,train_set,mixture,0.4,0,nofix,0.9,402,0,0,0,0,0,0.0,,56.45,,ok,,2,0.806,0,0,e8b,0.5,0.4737,290,268,0,0.0,56.45
+tep/fault04,train_set,mixture,0.4,0,clean,1.0,402,402,0,0,402,7044,0.0,,54.81,,ok,,0,1.0,0,0,e8b,1.0,1.0,290,268,0,0.0,54.81
+tep/fault04,train_set,mixture,0.4,0,clean,1.0,402,402,0,0,402,7044,0.0,,55.55,,ok,,1,1.0,0,0,e8b,1.0,1.0,290,268,0,0.0,55.55
+tep/fault04,train_set,mixture,0.4,0,clean,1.0,402,402,0,0,402,7044,0.0,,56.32,,ok,,2,1.0,0,0,e8b,1.0,1.0,290,268,0,0.0,56.32
+tep/fault04,train_set,mixture,0.4,0,rho_loss,1.0,402,0,121,0,121,0,0.0,,37.63,rho_loss,ok,,0,1.0,0,0,e8b,1.0,1.0,290,268,0,0.68,36.94
+tep/fault04,train_set,mixture,0.4,0,rho_loss,1.0,402,0,121,0,121,0,0.0,,49.57,rho_loss,ok,,1,1.0,1,0,e8b,1.0,1.0,290,268,0,0.68,48.88
+tep/fault04,train_set,mixture,0.4,0,rho_loss,1.0,402,0,121,0,121,0,0.0,,56.7,rho_loss,ok,,2,0.9925,2,0,e8b,1.0,1.0,290,268,0,0.68,56.01
+tep/fault04,train_set,mixture,0.4,0,influence,0.9931,402,0,121,0,121,0,0.0,,48.42,influence,ok,,0,0.9925,1,0,e8b,0.9655,0.9802,290,268,0,0.58,47.85
+tep/fault04,train_set,mixture,0.4,0,influence,1.0,402,0,121,0,121,0,0.0,,66.83,influence,ok,,1,0.9963,3,0,e8b,1.0,1.0,290,268,0,0.58,66.25
+tep/fault04,train_set,mixture,0.4,0,influence,0.9966,402,0,121,0,121,0,0.0,,38.28,influence,ok,,2,0.9888,0,0,e8b,0.9828,0.9903,290,268,0,0.58,37.7

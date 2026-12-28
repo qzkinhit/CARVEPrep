@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,7,jellyfish,0.8833,420,420,0,0,420,4098,0.4466,,816.39,jellyfish,ok,,0,0.9286,1,0,ms,0.7056,0.7095,300,280,0,791.06,25.34
+hospitals,train_set,mixture,0.4,7,jellyfish,0.8333,420,420,0,0,420,4098,0.4466,,823.11,jellyfish,ok,,1,0.8893,3,0,ms,0.6646,0.6618,300,280,0,791.06,32.06
+hospitals,train_set,mixture,0.4,7,jellyfish,0.8833,420,420,0,0,420,4098,0.4466,,832.86,jellyfish,ok,,2,0.9286,4,0,ms,0.7056,0.7073,300,280,0,791.06,41.81

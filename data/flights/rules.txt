@@ -1,0 +1,4 @@
+# The target domain lists the three arrival delay classes.
+
+[DOMAIN]
+arrival_delay_bucket: ENUM {early, late, on_time}

@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+beers,train_set,mixture,0.4,1,nofix,0.5467,900,0,0,0,0,0,0.0,,17.58,,ok,,0,0.64,1,0,e2n25,0.1731,0.1489,600,25,0,0.0,17.58
+beers,train_set,mixture,0.4,1,nofix,0.5467,900,0,0,0,0,0,0.0,,12.04,,ok,,1,0.6,0,0,e2n25,0.1605,0.1287,600,25,0,0.0,12.03
+beers,train_set,mixture,0.4,1,nofix,0.5483,900,0,0,0,0,0,0.0,,13.61,,ok,,2,0.6,0,0,e2n25,0.159,0.1287,600,25,0,0.0,13.61
+beers,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",0,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",1,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,nofix_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",2,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,clean,0.5933,900,839,0,0,839,1835,0.0,,10.18,,ok,,0,0.76,0,0,e2n25,0.2598,0.2483,600,25,0,0.0,10.18
+beers,train_set,mixture,0.4,1,clean,0.6017,900,839,0,0,839,1835,0.0,,10.61,,ok,,1,0.76,0,0,e2n25,0.2628,0.2536,600,25,0,0.0,10.61
+beers,train_set,mixture,0.4,1,clean,0.5967,900,839,0,0,839,1835,0.0,,9.92,,ok,,2,0.76,0,0,e2n25,0.2611,0.2501,600,25,0,0.0,9.92
+beers,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",0,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",1,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,clean_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",2,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",0,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",1,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,1,ref_only,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'American Porter']",2,,,,e2n25,,,,,,,

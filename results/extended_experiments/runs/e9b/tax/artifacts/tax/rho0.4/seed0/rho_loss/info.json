@@ -1,0 +1,17 @@
+{
+  "dataset": "tax",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "rho_loss",
+  "status": "ok",
+  "error": "",
+  "tag": "e9b_tabicl",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 270,
+  "n_downweighted": 0,
+  "n_acted": 270,
+  "cells_changed": 0,
+  "chosen_policy": "rho_loss"
+}

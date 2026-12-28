@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+tax,train_set,mixture,0.4,3,nofix,0.8617,900,0,0,0,0,0,0.0,,20.01,,ok,,0,0.89,0,0,e2n100,0.8592,0.859,600,100,0,0.0,20.01
+tax,train_set,mixture,0.4,3,nofix,0.855,900,0,0,0,0,0,0.0,,39.01,,ok,,1,0.83,3,0,e2n100,0.8567,0.8543,600,100,0,0.0,39.01
+tax,train_set,mixture,0.4,3,nofix,0.7733,900,0,0,0,0,0,0.0,,33.44,,ok,,2,0.83,2,0,e2n100,0.774,0.7732,600,100,0,0.0,33.44
+tax,train_set,mixture,0.4,3,nofix_plus_ref,0.86,900,0,0,0,0,0,0.0,,23.12,,ok,,0,0.7368,0,0,e2n100,0.8571,0.8563,600,100,0,0.0,23.12
+tax,train_set,mixture,0.4,3,nofix_plus_ref,0.8617,900,0,0,0,0,0,0.0,,30.92,,ok,,1,0.8947,1,0,e2n100,0.8604,0.8607,600,100,0,0.0,30.92
+tax,train_set,mixture,0.4,3,nofix_plus_ref,0.86,900,0,0,0,0,0,0.0,,26.31,,ok,,2,0.7368,0,0,e2n100,0.8571,0.8563,600,100,0,0.0,26.31
+tax,train_set,mixture,0.4,3,clean,0.8617,900,900,0,0,900,5909,0.0,,21.04,,ok,,0,0.82,0,0,e2n100,0.8644,0.8597,600,100,0,0.0,21.04
+tax,train_set,mixture,0.4,3,clean,0.86,900,900,0,0,900,5909,0.0,,19.02,,ok,,1,0.85,0,0,e2n100,0.8623,0.8586,600,100,0,0.0,19.02
+tax,train_set,mixture,0.4,3,clean,0.8617,900,900,0,0,900,5909,0.0,,22.34,,ok,,2,0.82,0,0,e2n100,0.8644,0.8597,600,100,0,0.0,22.34
+tax,train_set,mixture,0.4,3,clean_plus_ref,0.8617,900,900,0,0,900,5909,0.0,,23.85,,ok,,0,0.8947,0,0,e2n100,0.8644,0.8597,600,100,0,0.0,23.85
+tax,train_set,mixture,0.4,3,clean_plus_ref,0.8617,900,900,0,0,900,5909,0.0,,20.78,,ok,,1,0.8947,0,0,e2n100,0.8644,0.8597,600,100,0,0.0,20.78
+tax,train_set,mixture,0.4,3,clean_plus_ref,0.8583,900,900,0,0,900,5909,0.0,,22.44,,ok,,2,0.8947,0,0,e2n100,0.8605,0.8571,600,100,0,0.0,22.44
+tax,train_set,mixture,0.4,3,ref_only,0.86,81,0,0,0,0,0,nan,,9.9,,ok,,0,0.7368,0,0,e2n100,0.8571,0.8563,600,100,0,0.0,9.9
+tax,train_set,mixture,0.4,3,ref_only,0.86,81,0,0,0,0,0,nan,,8.49,,ok,,1,0.7368,0,0,e2n100,0.8571,0.8563,600,100,0,0.0,8.49
+tax,train_set,mixture,0.4,3,ref_only,0.86,81,0,0,0,0,0,nan,,8.71,,ok,,2,0.7368,0,0,e2n100,0.8571,0.8563,600,100,0,0.0,8.71

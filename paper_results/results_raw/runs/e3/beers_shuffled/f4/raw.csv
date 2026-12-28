@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+beers,0,mixture,0.4,bootstrap,0,carveprep@0.3,1,0.54,nan,1.821342708099456,0,270,0,630,2294.70174574852,ok,,0.5583,,,,,union,0.6055,24,union_shuffled,shuffled,0.552,,0.5033
+beers,0,mixture,0.4,bootstrap,1,incumbent,0,0.552,nan,1.835240726101966,0,270,0,630,1569.1238837242126,ok,,0.5583,,,,,union,0.4849,24,union_shuffled,shuffled,0.552,0.552,0.5033
+beers,0,mixture,0.4,bootstrap,2,incumbent,0,0.552,0.5583,1.8286924568433611,0,270,0,630,2198.3898556232452,ok,,0.5583,,,,,union,0.5042,24,union_shuffled,shuffled,0.552,0.552,0.5033

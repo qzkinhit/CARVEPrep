@@ -1,0 +1,17 @@
+{
+  "dataset": "beers",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "cleanlab",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 270,
+  "n_downweighted": 0,
+  "n_acted": 270,
+  "cells_changed": 0,
+  "chosen_policy": "cleanlab"
+}

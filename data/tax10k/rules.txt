@@ -1,0 +1,6 @@
+# The scale study uses the first 10,000 rows of the 200k Tax source.
+
+[FD]
+zip => city
+zip => state
+area_code => state

@@ -1,0 +1,17 @@
+{
+  "dataset": "hospitals",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "picket",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 420,
+  "n_repaired": 12,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 12,
+  "cells_changed": 12,
+  "chosen_policy": "picket"
+}

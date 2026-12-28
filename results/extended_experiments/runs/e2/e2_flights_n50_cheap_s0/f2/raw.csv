@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+flights,train_set,mixture,0.4,0,nofix,0.4483,900,0,0,0,0,0,0.0,,16.52,,ok,,0,0.44,0,0,e2n50,0.3333,0.2064,600,50,0,0.0,16.52
+flights,train_set,mixture,0.4,0,nofix,0.4483,900,0,0,0,0,0,0.0,,14.72,,ok,,1,0.44,0,0,e2n50,0.3333,0.2064,600,50,0,0.0,14.72
+flights,train_set,mixture,0.4,0,nofix,0.45,900,0,0,0,0,0,0.0,,14.47,,ok,,2,0.44,0,0,e2n50,0.3346,0.2094,600,50,0,0.0,14.47
+flights,train_set,mixture,0.4,0,nofix_plus_ref,0.5267,900,0,0,0,0,0,0.0,,22.68,,ok,,0,0.5556,2,0,e2n50,0.3996,0.3662,600,50,0,0.0,22.68
+flights,train_set,mixture,0.4,0,nofix_plus_ref,0.4633,900,0,0,0,0,0,0.0,,15.01,,ok,,1,0.4444,0,0,e2n50,0.3454,0.2395,600,50,0,0.0,15.01
+flights,train_set,mixture,0.4,0,nofix_plus_ref,0.5383,900,0,0,0,0,0,0.0,,22.48,,ok,,2,0.5556,2,0,e2n50,0.4051,0.3481,600,50,0,0.0,22.48
+flights,train_set,mixture,0.4,0,clean,1.0,900,897,0,0,897,3483,0.0,,14.53,,ok,,0,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,14.53
+flights,train_set,mixture,0.4,0,clean,1.0,900,897,0,0,897,3483,0.0,,14.77,,ok,,1,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,14.77
+flights,train_set,mixture,0.4,0,clean,1.0,900,897,0,0,897,3483,0.0,,14.33,,ok,,2,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,14.33
+flights,train_set,mixture,0.4,0,clean_plus_ref,1.0,900,897,0,0,897,3483,0.0,,15.23,,ok,,0,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,15.23
+flights,train_set,mixture,0.4,0,clean_plus_ref,1.0,900,897,0,0,897,3483,0.0,,15.39,,ok,,1,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,15.39
+flights,train_set,mixture,0.4,0,clean_plus_ref,1.0,900,897,0,0,897,3483,0.0,,14.98,,ok,,2,1.0,0,0,e2n50,1.0,1.0,600,50,0,0.0,14.98
+flights,train_set,mixture,0.4,0,ref_only,0.4983,41,0,0,0,0,0,nan,,8.55,,ok,,0,0.3333,0,0,e2n50,0.413,0.4014,600,50,0,0.0,8.55
+flights,train_set,mixture,0.4,0,ref_only,0.475,41,0,0,0,0,0,nan,,8.62,,ok,,1,0.3333,0,0,e2n50,0.3853,0.3649,600,50,0,0.0,8.62
+flights,train_set,mixture,0.4,0,ref_only,0.4833,41,0,0,0,0,0,nan,,8.93,,ok,,2,0.3333,0,0,e2n50,0.3982,0.3839,600,50,0,0.0,8.93

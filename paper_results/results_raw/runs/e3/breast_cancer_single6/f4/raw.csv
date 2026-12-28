@@ -1,0 +1,2 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+breast_cancer,0,mixture,0.4,bootstrap,0,rho_loss@0.3,1,0.9692307692307692,0.9714,0.3202800810630944,0,89,0,205,3540.710706949234,ok,,0.9714,,,,,alternating,0.9145,48,single6,real,0.9726,,0.8017

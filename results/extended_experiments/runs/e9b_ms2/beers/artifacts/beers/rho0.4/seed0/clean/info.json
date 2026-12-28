@@ -1,0 +1,17 @@
+{
+  "dataset": "beers",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "clean",
+  "status": "ok",
+  "error": "",
+  "tag": "e9b_tabicl_ms2",
+  "n_rows": 900,
+  "n_repaired": 835,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 835,
+  "cells_changed": 1852,
+  "chosen_policy": ""
+}

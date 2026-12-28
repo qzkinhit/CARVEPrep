@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+adult,train_set,mixture,0.4,1,jellyfish,0.7433,900,900,0,0,900,6868,0.452,,255.33,jellyfish,ok,,0,0.742,0,0,main
+adult,train_set,mixture,0.4,1,jellyfish,0.7433,900,900,0,0,900,6868,0.452,,252.81,jellyfish,ok,,1,0.742,0,0,main
+adult,train_set,mixture,0.4,1,jellyfish,0.7433,900,900,0,0,900,6868,0.452,,251.8,jellyfish,ok,,2,0.742,0,0,main

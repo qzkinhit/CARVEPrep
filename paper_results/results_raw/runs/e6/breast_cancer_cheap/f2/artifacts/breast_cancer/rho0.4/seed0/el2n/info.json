@@ -1,0 +1,17 @@
+{
+  "dataset": "breast_cancer",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "el2n",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 294,
+  "n_repaired": 0,
+  "n_deleted": 88,
+  "n_downweighted": 0,
+  "n_acted": 88,
+  "cells_changed": 0,
+  "chosen_policy": "el2n"
+}

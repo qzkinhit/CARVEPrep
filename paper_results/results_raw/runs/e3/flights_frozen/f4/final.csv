@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,mode,tag,train_seed,chosen_policy,n_rounds,rounds_adopted,n_short_runs,ref_acc,best_epoch,test_acc,wall_seconds,status,error
+flights,1,mixture,0.4,bootstrap,union,union_frozen,0,carveprep@0.2,3,3,72,0.628,0,0.635,56.52,ok,
+flights,1,mixture,0.4,bootstrap,union,union_frozen,1,carveprep@0.2,3,3,72,0.65,0,0.6667,58.86,ok,
+flights,1,mixture,0.4,bootstrap,union,union_frozen,2,carveprep@0.2,3,3,72,0.62,0,0.665,60.37,ok,

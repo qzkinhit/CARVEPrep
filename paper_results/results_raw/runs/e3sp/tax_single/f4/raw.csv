@@ -1,0 +1,2 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+tax,0,mixture,0.4,bootstrap,0,carveprep@0.25,1,0.88,0.88,0.4581610607263671,0,225,0,675,2133.536458969116,ok,,0.88,,,,,alternating,0.7452,24,sp_single,real,0.8753,,0.862

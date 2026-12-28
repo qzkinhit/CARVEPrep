@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+adult,train_set,label_noise,0.2,1,carveprep,0.8367,900,0,0,0,0,0,0.0,,3371.13,nofix,ok,,0,0.862,3,0,full
+adult,train_set,label_noise,0.2,1,carveprep,0.84,900,0,0,0,0,0,0.0,,3326.66,nofix,ok,,1,0.87,0,0,full
+adult,train_set,label_noise,0.2,1,carveprep,0.845,900,0,0,0,0,0,0.0,,3329.02,nofix,ok,,2,0.868,0,0,full

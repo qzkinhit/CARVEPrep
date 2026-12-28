@@ -1,0 +1,7 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+beers,train_set,mixture,0.4,0,carveprep,0.5083,900,0,180,0,180,0,0.0,,878.04,carveprep@0.2,ok,,0,0.72,1,0,e2n25,0.1949,0.1619,600,25,24,857.42,20.62
+beers,train_set,mixture,0.4,0,carveprep,0.4967,900,0,180,0,180,0,0.0,,874.53,carveprep@0.2,ok,,1,0.76,0,0,e2n25,0.1955,0.1595,600,25,24,857.42,17.11
+beers,train_set,mixture,0.4,0,carveprep,0.5183,900,0,180,0,180,0,0.0,,872.89,carveprep@0.2,ok,,2,0.68,0,0,e2n25,0.1939,0.1623,600,25,24,857.42,15.47
+beers,train_set,mixture,0.4,0,carveprep_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'Saison / Farmhouse Ale']",0,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,0,carveprep_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'Saison / Farmhouse Ale']",1,,,,e2n25,,,,,,,
+beers,train_set,mixture,0.4,0,carveprep_plus_ref,,,,,,,,,,,,skipped,"ref_fit of 25 records lacks classes ['American Brown Ale', 'Saison / Farmhouse Ale']",2,,,,e2n25,,,,,,,

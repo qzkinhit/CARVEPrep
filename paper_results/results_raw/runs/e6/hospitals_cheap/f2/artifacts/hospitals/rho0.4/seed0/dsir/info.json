@@ -1,0 +1,17 @@
+{
+  "dataset": "hospitals",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "dsir",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 420,
+  "n_repaired": 0,
+  "n_deleted": 126,
+  "n_downweighted": 0,
+  "n_acted": 126,
+  "cells_changed": 0,
+  "chosen_policy": "dsir"
+}

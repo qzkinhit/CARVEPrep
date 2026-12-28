@@ -1,0 +1,22 @@
+# Adult rules specify the education dependency and numeric attributes.
+
+[HOLOCLEAN_DC]
+t1&t2&EQ(t1.education,t2.education)&IQ(t1.educational_num,t2.educational_num)
+
+[UNICLEAN]
+Number("age")
+Number("fnlwgt")
+Number("educational_num")
+Number("capital_gain")
+Number("capital_loss")
+Number("hours_per_week")
+
+[HORIZON_FD]
+education => educational_num
+
+[MSE_ATTRIBUTES]
+age
+fnlwgt
+capital_gain
+capital_loss
+hours_per_week

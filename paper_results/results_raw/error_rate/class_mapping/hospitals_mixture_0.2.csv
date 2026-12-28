@@ -1,0 +1,3 @@
+dataset,consumer,error_type,rho,seed,strategy,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,wall_seconds,chosen_policy,status,error,balanced_acc,cells_changed,mis_rewrite_rate,actual_cell_error_rate,actual_record_error_rate,actual_label_error_rate
+hospitals,train_set,mixture,0.2,0,carveprep,0.99,420,0,0,0,584.57,nofix,ok,,0.8,0,nan,0.3097744360902256,1.0,0.2
+hospitals,support_set,mixture,0.2,0,carveprep,0.99,420,0,0,0,576.31,nofix,ok,,0.8,0,nan,0.3097744360902256,1.0,0.2

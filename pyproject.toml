@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carveprep"
+version = "1.0.0"
+authors = [
+  {name = "Zekai Qian"}, {name = "Xiaoou Ding"},
+  {name = "Haifeng Cheng"}, {name = "Muyun Zhou"}, {name = "Chen Wang"}, {name = "Hongzhi Wang"},
+]
+description = "Record-level action allocation for post-training tabular foundation models"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+  "numpy>=2.0", "pandas>=2.2,<3.0", "scipy>=1.10", "scikit-learn>=1.6,<1.7",
+  "lightgbm>=4.0", "torch>=2.2", "tabpfn==2.2.1", "peft>=0.14", "pyyaml>=6.0", "tqdm>=4.60",
+]
+
+[project.urls]
+Repository = "https://github.com/qzkinhit/CARVEPrep"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "matplotlib==3.10.9"]
+
+[tool.setuptools]
+include-package-data = false
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+include = ["carveprep*", "tools*", "run_carveprep*", "posttrain*", "benchmark*"]
+exclude = ["carveprep.tests*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"benchmark.Methods.BoostClean.activedetect_root" = ["LICENSE.txt", "README.md"]
+
+[tool.pytest.ini_options]
+markers = ["slow: fine-tuning smoke tests that take more than a minute"]
+testpaths = ["carveprep/tests"]

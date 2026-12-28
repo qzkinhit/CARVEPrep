@@ -1,0 +1,7 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,4,carveprep,0.8967,420,0,126,0,126,0,0.0,,1228.25,carveprep@0.3,ok,,0,0.9,2,0,e2n200,0.6857,0.6849,300,200,24,1198.38,29.86
+hospitals,train_set,mixture,0.4,4,carveprep,0.8967,420,0,126,0,126,0,0.0,,1228.78,carveprep@0.3,ok,,1,0.895,2,0,e2n200,0.6857,0.6849,300,200,24,1198.38,30.4
+hospitals,train_set,mixture,0.4,4,carveprep,0.9,420,0,126,0,126,0,0.0,,1223.86,carveprep@0.3,ok,,2,0.905,1,0,e2n200,0.6898,0.69,300,200,24,1198.38,25.48
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,0.9933,420,0,126,0,126,0,0.0,,1225.57,carveprep@0.3,ok,,0,1.0,0,0,e2n200,0.9937,0.9945,300,200,24,1198.38,27.19
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,0.9933,420,0,126,0,126,0,0.0,,1229.54,carveprep@0.3,ok,,1,1.0,0,0,e2n200,0.9937,0.9945,300,200,24,1198.38,31.15
+hospitals,train_set,mixture,0.4,4,carveprep_plus_ref,0.99,420,0,126,0,126,0,0.0,,1227.12,carveprep@0.3,ok,,2,1.0,0,0,e2n200,0.9897,0.9913,300,200,24,1198.38,28.74

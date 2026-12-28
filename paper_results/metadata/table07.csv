@@ -1,0 +1,7 @@
+Component,Relational tables,Sensor sequences,Instruction text
+Evidence,"Dependency witnesses, format and typo checks","Sequence spike checks, no declared dependencies","Near-duplicate witnesses, format canonicalization, truncation detection"
+Record prior,Reference-conditional label score,Reference-conditional label score,Base-model response loss given the instruction and input
+Allocation,Learned action values,Learned action values,"Evidence-based rule, or learned action values whose trials are scored by short LoRA runs (Table 17)"
+Candidate scoring,"ICL screening, then short post-training accuracy","ICL screening, then short post-training accuracy","Weighted base-model response loss, then LoRA reference loss"
+Downstream model,TabPFN-v2,TabPFN-v2,Qwen2.5-1.5B-Instruct
+Reported metric,Test accuracy,Balanced accuracy,Held-out response loss

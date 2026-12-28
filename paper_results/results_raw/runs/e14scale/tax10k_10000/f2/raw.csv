@@ -1,0 +1,10 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+tax10k,train_set,mixture,0.4,0,carveprep,0.862,6500.0,0.0,1950.0,0.0,1950.0,0.0,0.0,,7533.39,prior_delete@0.3,ok,,0,0.904,1.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,carveprep,0.863,6500.0,0.0,1950.0,0.0,1950.0,0.0,0.0,,7536.21,prior_delete@0.3,ok,,1,0.898,1.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,carveprep,0.8637,6500.0,0.0,1950.0,0.0,1950.0,0.0,0.0,,7584.22,prior_delete@0.3,ok,,2,0.904,3.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,nofix,0.863,6500.0,0.0,0.0,0.0,0.0,0.0,0.0,,168.29,,ok,,0,0.892,0.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,nofix,0.8737,6500.0,0.0,0.0,0.0,0.0,0.0,0.0,,171.34,,ok,,1,0.88,0.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,nofix,0.8637,6500.0,0.0,0.0,0.0,0.0,0.0,0.0,,294.71,,ok,,2,0.892,3.0,0.0,scale10000
+tax10k,train_set,mixture,0.4,0,jellyfish,0.8737,6500,6498,0,0,6498,36076,0.641,,282.68,jellyfish,ok,,0,0.88,0,0,scale10000
+tax10k,train_set,mixture,0.4,0,jellyfish,0.8737,6500,6498,0,0,6498,36076,0.641,,282.22,jellyfish,ok,,1,0.88,0,0,scale10000
+tax10k,train_set,mixture,0.4,0,jellyfish,0.8737,6500,6498,0,0,6498,36076,0.641,,279.84,jellyfish,ok,,2,0.88,0,0,scale10000

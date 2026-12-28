@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,mode,tag,train_seed,chosen_policy,n_rounds,rounds_adopted,n_short_runs,ref_acc,best_epoch,test_acc,wall_seconds,status,error
+beers,0,mixture,0.4,bootstrap,union,sp_frozen,0,carveprep@0.15,3,1,72,0.56,3,0.5517,108.02,ok,
+beers,0,mixture,0.4,bootstrap,union,sp_frozen,1,carveprep@0.15,3,1,72,0.544,0,0.5567,66.25,ok,
+beers,0,mixture,0.4,bootstrap,union,sp_frozen,2,carveprep@0.15,3,1,72,0.542,0,0.5567,63.33,ok,

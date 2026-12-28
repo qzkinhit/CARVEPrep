@@ -1,0 +1,17 @@
+{
+  "dataset": "tax10k",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "clean",
+  "status": "ok",
+  "error": "",
+  "tag": "scale10000",
+  "n_rows": 6500,
+  "n_repaired": 6499,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 6499,
+  "cells_changed": 42577,
+  "chosen_policy": ""
+}

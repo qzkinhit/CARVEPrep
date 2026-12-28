@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+beers,train_set,mixture,0.4,4,nofix,0.535,900,0,0,0,0,0,0.0,,31.19,,ok,,0,0.56,1,0,e2n200,0.1969,0.1749,600,200,0,0.0,31.19
+beers,train_set,mixture,0.4,4,nofix,0.535,900,0,0,0,0,0,0.0,,33.75,,ok,,1,0.55,2,0,e2n200,0.1714,0.1598,600,200,0,0.0,33.75
+beers,train_set,mixture,0.4,4,nofix,0.5383,900,0,0,0,0,0,0.0,,33.82,,ok,,2,0.535,2,0,e2n200,0.1865,0.1698,600,200,0,0.0,33.82
+beers,train_set,mixture,0.4,4,nofix_plus_ref,0.5583,900,0,0,0,0,0,0.0,,61.46,,ok,,0,0.5676,7,0,e2n200,0.2269,0.2021,600,200,0,0.0,61.46
+beers,train_set,mixture,0.4,4,nofix_plus_ref,0.5467,900,0,0,0,0,0,0.0,,31.84,,ok,,1,0.5135,2,0,e2n200,0.209,0.1868,600,200,0,0.0,31.83
+beers,train_set,mixture,0.4,4,nofix_plus_ref,0.5367,900,0,0,0,0,0,0.0,,18.62,,ok,,2,0.4865,0,0,e2n200,0.2045,0.1767,600,200,0,0.0,18.62
+beers,train_set,mixture,0.4,4,clean,0.565,900,849,0,0,849,1848,0.0,,38.19,,ok,,0,0.6,8,0,e2n200,0.2395,0.2288,600,200,0,0.0,38.19
+beers,train_set,mixture,0.4,4,clean,0.57,900,849,0,0,849,1848,0.0,,24.4,,ok,,1,0.595,3,0,e2n200,0.2381,0.2324,600,200,0,0.0,24.4
+beers,train_set,mixture,0.4,4,clean,0.5667,900,849,0,0,849,1848,0.0,,30.74,,ok,,2,0.595,5,0,e2n200,0.2393,0.2314,600,200,0,0.0,30.74
+beers,train_set,mixture,0.4,4,clean_plus_ref,0.5833,900,849,0,0,849,1848,0.0,,16.18,,ok,,0,0.5946,0,0,e2n200,0.2441,0.2419,600,200,0,0.0,16.18
+beers,train_set,mixture,0.4,4,clean_plus_ref,0.57,900,849,0,0,849,1848,0.0,,16.78,,ok,,1,0.5946,0,0,e2n200,0.24,0.2345,600,200,0,0.0,16.78
+beers,train_set,mixture,0.4,4,clean_plus_ref,0.5683,900,849,0,0,849,1848,0.0,,22.24,,ok,,2,0.5946,1,0,e2n200,0.2384,0.2325,600,200,0,0.0,22.24
+beers,train_set,mixture,0.4,4,ref_only,0.565,163,0,0,0,0,0,nan,,25.86,,ok,,0,0.5676,5,0,e2n200,0.2337,0.2338,600,200,0,0.0,25.86
+beers,train_set,mixture,0.4,4,ref_only,0.56,163,0,0,0,0,0,nan,,16.01,,ok,,1,0.5405,1,0,e2n200,0.231,0.2301,600,200,0,0.0,16.01
+beers,train_set,mixture,0.4,4,ref_only,0.57,163,0,0,0,0,0,nan,,13.0,,ok,,2,0.5135,0,0,e2n200,0.2398,0.2396,600,200,0,0.0,13.0

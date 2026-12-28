@@ -1,0 +1,17 @@
+{
+  "dataset": "flights",
+  "error_type": "feature_mixture",
+  "rho": 0.2,
+  "seed": 1,
+  "method": "deleteall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 801,
+  "n_downweighted": 0,
+  "n_acted": 801,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

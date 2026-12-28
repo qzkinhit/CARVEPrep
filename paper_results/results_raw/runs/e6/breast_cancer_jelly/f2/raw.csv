@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+breast_cancer,train_set,mixture,0.4,0,jellyfish,0.9619,294,290,0,0,290,883,0.4938,,283.98,jellyfish,ok,,0,0.9641,3,0,main
+breast_cancer,train_set,mixture,0.4,0,jellyfish,0.9429,294,290,0,0,290,883,0.4938,,264.55,jellyfish,ok,,1,0.959,0,0,main
+breast_cancer,train_set,mixture,0.4,0,jellyfish,0.9476,294,290,0,0,290,883,0.4938,,280.24,jellyfish,ok,,2,0.959,1,0,main

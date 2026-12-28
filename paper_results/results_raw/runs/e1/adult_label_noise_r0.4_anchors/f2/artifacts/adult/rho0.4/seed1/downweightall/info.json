@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "label_noise",
+  "rho": 0.4,
+  "seed": 1,
+  "method": "downweightall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 0,
+  "n_downweighted": 257,
+  "n_acted": 257,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

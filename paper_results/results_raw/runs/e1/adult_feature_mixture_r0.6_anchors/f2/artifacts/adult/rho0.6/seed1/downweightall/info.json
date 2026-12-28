@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "feature_mixture",
+  "rho": 0.6,
+  "seed": 1,
+  "method": "downweightall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 0,
+  "n_downweighted": 900,
+  "n_acted": 900,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

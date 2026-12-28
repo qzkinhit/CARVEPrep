@@ -1,0 +1,6 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+tax,support_set,mixture,0.4,0,nofix,0.8683,900,0,0,0,0,0,0.0,,8.28,,ok,,0,nan,,0,e9b_tabicl_ms2,0.8688,,600,500,0,0.0,8.28
+tax,support_set,mixture,0.4,0,clean,0.8683,900,900,0,0,900,5903,0.0,,7.4,,ok,,0,nan,,0,e9b_tabicl_ms2,0.8688,,600,500,0,0.0,7.4
+tax,support_set,mixture,0.4,0,rho_loss,0.7833,900,0,270,0,270,0,0.0,,5.56,rho_loss,ok,,0,nan,,0,e9b_tabicl_ms2,0.7826,,600,500,0,0.11,5.45
+tax,support_set,mixture,0.4,0,influence,0.825,900,0,270,0,270,0,0.0,,5.23,influence,ok,,0,nan,,0,e9b_tabicl_ms2,0.8246,,600,500,0,0.09,5.14
+tax,support_set,mixture,0.4,0,carveprep,0.8683,900,0,0,0,0,0,0.0,,699.72,nofix,ok,,0,nan,,0,e9b_tabicl_ms2,0.8688,,600,500,0,694.3,5.42

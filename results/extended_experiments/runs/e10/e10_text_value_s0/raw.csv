@@ -1,0 +1,5 @@
+dataset,regime,error_type,rho,seed,method,test_nll,test_acc,n_repaired,n_deleted,n_downweighted,n_acted,wall_seconds,chosen_policy,status,error
+alpaca,train_set,mixture,0.4,0,nofix,1.3948,,0,0,0,0,254.27,,ok,
+alpaca,train_set,mixture,0.4,0,ref_loss_delete,1.3376,,0,1050,0,1050,195.77,,ok,
+alpaca,train_set,mixture,0.4,0,carveprep_value,1.3394,,0,1050,0,1050,9870.4,prior_delete@0.3,ok,
+alpaca,train_set,mixture,0.4,0,carveprep_value_delonly,1.3405,,0,1050,0,1050,149.36,prior_delete@0.3,ok,

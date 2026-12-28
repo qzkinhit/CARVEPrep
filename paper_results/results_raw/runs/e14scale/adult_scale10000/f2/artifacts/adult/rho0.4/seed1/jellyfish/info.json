@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 1,
+  "method": "jellyfish",
+  "status": "ok",
+  "error": "",
+  "tag": "scale10000",
+  "n_rows": 6500,
+  "n_repaired": 6500,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 6500,
+  "cells_changed": 49599,
+  "chosen_policy": "jellyfish"
+}

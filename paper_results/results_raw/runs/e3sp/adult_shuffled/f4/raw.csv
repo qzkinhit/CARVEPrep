@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+adult,1,mixture,0.4,bootstrap,0,rho_loss_repair@0.3,1,0.868,nan,0.48936589127757574,253,270,0,377,1734.1856322288513,ok,,0.83,,,,,union,0.747,18,sp_shuffled,shuffled,0.8467,,0.7433
+adult,1,mixture,0.4,bootstrap,1,incumbent,0,0.846,nan,0.4859609369656056,253,270,0,377,1464.0114896297455,ok,,0.83,,,,,union,0.4974,18,sp_shuffled,shuffled,0.8473,0.8473,0.7427
+adult,1,mixture,0.4,bootstrap,2,incumbent,0,0.86,0.83,0.48785781755152763,253,270,0,377,1894.490003824234,ok,,0.83,,,,,union,0.4933,18,sp_shuffled,shuffled,0.8473,0.8473,0.742

@@ -1,0 +1,6 @@
+# These dependencies apply to the 2,500-row Tax table.
+
+[FD]
+zip => city
+zip => state
+area_code => state

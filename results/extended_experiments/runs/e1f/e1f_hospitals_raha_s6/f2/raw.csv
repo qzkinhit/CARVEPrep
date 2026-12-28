@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,6,raha_baran,0.6633,420,420,0,0,420,3760,0.5963,,562.63,raha_baran,ok,,0,0.6679,2,0,ms,0.6086,0.5769,300,280,0,545.5,17.13
+hospitals,train_set,mixture,0.4,6,raha_baran,0.7667,420,420,0,0,420,3760,0.5963,,573.32,raha_baran,ok,,1,0.7393,9,0,ms,0.6764,0.6596,300,280,0,545.5,27.83
+hospitals,train_set,mixture,0.4,6,raha_baran,0.75,420,420,0,0,420,3760,0.5963,,567.32,raha_baran,ok,,2,0.7214,4,0,ms,0.6653,0.6471,300,280,0,545.5,21.82

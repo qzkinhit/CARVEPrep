@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+tax,train_set,feature_mixture,0.2,0,nofix,0.87,900,0,0,0,0,0,0.0,,28.04,,ok,,0,0.89,1,0,anchors
+tax,train_set,feature_mixture,0.2,0,nofix,0.8717,900,0,0,0,0,0,0.0,,22.76,,ok,,1,0.88,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,nofix,0.8717,900,0,0,0,0,0,0.0,,58.95,,ok,,2,0.894,6,0,anchors
+tax,train_set,feature_mixture,0.2,0,clean,0.87,900,856,0,0,856,2408,0.0,,25.64,,ok,,0,0.876,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,clean,0.8683,900,856,0,0,856,2408,0.0,,22.38,,ok,,1,0.876,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,clean,0.8683,900,856,0,0,856,2408,0.0,,34.11,,ok,,2,0.876,1,0,anchors
+tax,train_set,feature_mixture,0.2,0,deleteall,0.8567,900,0,831,0,831,0,0.0,,29.05,,ok,,0,0.848,1,0,anchors
+tax,train_set,feature_mixture,0.2,0,deleteall,0.8783,900,0,831,0,831,0,0.0,,28.54,,ok,,1,0.85,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,deleteall,0.8567,900,0,831,0,831,0,0.0,,37.41,,ok,,2,0.848,1,0,anchors
+tax,train_set,feature_mixture,0.2,0,repairall,0.8467,900,152,0,0,152,153,0.0261,,39.35,,ok,,0,0.878,1,0,anchors
+tax,train_set,feature_mixture,0.2,0,repairall,0.8683,900,152,0,0,152,153,0.0261,,33.29,,ok,,1,0.876,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,repairall,0.8683,900,152,0,0,152,153,0.0261,,35.63,,ok,,2,0.876,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,downweightall,0.8683,900,0,0,831,831,0,0.0,,36.46,,ok,,0,0.888,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,downweightall,0.865,900,0,0,831,831,0,0.0,,26.25,,ok,,1,0.876,0,0,anchors
+tax,train_set,feature_mixture,0.2,0,downweightall,0.8633,900,0,0,831,831,0,0.0,,41.38,,ok,,2,0.878,1,0,anchors

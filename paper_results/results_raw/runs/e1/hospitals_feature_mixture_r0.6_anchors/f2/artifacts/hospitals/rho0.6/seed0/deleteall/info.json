@@ -1,0 +1,17 @@
+{
+  "dataset": "hospitals",
+  "error_type": "feature_mixture",
+  "rho": 0.6,
+  "seed": 0,
+  "method": "deleteall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 420,
+  "n_repaired": 0,
+  "n_deleted": 420,
+  "n_downweighted": 0,
+  "n_acted": 420,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

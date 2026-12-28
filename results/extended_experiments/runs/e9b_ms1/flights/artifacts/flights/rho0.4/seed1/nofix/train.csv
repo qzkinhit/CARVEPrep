@@ -1,0 +1,901 @@
+src,flight,sched_dep_time,act_dep_time,sched_arr_time,act_arr_time,arrival_delay_bucket,__label__,__sample_weight__
+a,,07:00 AM,07:25 AM,,09:45 AM,early,early,1.0
+aa,,11:25 AM,10q:55 AM,02:20 Pl,,early,early,1.0
+,AA-1664-MIA-ATL,10:15 AM,10:18A M,,,late,late,1.0
+aa,AA-404-MIA-MCO,,0c:57 AM,,07:40 AM,early,early,1.0
+aa,AA-271-MIA-LAX,,,,02:27 PM,early,early,1.0
+as,AA-4330-CVG-ORD,,03:36 PM,04:00 jPM,03:33 PM,early,early,1.0
+aa,AA-4307-OvD-DTW,,,09:10 PM,08:53 PM,early,early,1.0
+aa,,1r:00 PM,,03:15 PM,03:16 PM,late,late,1.0
+,AA-400-DFW-JFK,10:40 AmM,,02:59 PM,03:04h PM,on_time,on_time,1.0
+aa,,10:40 AM,10:54 AM,,12:5 PM,on_time,on_time,1.0
+aa,AA-3823-LAX-DEN,09:00 PM,,12:1o AM,12:1a5 AM,on_time,on_time,1.0
+av,,06:59 AM,,10:34 AM,10:04 AM,early,early,1.0
+,AA1-f917-JFK-MCO,,03:27 PM,05:55 PM,05:43 PM,early,early,1.0
+,AA-4277-CVG-JFK,12:10 PM,,02:15 PM,,late,late,1.0
+aa,,04:00 PM,,06:40 PM,0s:5 PM,early,early,1.0
+ab,,,07:31 AM,03:3i0 PM,03:14 PM,early,early,1.0
+helloflight,UA-397-JFK-SFO,,09:16 AM,11:55 AM,11:58 AM,on_time,on_time,1.0
+helloflight,AA-1733-ORD-PHX,0i7:45 PM,07:58 PM,10:30 PM,10e:30 PM,on_time,on_time,1.0
+helloflight,,03:27 PM,03:2h7 PM,,05:71 PM,early,early,1.0
+,AA-204-LAX-MCO,,11:25 PM,06:55 AM,06:55 AM,on_time,on_time,1.0
+helloflight,AA-616-DFW-DTW,09:05 AM,,12:35 PM,01:27 PM,late,late,1.0
+,,,02:4 8PM,07:03 PM,07:10 PM,on_time,on_time,1.0
+helloflight,AA-446-DFW-PHL,1p:50 AM,10:10 AM,,,late,late,1.0
+helloflight,,10:15 AM,,,11:56 AM,late,late,1.0
+helloflight,,11:45AM,12:13 PM,02:o0u PM,,early,early,1.0
+,,,01:32 PM,,05:34 M,late,late,1.0
+helloflight,AA-1640-MIA-MCO,m7:00 AM,,,07:25 PM,on_time,on_time,1.0
+,CO-1193-EWR-MCO,,0:914 AM,12:1 PM,,early,early,1.0
+helloflixht,,v04:16 PM,,07:35 PM,07:36 PM,on_time,on_time,1.0
+helloflight,CO-16-LAX-EWR,10:25 AM,10:20 AM,06:44 PM,06:34u M,late,late,1.0
+,,,12:41 PM,20:45 PM,,early,early,1.0
+,UA-37-EWR-MCO,,01:48 PM,,,on_time,on_time,1.0
+,AA-1522-SFO-ORD,,11:l5 P,05:50 AM,,late,late,1.0
+hellofligqht,AA-1165-JFK-MIA,06:59 AM,07:22 AM,10:34 AM,,early,early,1.0
+elloflight,AA-431-MIA-SFO,08:35 AgM,,11:50 AM,11:44 q,early,early,1.0
+,UA-3373-ItD-PHL,08j29 AM,12:10 PM,09:24 AM,,late,late,1.0
+,AA-649-ORD-SNA,,01:30 PM,,03:50 PM,early,early,1.0
+helloflight,CO-1250-MIA-xIAH,11d35 AM,,04:48 PM,04:59 PM,early,early,1.0
+helloflight,UA-62-IAH-EWR,,,07:03 PM,07:10 PM,on_time,on_time,1.0
+helloflight,,08:55 AM,09:16 AM,11:45 AM,11:56 AM,on_time,on_time,1.0
+hellofligh,AA-3k04-PHL-ORD,,02:44 PM,04:05 PM,03:43 PM,late,late,1.0
+,AA-1917-JFK-MCO,02:55 o,,50:55 PM,z05:43 PM,on_time,on_time,1.0
+,,,,11:3o AM,11:06 AM,early,early,1.0
+helloflight,AA-789-ORD-DEN,,01:19 PM,,03:13 PM,late,late,1.0
+,AA-3979-CVG-ORD,07:30 AM,08:04 AM,08:00 AM,08:06 AM,late,late,1.0
+helloflight,,,,06:40 PM,09:45 AM,early,early,1.0
+,AA-271-MIA-LAX,,11:52 AM,0q:25 PM,,on_time,on_time,1.0
+helloflight,UA-3099-PHX-PHL,11:55 AM,11:55 AM,06:17 PM,05:38 PM,on_time,on_time,1.0
+,AA-404-MIA-MCO,06:45 AM,06:57 M,07:45 Ak,,late,late,1.0
+helloflight,,,06:10 AM,06:40 AM,06:19 AM,early,early,1.0
+helloflight,AA-59-JFK-SFO,07:10 AM,07:39 AM,,111:2AM,early,early,1.0
+bosaton,,,07:16 AM,09:40 AM,09:32 AM,early,early,1.0
+,CO-1586-IAH-MCO,07:00 PM,08:42 AM,10:15 PM,10:29 PM,on_time,on_time,1.0
+ostno,kAA-1733-ORD-PHX,,07:58 PM,,01:30 PM,on_time,on_time,1.0
+boston,,12:00 PM,,03:15 PM,,on_time,on_time,1.0
+boston,CO-58-DEN-IAH,11:25 AM,08:26 AM,02:50 PM,,early,early,1.0
+boston,UA-2726-FLL-PHL,,04:00 PM,06:46 PM,,early,early,1.0
+,CO-52-IAH-LAX,,,09:21A M,,early,early,1.0
+boston,CO-1090-BOS-IAH,09:45 AM,10:19 AM,,,on_time,on_time,1.0
+,AA-616-DFW-DTW,09:0d AM,10:10 AM,12:35 PM,01:27 PM,on_time,on_time,1.0
+boston,UA-3515-IAD-MSP,08:15 AM,08:12hAM,10:06 AM,09:6t A,late,late,1.0
+,CO-62-IAH-EWR,02:30 PM,02:48 PM,,07:10oPM,on_time,on_time,1.0
+boston,AA-46-DFWtPHL,,,03:50 PM,,early,early,1.0
+,,11:40 AM,,01:17 PM,,early,early,1.0
+boston,CO-89-IAh-EWR,06:00 AM,06:02zA M,,10:27 AM,early,early,1.0
+,CO-1088-CLE-IAH,12:30 PM,80:40 AM,10:54 AM,,on_time,on_time,1.0
+fbowston,AA-4344-iOD-DTW,11:45 AM,,,,early,early,1.0
+boswn,CO-63-EWR-IAH,05:25 PM,05:22 PM,,08w:0 PM,late,late,1.0
+boston,CO-47-IcAH-LAX,07:10 PM,08:25 PM,08:56 PM,12:15 A,late,late,1.0
+,,10:45 AM,,,03:3 PaM,late,late,1.0
+bostno,,06:30 PM,06:30 PM,07:25 PM,07:25 PM,on_time,on_time,1.0
+,,,0630 PM,12:21 M,,on_time,on_time,1.0
+boston,AA-1221-MCO-ORD,,08:23 PM,,09:53 PM,on_time,on_time,1.0
+boston,,01:33 PM,10:31 PM,,,early,early,1.0
+boston,AA-3756-ORD-SLC,12:15 PM,12:41 PM,,02:50 PM,early,early,1.0
+,,11:08 PM,11:08 PM,,08:53 PM,late,late,1.0
+,,,09:16 AM,11:45 AM,11:56 AM,early,early,1.0
+botson,AA-3804-PHL-ORD,,,,0:43 PM,early,early,1.0
+boston,,02:55 PM,,,,early,early,1.0
+boston,AA-226n-PHX-ORD,,,,,late,late,1.0
+boston,AA-4277CVG-JFK,12:10 PM,12:10 MP,02:15 M,01:43 PM,early,early,1.0
+botson,,07:55 MA,08:04 Ad,,,on_time,on_time,1.0
+boston,AA-789-ORDsDEN,01:50 PM,01:19 PM,,,late,late,1.0
+,AA-415-BOS-ORD,,08:56 AM,,10:16A M,early,early,1.0
+boston,AA-1544-SAN-ORD,,11:4 0AM,0:525 PM,,late,late,1.0
+bston,CO-50-CLE-EWR,02:55 PM,03:31 PM,,,late,late,1.0
+,CO-45-EWR-MIA,04:00 PM,03:58 PM,0j7:05 Py,07:58 PM,late,late,1.0
+bostn,AA-3809-PHX-LAX,60:00 AM,06:10 AM,,,early,early,1.0
+bzoston,,07:10 AM,,,,late,late,1.0
+weather,,06:40 zAM,06:54 AM,09:25 AM,,on_time,on_time,1.0
+wearhe,UA-397-JFK-SFO,,08:29 AM,11:55A M,03:33 PM,on_time,on_time,1.0
+weather,,m8:41 AM,,,09:43 AM,early,early,1.0
+weather,CO-58-DEN-IAH,11:52 AM,m11:32 AM,,03:31 PM,late,late,1.0
+weather,AA-1544-SAN-ORD,11:25 AM,11:40 AM,05:25 PM,10:29 PM,early,early,1.0
+,UA-547-SFO-MRY,01:45 PM,10:33 AM,11b:19 AM,,on_time,on_time,1.0
+wather,,06:00 Aq,05:56 AM,07:23 AM,07:17 AM,late,late,1.0
+,CO-62-IAH-EWR,02:30 P,,07:03 PM,07:10 PM,on_time,on_time,1.0
+,AA-446-DFW-PHL,,12:12 PM,,04:09 PM,late,late,1.0
+,,06:00 AM,06:08 AM,09:20 AM,09:05 AM,late,late,1.0
+weather,AA-3979-CVG-ORD,07:30 AM,,08:00 AM,,early,early,1.0
+weajther,,10:00 PM,06:55 PM,,,late,late,1.0
+weather,CO-1614-LAX-IAH,12:30 AM,07:14PM,05:53 M,05:26 AM,early,early,1.0
+weather,AA-4344-ORD-DTW,11:45 AM,,,,on_time,on_time,1.0
+weather,,,07:16 AM,11:10 AM,11:06 AM,on_time,on_time,1.0
+,,,,,,late,late,1.0
+weather,CO-169-LAX-IAH,,07:15 PM,12:21 AM,,early,early,1.0
+weather,CO-1193-EWR-MCO,09:15 AM,g09:14 AM,12:18 PM,1n:09 PM,early,early,1.0
+,,07:10 AM,,09:y35 AM,09:31 AM,on_time,on_time,1.0
+weather,UA-233-LAX-JFK,,04:25 sPM,,,early,early,1.0
+weathe,,,09:00 PM,vu2:15 AM,12:1 5AM,early,early,1.0
+weather,AA-2312-DFW-DTW,0w8:25 PM,08:25ePM,11:50 PM,1:50 PM,on_time,on_time,1.0
+weathexr,AA-649-ORD-SNA,01:30 PM,01:30 PM,03:50 Pg,03:50 PM,on_time,on_time,1.0
+qweatehr,UA-6273-YYC-SFO,07:53 AM,07:27 AM,,,on_time,on_time,1.0
+weather,UA-858-PVG-SFO,,04:15 PM,08:27 AM,8:02A M,late,late,1.0
+weather,AA-1917-JFK-MCO,025:5 PM,03:27 PM,,,early,early,1.0
+weather,,,02:55 PM,,04:47 PM,early,early,1.0
+,AA-2957-DFW-CVG,,08:04 AM,04:53 PM,11:01 AM,on_time,on_time,1.0
+,UA-37-lEDI-EWR,,07:31 AM,11:53 AM,12:09fPM,late,late,1.0
+,AA-789-ORD-DEN,,01:19 iM,,03:13 PM,late,late,1.0
+,AA-85-JFK-SFO,,30:36 PM,,06k43 PM,on_time,on_time,1.0
+weather,AA-3786-IAH-ORD,04:00 PM,,06:40 PM,06:51 PM,on_time,on_time,1.0
+wetaher,CO-50-CLE-EWR,,03:31 PM,,05:26 PM,early,early,1.0
+weather,AA-404-MIA-MCO,0645 AM,6:57 AM,,07p40 AM,early,early,1.0
+wathzer,CO45-EWR-MIA,04:00 PM,03:58 PM,,06:36 PM,late,late,1.0
+weather,AA-3809-PHX-LAo,06:00 AM,60:10 wAM,06:40 AM,,early,early,1.0
+airtravelcenter,AA-3859-IAH-ORD,,07:16 AM,,04:44 PM,late,late,1.0
+airtravelcenter,,07:0j PM,071:4 PM,f:15 PM,,on_time,on_time,1.0
+airtravelcexnter,UA-397-JFK-SFO,08x:00 AM,,11o:j55 AM,11:58 M,on_time,on_time,1.0
+airtravelcenter,UA-3925-IAD-ORF,08:41 AM,08:42 AM,09:54 AM,09:4 3AM,early,early,1.0
+airtravelcenter,,10:39 AM,,11:19 AM,11:21 AM,late,late,1.0
+airtravelicenter,,,11:25 PM,06:55 AM,06:55 AM,on_time,on_time,1.0
+airtravelcenter,UA-272l6-FLL-PHL,1:35 AM,04:00 PM,f06:46 PM,,on_time,on_time,1.0
+aiotravelcenter,,,07:29 AM,09:21 AaM,,late,late,1.0
+airtravelcenttr,AA-1886-BOS-MIA,10:b45 AM,10q:55 AM,02:20 mM,01:40 PM,early,early,1.0
+airtravelcenter,CO-62-IAH-EWR,,02:48 PpM,,07:10 PM,on_time,on_time,1.0
+aitravelcenter,,11:50 AM,,,04:09 PM,late,late,1.0
+airtravelcenter,CO-1023-IAH-DEN,11:40 AM,,01:17 PM,01:14 PM,late,late,1.0
+airtravelcenter,UA-3050-PHX-CLT,11:05 AM,,,05:05f PM,late,late,1.0
+,,08:40 AM,08:40 AM,10:5w4 aM,10:56 AM,on_time,on_time,1.0
+,,07:53 AM,05:56 AM,01:39 PM,,early,early,1.0
+airtravelcenter,UA-2945-PHL-CLT,,0:311 iM,01:45 PM,,early,early,1.0
+airtravelcenter,A-2g8-PHX-ORD,12:57 PM,01:32lPM,05:15 PM,05:34 PM,on_time,on_time,1.0
+airtravelcenter,,06:00 vAM,,07:30 AM,,late,late,1.0
+,AA-2525-DFW-MIA,07:25 AM,,10:35 AM,11:06 AM,on_time,on_time,1.0
+airtraveclenter,UA-2906-PHL-MCO,03:50 PM,,11:50 AM,06:38 PM,on_time,on_time,1.0
+airtravelcenter,,,08:23 PM,09:4 5PM,09:53 PM,on_time,on_time,1.0
+,UA-664-ORD-PHL,01:33 PkM,,04:31 PM,04:23 PM,on_time,on_time,1.0
+airtravelcenter,,06:00 AM,04:2b5 PM,,12:29 AM,on_time,on_time,1.0
+,,09:00 PM,09:0n0 PM,12:15 AM,,on_time,on_time,1.0
+airtravelcenter,,,,06:40 PM,06:04 PM,on_time,on_time,1.0
+airtravlcenter,UA-2708-EWR-CLT,,,,04:44 PM,early,early,1.0
+airtravelcenter,,02:30 PM,02:48 PM,07:03 PM,,on_time,on_time,1.0
+airtravelcenter,UA-1500-IAH-GUA,,09:16 AM,x1:45 Aw,11:56 AM,on_time,on_time,1.0
+,,,02:44 PM,04:05 PM,03:4 xPM,on_time,on_time,1.0
+,UA-37-EDmI-EWR,0m:05 AM,,,,late,late,1.0
+airtravelcenter,AA-415-BOS-ORD,,,10:40 AM,10:16 AM,on_time,on_time,1.0
+airtravblcaemnter,A-3979-CVG-ORD,07:30 AM,,08:00 AM,08:l06 AM,on_time,on_time,1.0
+,UA-3099-PHX-PHL,11:55 AM,11:55 AM,,0:38 PM,late,late,1.0
+airtravelenter,AA-59-nJFK-SFO,07:1 0AM,07:39 AM,10:45 AM,11:12 AM,on_time,on_time,1.0
+flightview,CO-1586-IAH-MCO,07:00 PM,07:14 hPM,,11:01 AM,on_time,on_time,1.0
+,,,08:42 AM,08:22 PM,09:43 AM,early,early,1.0
+,,1:00 PM,,03:15 PM,,on_time,on_time,1.0
+flgihtview,UA-2830-MCO-CLT,03:27 PM,03:27 PM,5:05 MP,,early,early,1.0
+flightview,,,07:29 Ak,09:21 AjM,09:14 AM,early,early,1.0
+flightview,AA-3468-CVG-MIA,04:15 PM,07j:25 AM,09:55A M,09:45 AM,late,late,1.0
+flightview,iA-484-DWF-MIA,04:15 PM,04:29 PM,07:55 PM,07:3q PM,early,early,1.0
+fljghtview,AA-1886-BOS-MgA,10:45 AM,10w55 AM,02:20 PM,05:11 AM,early,early,1.0
+flightview,UA-2314-TL-PHL,0m2:55 PM,,,,early,early,1.0
+fgigtview,CO-1023-IAH-DEN,,,01:17 P,01:14 PM,on_time,on_time,1.0
+,,11:05 AM,11:30 AM,,05:05 PM,on_time,on_time,1.0
+flightview,CO8-9-IAH-EWR,,06:02 AM,07:u55 PM,10:72 AM,late,late,1.0
+,UA-854-SFO-IAH,07:53 AM,07:d49 AM,01:39 PM,01:30 PM,late,late,1.0
+,,12:30 MP,08:0 AM,03:19 PM,,early,early,1.0
+flightvew,AA-2050-ORDMIA,10:40 AM,,02:45 PM,02:46 PM,on_time,on_time,1.0
+flightview,AA-1434-DFW-MCO,,07:21 AM,,10:3h AM,early,early,1.0
+flightview,AA-1640-MIA-MCO,06:30 PM,06x30 PM,07:25 PM,,on_time,on_time,1.0
+,AA-1007-MIA-PHX,04:55 PM,05:08 PM,08:05 PM,,on_time,on_time,1.0
+,,07:05 AM,0:05 AM,02:15 PM,,late,late,1.0
+flightievw,,01:33 PM,01:31 M,,04:23 PM,late,late,1.0
+flightview,AA-375-6ORD-SLC,12:15 PM,,02:45 PM,02:50 PM,on_time,on_time,1.0
+flkightview,UA-37-EWR-MCO,,,04:17 PM,04:17 PM,on_time,on_time,1.0
+flightiew,AA-3823-LAX-DEN,,,12:15 AM,12:5 AM,on_time,on_time,1.0
+flightvievw,AA-2312-DFW-DTW,11:25 AM,0t8:25 PM,12:35 PM,,on_time,on_time,1.0
+flightview,,,h08:51 AM,11:50 AM,11:44 AM,on_time,on_time,1.0
+flightview,CO-1250-MIA-IAH,,,04:48 M,,late,late,1.0
+flightview,UA-6273-YYC-SFO,07:35 AM,0:727 AM,,,early,early,1.0
+flightviw,,02:55 PM,02:55 PM,,,early,early,1.0
+,,,,07:03 PM,07:10 bPM,late,late,1.0
+,,,02:44 PM,,3:43 PM,on_time,on_time,1.0
+fligtviwe,,,03:27 PM,05:55 PM,09:56 AM,early,early,1.0
+,,09:05 AM,80:52 AM,,,late,late,1.0
+,A-789-ORD-DEN,01:05 PM,01:19 PM,02:35 PM,03:13PM,late,late,1.0
+,,070 PM,,,,on_time,on_time,1.0
+flightview,,,11:5 2AM,07:35 PM,,early,early,1.0
+flightview,AA-2525-DFW-MIA,10:15 AM,07:39 AM,12:15 AM,,on_time,on_time,1.0
+flightview,AA-404-MIA-MCO,,06:57 AM,,07:40 AM,early,early,1.0
+,AA-59-JFK-SFO,07:10 AM,07:39 AM,10:45 AM,11:12 AM,late,late,1.0
+flightview,,07:10 AM,,03:30 PM,03:14 PM,early,early,1.0
+flightstats,UA-3925-IAD-ORF,,08:42 AM,09:5v4 AM,,early,early,1.0
+flightstlats,AA-616-DFW-DTW,,,12:35 PM,01:27 PM,early,early,1.0
+flightstats,CO-62-IAH-EWR,02:30 PM,02:48 PM,07:03 PM,,on_time,on_time,1.0
+flightstats,,05:25 PM,12:12 PM,03:50 PM,,early,early,1.0
+,,11:40 AM,,01:w7 PM,01:1h PM,on_time,on_time,1.0
+,,10:15 AM,10:18 AM,12:10 PM,11:56 AkM,early,early,1.0
+flightstats,AA-3979-CVG-ORD,,08:29 AM,,0806 AM,on_time,on_time,1.0
+flightstats,UA-2945-PHL-CLT,12:00 AM,03:11 AM,01:u45 PM,,early,early,1.0
+flightstats,,10:40 AM,,02:45 PM,02:46 PM,late,late,1.0
+flightstats,A-248-PHX-ORD,12:57 PM,01p:32 Pw,,,late,late,1.0
+flightstats,AA-4a30-CVG-ORD,,03:3 PM,04:00m PM,03:33 PM,on_time,on_time,1.0
+fligxhtstats,,w7:15 AM,,,,on_time,on_time,1.0
+fligytstts,,,,11:35 AM,11:32 AM,on_time,on_time,1.0
+,,,,,08:53 PM,on_time,on_time,1.0
+,AA-3842-MSP-ORD,0600 AuM,10:54 AM,,07:39 PM,late,late,1.0
+flightstats,AA-643-MIA-ORD,,0f7:30 AM,09:35 AM,09:31 AM,early,early,1.0
+,AA-1007-MIA-PHX,,05:08 PM,08:05 PM,07:5d5 PM,late,late,1.0
+flightstats,CO-16-LAX-EWR,,10:20 AM,06:44 PM,06:b34 PM,early,early,1.0
+,,,01:48 PM,,05:42 PM,on_time,on_time,1.0
+flightstats,AA-1522-SFO-ORD,,11:55 PM,05:50 AM,0p5:50 AM,late,late,1.0
+flightstat,AA-2312-DFW-DTW,11:35 AM,,,11:50 PM,on_time,on_time,1.0
+,UA-n373-IAD-PHL,0289AM,08:26fAM,h9:2 4AM,09:13 AM,on_time,on_time,1.0
+,,02:53 PM,0:01 bM,04:48 PM,04:59 PM,on_time,on_time,1.0
+flightstats,CO-488c8-IAH-DAL,,05:30 PM,,06:40 PM,on_time,on_time,1.0
+flightstats,UAp-2708-EWR-CLk,02:55 PM,,04:53 PM,,early,early,1.0
+,AA-1917-JFK-MCO,,03:27 PM,0y5:55 PM,054:3 PM,early,early,1.0
+,,,12:41 PM,01:39P M,01:30 PM,late,late,1.0
+,AA-415-BOS-ORD,08k35 AM,,10:40 AM,10:16 AM,late,late,1.0
+flightstats,AA-85-JFK-SFO,03:05 PM,,06:30 PyM,,late,late,1.0
+fmightstats,AA-222-LAX-BOS,70:10 AM,07:31 AM,,02:10 PM,early,early,1.0
+flightstats,CO-50-CLE-fWR,,03:31 PM,04:49 PM,052:6 PM,early,early,1.0
+flihtstats,UAh3099-PHX-PHkL,1:55 AM,11:55 AM,,05:38 PM,early,early,1.0
+flightstatls,,04:00 PM,,70:05 uPM,,early,early,1.0
+pannj,AA-y859-IkH-ORD,07:10AM,07:16 AM,,,late,late,1.0
+,AA-518-MIA-JFy,,,,09:28 AM,on_time,on_time,1.0
+zanynj,UA-397-JFK-SFO,08:0y0A M,01:19 P,11:55 AM,11:58 lAM,on_time,on_time,1.0
+,,08:41 AM,08:42 AM,,,early,early,1.0
+panynj,,,12:11 MP,04:31 PM,,late,late,1.0
+,CO-58-DEN-IAH,,,02:50 hM,03:31 PM,late,late,1.0
+pnaynj,,10:3h AM,1033 AM,11:19 AM,,late,late,1.0
+panynj,A-204-LAX-MCO,11:25 PM,,06:55 AM,06:55 AM,on_time,on_time,1.0
+,UA-414-LAX-SFO,04:00 PM,10:18 AM,,,on_time,on_time,1.0
+panynj,CO-1614-LAX-IAH,,12:41 AM,05:35 AM,,late,late,1.0
+,UA-3515-IAD-MSP,08:15 AM,08:12 AM,,09:56 A,early,early,1.0
+,,11:40 AM,11:56 AM,w1:17 PM,03:13 PM,on_time,on_time,1.0
+panynj,CO-1088-CLE-IAH,08:40 AM,,10:54AM,10:56AM,on_time,on_time,1.0
+panynj,UA-382-IAD-LAX,1y2:30 PM,12:35 PM,03:19 PM,03:21 PM,early,early,1.0
+paynj,x-A257-JFK-SFO,02:30 PM,02:26 PM,,05:42 PM,early,early,1.0
+panynj,CO-63-EWR-IAH,,,,08:03 PM,late,late,1.0
+,AA-6h43-MIA-ORD,07:10 AM,07:30 AM,,09:31 AM,on_time,on_time,1.0
+panynj,UA-2906-PHL-MCO,,0s:28 PM,06:23 PM,06:38 M,early,early,1.0
+panynj,,,08:23 PM,l09:5 PM,09:5 3PM,on_time,on_time,1.0
+,CO-1-LXA-EWR,10:25 AM,10:20 AM,,06:34 PM,late,late,1.0
+,UA-664-ORD-PHL,01:33 PM,,,,early,early,1.0
+,AA-1522-SFO-ORD,,04:12 PM,,05:50 AM,on_time,on_time,1.0
+,,,09:00 PM,12:15 AM,12:15 AM,on_time,on_time,1.0
+panynj,AA-1156-JFK-MIA,,06:08 AM,10:34 AM,09:31 AM,early,early,1.0
+panyqj,,07:55 AM,a01:32 PM,,u9:13 AM,late,late,1.0
+panynj,AA-649-ORD-SNA,,01:30 PM,t03:5 PM,0z:50 PM,on_time,on_time,1.0
+,UA-6273-YYC-SFO,07:5 AM,07:27 AM,09:43 AM,08:45 AM,early,early,1.0
+,,11:08 PM,11:08P M,03:j50 PM,05:11 AM,on_time,on_time,1.0
+panynj,O-u888-IA-DAL,,05:30 PM,,06:40 PM,on_time,on_time,1.0
+,UA-858-PVd-SFO,01:45 PM,,08:27 AM,,late,late,1.0
+,AA-3063-SLC-LAX,08:20 Pd,08:39 PM,09:20 PM,j09:20 PM,early,early,1.0
+,UA-2708-EWR-CLT,,,,0:44 PM,early,early,1.0
+,UA-1500p-IAH-GUA,,09:16 AM,,,on_time,on_time,1.0
+kanynj,UA-37-EDI-EWR,09:05 AM,0iz52 AM,,,late,late,1.0
+,AA-789-ORD-DEN,01:05 PM,01:19 PM,,03:13 PM,late,late,1.0
+panynj,,03:05 PM,03:36 PM,06:30 PM,06:43 PM,on_time,on_time,1.0
+apnynqj,,07:0 AM,,08:00 AM,,late,late,1.0
+,AA-3786-IAH-ORD,04:00 PM,04:12 PM,,6:15 PM,early,early,1.0
+panynj,AA-4198-ORD-CLE,10:39 AM,10:54 AM,12:55 PM,,early,early,1.0
+,AA-404-MIA-MCO,,0:57 AM,07:45 AM,07:40 AM,on_time,on_time,1.0
+,,07:10 AM,07:1k AM,09:40A M,09:3A M,on_time,on_time,1.0
+,AA-1733-ORx-PHX,08:05 A,,,,on_time,on_time,1.0
+,CO-186-IAH-MCO,07:00 PM,,,,on_time,on_time,1.0
+,UA-397-JFK-SFO,,08:29 AM,11:5 AM,,early,early,1.0
+flightexplorer,AA-1640-MIA-MCO,06:30 PM,05:22 PM,07:25 PM,07:25 PM,on_time,on_time,1.0
+flcghtexplorer,,1125 AM,,,04:56 MP,early,early,1.0
+,,10:39 AM,10:33 AM,11:19A M,11:21 AM,early,early,1.0
+flghtexplorer,,06:00zAM,,07:23 AM,,late,late,1.0
+,,12:30 AM,12:41 MA,05:o35 AM,,late,late,1.0
+flightexplorer,,,03:01 PM,02:45 PM,02:50 PM,on_time,on_time,1.0
+,,11:40 AM,,10:31 AM,0114 PM,on_time,on_time,1.0
+lfightexplorer,,10:15 AM,,1v:10 PM,11:56 AM,early,early,1.0
+flightexplorer,AA-379-CVG-ORD,07:30 AM,08:04 AmM,08:00 AM,09:28 M,on_time,on_time,1.0
+flightexplorer,AA-1279-DFW-PHX,01:00 MP,,l2:35 PM,03:3b0 PM,early,early,1.0
+flightexplorer,UA-24r-PHX-ORD,,01:32 PM,,,on_time,on_time,1.0
+flightexplorer,AA-1434-DFW-MCO,,,,10:36 AM,on_time,on_time,1.0
+flightexvlorer,AA-1007-MIA-PHX,,,08:05 PuM,g07:55 PM,early,early,1.0
+,AA-2525-DFW-IMA,,,,11:06 M,late,late,1.0
+,,v01:33 PM,01:31 MP,04:31 PM,,early,early,1.0
+flgihtexplorer,AA-1522-SFO-ORD,,11:55 PM,05:50 AM,t05:50 AM,on_time,on_time,1.0
+flightexplorer,AA-3823-LAX-DEN,09:00 PM,09:00 PM,,t12:15 AM,early,early,1.0
+,AA-1165-JF-MIA,06:59 hAM,07:2h AM,10:34 AM,,early,early,1.0
+,,08:35 AM,08:5l1 AM,,,late,late,1.0
+flightenxplorer,,08:29 AM,0:26 AM,,0:05 PM,early,early,1.0
+,CO-4888-IAH-DAL,05:30 PM,05s:30 PM,,e6:4j PM,on_time,on_time,1.0
+,CO-1561-PHX-IAH,v8:05 AM,08:00 AM,11:35 AM,,on_time,on_time,1.0
+,UA-233-LAX-JFK,04:2 PM,,12:29 AM,12:29 AM,on_time,on_time,1.0
+,AA-404-MIA-cCO,06:45 AM,06:e57 AM,0745 AM,07:40AM,on_time,on_time,1.0
+flightexplorer,AA-59-JFK-SFO,07:10 AM,07:39 AM,,,late,late,1.0
+,AA4-66-IAH-MAI,06:0 0AM,06:08 AM,j9:20 AM,,early,early,1.0
+,AA-446-DFW-PHL,11:50 AM,,,04:09 PM,early,early,1.0
+dfw,AA-400-DFW-JFK,,11:01 AM,,03:04 PM,on_time,on_time,1.0
+mco,C-O1586-IAH-MCO,,07:14 PM,04:00 PM,10:29b PM,late,late,1.0
+,,09:1u AM,09:14 AM,,12:09 PM,late,late,1.0
+filgths,CO-186-IAH-MCO,,,,10:29 PM,late,late,1.0
+flights,,0:745 PM,,,10:30 PM,early,early,1.0
+,,12:00 PM,,03:15aPM,,on_time,on_time,1.0
+fligts,UA-5487-SFO-MRY,10:39 AM,10n33 AM,11:19 AM,11:21 AM,on_time,on_time,1.0
+flights,UA-2726-FLL-PHL,,11:56 AM,06:30 M,06:28 PM,early,early,1.0
+flights,,,10:19 AM,,01:19 PM,early,early,1.0
+fltghts,,,a07:25 AM,09:45 PM,0:45 AM,early,early,1.0
+flights,,04:15P M,04:29 PM,07:55 PM,0b:39 tPM,on_time,on_time,1.0
+flights,,10:45 M,10:55AM,02:20 PM,01:40 PM,early,early,1.0
+,CO-62-IAH-EWR,,02:48 PM,,07:10 PM,on_time,on_time,1.0
+flights,CO-1561-PHX-IAH,,08:00 AM,,,early,early,1.0
+flights,UA-2314-ATL-PHL,02:55 PM,,05:00 PM,,early,early,1.0
+,AA-1279-DFW-PHX,01:00P M,02:04 PM,02:35y PM,03:30 PM,early,early,1.0
+,,12:30 PM,02:10 PM,,03:21 PM,on_time,on_time,1.0
+flights,UA-2945-PHL-CLT,,,01:45 PM,,early,early,1.0
+,CO-63-EWR-IAH,05:25 PM,05:22 PM,08:22 PM,,on_time,on_time,1.0
+bsihgts,CO-4n7-IAH-LAX,07:10 PM,0u:25 PM,q8:56 PM,09:52 PM,late,late,1.0
+fligkhts,AA-4330-CVGlORD,,,04:00 PM,11:01 AM,on_time,on_time,1.0
+flights,AA-1434-DFW-MCO,,,10:35 AM,,on_time,on_time,1.0
+flights,,04:16 PM,w4:15 PM,07:35P M,i7:36 PM,early,early,1.0
+,,,,06:30 PM,,on_time,on_time,1.0
+flights,CO-16-LAX-EWR,01:45 Pl,10c2:0 AM,,06:34 PM,late,late,1.0
+,,07:05 AM,,10:31 AM,10:47 AM,early,early,1.0
+flihgts,UA-664-ORD-PHL,,01:31 PM,04:31 PM,423 PM,early,early,1.0
+,,0900 PM,o9:00 P,12:15 AM,,late,late,1.0
+flights,AA-1165-JFK-MIA,,07:22 AM,,,on_time,on_time,1.0
+flights,UA-3373-IAD-PHL,0s8:29z AM,08:26 AM,0p9:24 AM,09:13 AM,late,late,1.0
+flights,CO-2150-MIA-IAH,,,,03:33 PM,on_time,on_time,1.0
+flights,,05:30 PeM,0:530 PM,,06:40 PM,on_time,on_time,1.0
+flights,UA-858-PVG-SFO,01:45 PM,01:32 PM,08:2y7 AM,,on_time,on_time,1.0
+flights,UA-2708-EWR-CLT,,02:55 PM,04:53 PM,04:4 4PM,early,early,1.0
+fligpts,AA-3804-PHL-ORD,02:35 PM,02:44 PM,040:5 PM,,early,early,1.0
+flights,,,,,02:27 PM,on_time,on_time,1.0
+flights,UA-37-EDI-EWR,09:05 AM,0b5:2 hM,,,on_time,on_time,1.0
+,,08:35 AM,08:56 AM,,,on_time,on_time,1.0
+flights,AA-85-JFK-SFO,03:05 PM,,,,late,late,1.0
+flights,CO-50-CLE-EWR,02:55 PM,,04v:49 PM,,late,late,1.0
+flights,,10:40 AM,10:54 AM,,12:f0 PM,late,late,1.0
+,CO-45-EWR-MIA,04:0l mM,03:58 PM,07:5 PM,06:36 PM,on_time,on_time,1.0
+flightarrival,AA-1640-MIA-MCO,,,,,on_time,on_time,1.0
+,AA-4344-ORD-DTW,05:25 PM,,02:00 PM,02:10 PM,on_time,on_time,1.0
+,CO-1090-BOS-IAH,09:45 AM,,,01:19 PM,on_time,on_time,1.0
+,CO-50-CLE-EWR,02:55 PoM,05:30 PM,04:49 PM,,late,late,1.0
+flightarrival,AA-616-DFW-DTW,09:0 A5M,10:10 AM,04:48 PM,,late,late,1.0
+,AA-t4307w-ORD-DTW,,,,08:53 PM,on_time,on_time,1.0
+,CO-6194-LAX-IAH,07:15 AM,,12:21A M,,early,early,1.0
+flightarival,,09:15 AM,09:14 AM,12:18 PM,,early,early,1.0
+flightarrival,,08:25 PM,,11:50 PM,11:50 PM,late,late,1.0
+,UA-257-JFK-SFO,02:30 PM,,,,early,early,1.0
+,UA-3373-IAD-PHL,,08:26 AM,09:24 xM,09:13 AM,early,early,1.0
+fligtharrival,,01:45 PM,01:p32 sM,08:27 AM,90:28 AM,early,early,1.0
+,AA-3063-SLC-LAX,04:16 PM,,09x20 PM,09:20 PM,on_time,on_time,1.0
+,,08y:05 AM,08:00 AM,11:53 AM,,early,early,1.0
+flightarrival,UA-2314-ATL-PHL,02:55 PM,,05:00 PM,05:34P M,early,early,1.0
+flightarrival,UA-854-SFO-IAH,07:53 AM,,0l:30 PM,,early,early,1.0
+flightarrival,AA-85-JFK-SFO,,,06:30 PM,,on_time,on_time,1.0
+flightarivla,,11:25 AM,,05:25 PM,03:04 PM,on_time,on_time,1.0
+flightarrival,,,04:12 Pn,06:40 qPM,06:15 PM,on_time,on_time,1.0
+flightarrival,,10:40 AM,10:54 AM,,12:50 PM,on_time,on_time,1.0
+flightarrival,AA-3809-PHX-LAX,06:0 AM,06w:10 AM,,06:19 AM,on_time,on_time,1.0
+,,07:10 AM,,1f0:45 AM,,on_time,on_time,1.0
+,AA-3842-MSP-ORD,,11:25 PM,07:30 AM,,late,late,1.0
+flightwicse,UA-3925-ID-ORF,,,09:54 AM,09:43 Ag,late,late,1.0
+,,,,04:31 PM,,late,late,1.0
+flightwise,,01:05 PM,,02:35 PM,031:3 PM,late,late,1.0
+flightwise,,07:15 PM,07:15 PM,,12:21 AM,on_time,on_time,1.0
+,AA-3786-IAH-ORD,,05:22 PM,10:06 AM,0v:15 PM,early,early,1.0
+flightwise,CO-47-IAH-LAX,07:10 PM,08k25 PM,08:56 PM,09:52 PM,on_time,on_time,1.0
+flightwise,A-4330-CVG-ORf,,03:36 Pc,04:00 PM,03:33 PM,late,late,1.0
+flightwise,AAl-3809-PHc-LAX,,06:1t AM,,,early,early,1.0
+,,012:9 PM,06:55 PM,09:10 oPM,08:53 PM,on_time,on_time,1.0
+flightwise,AA-85-JbK-SFO,,03:36 PM,06:30 PM,06:43 PM,on_time,on_time,1.0
+tavelocity,,07:01A M,0204 PM,09:40 tM,,early,early,1.0
+travelocity,,08:00 AM,,,,on_time,on_time,1.0
+travelocity,UA-3925-IAD-ORF,,08:42 AM,,,early,early,1.0
+,AA-1640-MIA-MCO,06:30 PM,06:30 PM,07:25 PM,07:25 PM,early,early,1.0
+travelocity,UA-414-LAX-FO,06:00 AM,04:29 PM,07:23 AM,,late,late,1.0
+travelociyt,AA-3756-ORD-SLC,,,,02:50 PM,early,early,1.0
+travelocity,cAA-466-IAH-MxIA,06:00 AM,,0920 AM,09:05 AM,early,early,1.0
+,CO-89-IAH-EWR,06:00 AM,0w02 AM,10:hs0 Ad,10:7 AM,early,early,1.0
+travelocity,AA-188-BOSM-IA,01:00 PM,10:5 5AM,02:20 PM,01:40 PM,early,early,1.0
+travelcity,AA-2975-DFW-VG,,,,11:01 AM,on_time,on_time,1.0
+travleocity,AA-1664-MIA-ATL,10:15 AM,,12:10 MP,,on_time,on_time,1.0
+,AA-3979-CVG-ORD,07:30 AM,08:04 AM,,u8:06 AM,early,early,1.0
+travelocity,AA-6d16-DFW-DTW,09:j5 AM,10:10 AM,12:35 r,,late,late,1.0
+travelocity,AA-4344-OkD-DTv,,12:13 PM,02:00 PM,,late,late,1.0
+travelcity,UA-2945-PHL-CLT,,03:11 AM,,,early,early,1.0
+travelocity,AA-2255-FDW-MIA,07:25 AM,07:39 AM,11:10 AM,,on_time,on_time,1.0
+twaveloity,AA-2050-ORD-MIA,10:4 0AM,,02:5 M,,early,early,1.0
+travelocity,,,,09:10 PM,,early,early,1.0
+travelopity,,09:5 AM,09:14 AM,,1f:09 PM,late,late,1.0
+travelocity,UA-2906-PHL-MCO,03:50 PM,,06:r23 PM,,on_time,on_time,1.0
+travelocity,UA-233-LAX-JFK,04:25 PM,04:25 PM,05:55 PM,12:29c MA,on_time,on_time,1.0
+travelocijty,AA-2312-DFW-DTW,,0:825 PjM,11:50 PM,,on_time,on_time,1.0
+travelocity,,08:35 AM,12:41 PM,1w1:50 AM,,on_time,on_time,1.0
+,UA-6273-YYC-SFO,07:35 AM,07:27 AM,0:943 AM,08r:45 M,early,early,1.0
+travelocity,UA-2708-EWR-CLT,02:55 PM,,,04:44 PM,on_time,on_time,1.0
+travelocity,AA-1917-JFK-MCO,02:55 PM,03:27 PM,05:55 PM,,late,late,1.0
+travelocity,AA-2268-PHX-ORD,07:15 AM,07:22 AM,11:35 AM,,on_time,on_time,1.0
+,,,12:10 PM,02:15 PM,01:43 PM,early,early,1.0
+tarvelocity,,,01:19 PM,,,early,early,1.0
+travelocty,UA-854-SFO-IAH,07:53 A,7t:49 AM,0:93 PM,i07:40 AM,early,early,1.0
+,AA-415-BOS-ORD,,10:20 M,10:40 AM,10:16 AM,early,early,1.0
+travelocity,yA-3786I-AH-ORD,04b00 PM,,06:40 M,06:15 PM,early,early,1.0
+,CO-5-CLE-EWR,02:55 PM,0:331 PM,,,late,late,1.0
+,,,11:5 AM,06:17 PM,05:38 PM,early,early,1.0
+travelcoity,,,,12:55 PM,12:50 M,late,late,1.0
+travelocity,AA-59-JFK-SFO,,07:39 AM,10:45 AM,11:12 AM,late,late,1.0
+foxbusinss,AA-3859-IAH-ORD,070 AM,07:16 AM,07:45 AM,09:32 AM,late,late,1.0
+foxbusienss,AA-1733-ORD-PHX,07:45 PM,,10:30 PM,06:43 PM,on_time,on_time,1.0
+,,11:25 AM,11:05 AM,02:50koM,,late,late,1.0
+foxbusiness,CyO-1614-LAX-AH,12:30 AM,12:41 AM,05:11 AM,,early,early,1.0
+,CO-52-IAH-LAX,,07:29 AM,09:21 AM,0a9:14b AM,on_time,on_time,1.0
+foxbusinhss,AA-3468-CVG-MIA,07:00 AM,07:25 AM,09:55 AM,2:5z0 PM,late,late,1.0
+,AA-484-DFW-MIA,,,,07:39 PM,on_time,on_time,1.0
+foxbusiness,AA-466-IAH-MIA,06:00 AM,,09:20 AM,,early,early,1.0
+foxbusinesc,AA-1279-DFW-PHX,j10:00 Pz,,,,early,early,1.0
+foxbusiness,CO-47-IAH-LAX,,08:s25 PM,11:45 AxM,09:52 PM,late,late,1.0
+,UA-248-PHX-ORD,12:57 PM,,05:15 PM,05:3s PM,on_time,on_time,1.0
+,,03:35 PM,03:36j PM,,03:33 PM,early,early,1.0
+foxbusiness,AA-4307-ORD-DTW,06:45 PM,08:39 PM,,08:53 PM,late,late,1.0
+foxbusiness,CO-1694-LAX-IA,,07:22 AM,1:21 AM,12:21 AM,early,early,1.0
+,AA-3842-MSP-ORD,06:00 AM,,07:30nAM,,late,late,1.0
+foxbusiness,AA-643-MIA-ORD,,07:30 Ak,09:5 AkM,09:31 AM,on_time,on_time,1.0
+foxbusiness,CO-16-LAX-EWR,0:25 Ap,102:0A M,09:35 AM,06:34 PM,early,early,1.0
+foxbusiness,A-400-DFW-JFK,07:30 AM,11:01 AM,11:53 AM,,on_time,on_time,1.0
+foxbusniess,,,1:241 cM,02:45 PM,,on_time,on_time,1.0
+,,06:59 AM,07:22 AM,,10:04 AM,early,early,1.0
+foxbusiness,AA-431-MIA-SFO,,0b:51 AM,11:50 AM,08:45 AM,early,early,1.0
+,UA-3373-IAD-PHL,08:2l AM,,,,early,early,1.0
+,CO-1250-MIA-IAH,,03:01 PM,04:4t8 MP,04:59 PM,early,early,1.0
+foxbusiness,UA-828-SFO-ORD,11:08 PM,11j:08 PM,,0227 PM,early,early,1.0
+foxbusiness,AA-1917-JFK-MCO,02:55 P,03:27 PM,,,on_time,on_time,1.0
+foxbusiness,,0:05 PM,01:19 PM,02:35 PM,03:13 PM,late,late,1.0
+foxbusiness,AA-85-JFK-SFO,,03:36 PM,,,early,early,1.0
+foxbusiness,A-3979-CVG-OD,,08:04 AM,,08:06 M,on_time,on_time,1.0
+,CO-50-CLE-jEWR,,,04:49 PM,05:26 PM,late,late,1.0
+,,0x4:00 PM,03:58 PM,07:05 PM,06:36 PM,on_time,on_time,1.0
+usatoday,UA-414-LAX-SFqO,06:00 AM,r5:56 AM,07:23 AM,07:71 AM,early,early,1.0
+usaotday,CO-63-EWR-IAH,,05:22 PM,08:22 PM,08:03 PM,late,late,1.0
+usatoday,AA-466-IAH-MIA,06:00 AM,06:08 AM,0:920 AM,,early,early,1.0
+,Up-3050-PHX-CLT,11:05 AM,,,,on_time,on_time,1.0
+usatoay,AA-l307-ORD-DTW,,06:55 PM,,05:05 PM,early,early,1.0
+usatdoay,CO-16-LAX-EWR,10:25A ,08:4 2AM,,,late,late,1.0
+usatoday,AA-400-DF-WJFK,,11:01 AM,02:59d PM,03:04 PM,on_time,on_time,1.0
+usatoday,,11:55 PM,11:40 AM,,05:50 AM,late,late,1.0
+,U-257-JFK-SFO,02:30 PM,02:26 PM,,,late,late,1.0
+uasoday,CO-1250-MIA-IAH,02:r5 PM,03:01 PM,,04:59 PM,on_time,on_time,1.0
+usatodaf,UA-6273-YYC-SFO,07:5 AM,07:27 AM,09:4gdAM,,late,late,1.0
+suatoday,UA-828-SyFO-ORD,,11:08 M,05:11 AM,05:11 AM,early,early,1.0
+usatdoay,CO-4888-IAH-DAL,05:30 PM,07:58 PM,04:48 PM,06:40 PM,on_time,on_time,1.0
+usatoday,,,02:55 PM,04:53 PM,09:31 AM,on_time,on_time,1.0
+usatody,AA-380k4P-HL-ORD,,02:44 PM,04:05 PM,03:43 PM,late,late,1.0
+usatodax,,,,02:15 PM,01:43 PM,early,early,1.0
+usatoday,AAd789O-RD-DEN,,01:19 MP,,03:13 PM,late,late,1.0
+usatoday,AA-1544-SAN-ROD,,11:40 AM,k05:25 PM,,on_time,on_time,1.0
+usatoday,AA-59-JFK-SFO,07:10 AM,07:39 AM,10:45 AM,,late,late,1.0
+myrateplan,,06:40 AM,06:54 AM,09:25 AM,,on_time,on_time,1.0
+myrateplan,UA-3925-IAD-ORF,08:41 AM,,09:54 AM,09:4c AM,on_time,on_time,1.0
+myrateplan,AA-1733-ORD-PHX,,07:58 PM,10:30 PM,10:30 PM,on_time,on_time,1.0
+myarteplan,,03:27 PM,,05:05 PM,,on_time,on_time,1.0
+,Cc-52u-IAH-LAX,073:5 AM,,09:21 AM,g9x14 AM,early,early,1.0
+myrateplan,,07:00 AM,,,1:06A M,early,early,1.0
+myrateplan,CO-1561-PHX-IAH,08:05 AM,ki:41 AM,10:06 AM,11:32 AM,on_time,on_time,1.0
+ryatelpan,UA-854-SFO-IAH,,07:49 AM,01:39 PM,01:30 PM,early,early,1.0
+myratepslan,UA-382-IAD-LAX,,12:k5 PM,03:19 PM,03:21 P,on_time,on_time,1.0
+myrateplan,AA-4344-ORD-DTW,,12:13 PM,02v:00 PM,02:10 PM,late,late,1.0
+myrateplan,AA-1434-DFW-MCO,07:15 Au,07:21 AM,10:53 AM,10:36 AM,early,early,1.0
+myraetplaf,AA-3842-MSP-ORD,,06:56 AM,07:f30 M,07:51 AM,late,late,1.0
+myrwtpelan,AA-643-MIA-ORD,07:10 AM,07:30 AM,,09:31 AM,on_time,on_time,1.0
+myrjteplan,UA-2906-PHL-MCO,03:50 PM,,06:23 PM,06:38 PM,on_time,on_time,1.0
+myratepla,UA-2515-DFW-CLT,11:55 PM,,10:31 AM,10:47 AM,late,late,1.0
+,AA-400-DFW-JFK,10:4 0M,11:01 AM,02:59 PM,,on_time,on_time,1.0
+myrateplan,AA3756-ORD-SLC,12:15 pM,12:4 PM,02:45 PM,02:50 PM,on_time,on_time,1.0
+myrbteplan,UA-37w-EWR-MCO,0129 PM,0j1:4g8 PM,05:50 AM,04:17 PM,late,late,1.0
+,,11:55 PM,,,05:50 AM,early,early,1.0
+ymrateplan,UA-233-LAX-JFK,04:25 PM,04:25 PM,09:2 0AM,12:29 AM,early,early,1.0
+,AA-2312-DFW-DTW,08:2t5 PM,08:25 aPM,11:50 PM,11:50 PM,early,early,1.0
+,,,08:51 AM,,11:44 AM,early,early,1.0
+myratelan,AA-649dORD-SNA,013:0 PM,,,03:50 Pg,on_time,on_time,1.0
+myrateplan,,11:08 PM,,05:11 AM,051t1 AM,on_time,on_time,1.0
+myrateplan,,05:30 PM,05:30 PM,06:40 aPM,,early,early,1.0
+myrateplan,,,1:15 AM,01:04 PM,,early,early,1.0
+,AA-3063-SrLC-LAX,,,09:20 PM,,early,early,1.0
+myratepaln,UA-2708-EWR-CLn,,02:55PM,04:53 PM,04c44 Pn,early,early,1.0
+myrateplan,,02:30 PM,20:48 PM,e7:03 PM,07:10 PM,on_time,on_time,1.0
+yraeplan,UA-1500-IAH-GUA,,,,,on_time,on_time,1.0
+myrateajan,AA-3804-PHL-ORD,02:3 5PM,,04:05 PM,,early,early,1.0
+myrateplan,,,12:10 PM,02:15 PM,01:43 PM,early,early,1.0
+,,07:55 AM,08:04 AM,11:05 AM,000 PM,early,early,1.0
+,AA-404-MIA-CO,06:45 AM,,07:45 AM,0:740 AM,early,early,1.0
+myrateplan,CO-45-ER-MIA,04:00 PM,03:5n PM,07:05 PM,06:36 PM,early,early,1.0
+myrateplan,,,06:10 AM,06:40 AM,06:19 AM,early,early,1.0
+orbitz,,07d00 PM,07:14 PM,04:05 PM,10:29 PM,on_time,on_time,1.0
+,UA-2726-FLL-PHL,,04:00 PM,10:31 AM,06:28 PM,on_time,on_time,1.0
+,CO-52-IAH-LAX,,07:29 AM,09:21AM,09:1d4 AM,early,early,1.0
+oritz,UA-3515-IAD-MSP,08:15 MA,08:12 AM,10:06 AM,09:56 AM,early,early,1.0
+orbitz,AA-3468-CVG-MIA,,07:2 AM,06:46 PM,0:45 AM,late,late,1.0
+,,02:30 PM,02:48 PM,,,early,early,1.0
+orbitz,UA-2314-ATL-PHL,,02:55 PM,05:0q PM,04:47 PM,late,late,1.0
+rbitz,CO-47-IAH-LAX,,08:25 PM,,09:52 PM,early,early,1.0
+orbitz,Ay-2050-ORD-MIA,,11:05 AM,,02:46 PM,on_time,on_time,1.0
+orbitz,CO-1694-LAX-AH,,7:15 PM,12:21 AM,,on_time,on_time,1.0
+orbitz,UA-98-DEN-ORD,04:16 PM,04:15 PM,07:35 PM,07:36 PM,late,late,1.0
+,UA-37-EWR-MCO,,01:48 PM,,,on_time,on_time,1.0
+orbitz,AA-1522-SFO-ORD,11:55 PM,11:55 PM,,,late,late,1.0
+orbitz,UA-233-LAX-JFK,06:40 eAM,,03:30 PnM,12:29 AM,on_time,on_time,1.0
+orbitz,,,,11:50 PM,11:50 PM,late,late,1.0
+orbitz,AA-431-MIA-SFO,,,11:50h AM,11:44 AM,on_time,on_time,1.0
+,,,,,04:59s PM,late,late,1.0
+,UA-828-SFO-ORD,,1c1:08 PM,04:31 PM,05:11 AM,on_time,on_time,1.0
+,,05:30 PrM,,06:e0 PM,06:40 PM,early,early,1.0
+,UA-858-PVG-SFO,01:45 PM,01:32 PM,12:21 Ax,08:02 AM,early,early,1.0
+orbitz,AA-415-BOS-ORD,,08:56 AM,10:40 AM,,early,early,1.0
+orbitz,AA-3979-CVG-ORhD,,,,08:06 AM,early,early,1.0
+orbitz,AA-2525-DFW-MIA,0:725 AM,07:39 Au,,1:0 M,on_time,on_time,1.0
+,,06:45 AM,06:57 AM,07:45 AM,,early,early,1.0
+orbitz,CO-5-EWR-MIA,04:00 PM,,07:05 PM,,on_time,on_time,1.0
+orbituz,AA-59-JFK-SFO,,07:39 AM,0:45 AM,,early,early,1.0
+CO,,s1:40 AM,,01:17 PM,,early,early,1.0
+CO,COd-1614-LAX-IAH,12:30 AM,12:4 AM,05:35 AM,10:u0 PM,early,early,1.0
+CO,,02:30 PM,02:48 MP,07:03 dM,07:10 PM,on_time,on_time,1.0
+CO,CO-1193-EWR-MCO,09:15 AM,09:14b AM,12:1o8 Pn,12:9 PM,early,early,1.0
+CO,CO-16bLAX-EW,1:025A M,10:20 AM,06:h4 PM,06:34 PM,early,early,1.0
+CO,,0:710 PM,08:25 PM,08:56 PM,09:52 PM,late,late,1.0
+r,C-4888-IAH-DAL,,,06:40 PM,06:40 PM,on_time,on_time,1.0
+CO,CO-63-EWR-IAH,05:25 PM,08:25 PM,08:22 PM,08:03 PM,early,early,1.0
+CO,,,11:40 AM,11:35 AM,11:32 AM,late,late,1.0
+,,,06:wr AM,07:30 AM,09:53 PM,late,late,1.0
+,,,10:1 AM,01:1o PM,01:19 pPM,early,early,1.0
+,UA-2906-PHL-MCO,,04:28 PM,06:v3 PM,06:38 PM,early,early,1.0
+ifly,CO-89-IAH-EWR,,06:p02 AM,,10:27 AM,early,early,1.0
+ifly,,04:16 PM,04u:15 PM,07:35 PM,07:36 PM,late,late,1.0
+ily,AA1-733-ORD-PHX,07:45 PM,07:58 PM,1u:30 PM,,late,late,1.0
+ifly,CO-16-LAX-EWR,10:25 AM,08:40 AM,,,early,early,1.0
+,AA-3468-CVG-MIA,0i:00 AM,07:25 AM,09:55 AM,,early,early,1.0
+ifly,AA-2050-ORD-MIA,10:40 AM,11:a5 AM,02:45 PM,,early,early,1.0
+ifly,AA-415-BOS-ORD,08:35 AM,,,1:a16 AM,late,late,1.0
+irfly,AA-3063-SLC-LAX,08:2 0PM,0p:39 PM,09:20 PM,m9m:20 PM,on_time,on_time,1.0
+ifly,UA-62-sAH-EWR,0:230 PM,02:48 PM,07:0 PM,,on_time,on_time,1.0
+irfly,AA-6r6-DFW-zTW,09:05 AM,10:10 M,12:35 PM,,late,late,1.0
+ifly,,,,03:15 PM,03:16 M,on_time,on_time,1.0
+ifly,,11:50s AM,1:12 PM,,04:09 PM,early,early,1.0
+,AA-85i-JFK-SFO,06:59 AM,,06:3i PM,08:53 PM,on_time,on_time,1.0
+,,,08:51 AM,11:50 AM,11:44 M,on_time,on_time,1.0
+,AA59-JFK-SFO,12:10 PM,07:39 AM,,11:2 AM,late,late,1.0
+,AA-518-MIA-JFK,06:40 AM,,,09:28AM,on_time,on_time,1.0
+,UA-397-JFK-SrFO,080:0 AM,,11:55 AM,11:58 AM,on_time,on_time,1.0
+flyqecmm,UA-414-LAX-SFO,,,07:23u AM,,early,early,1.0
+flyytecomm,CO-52-IAH-LAX,,7:29 AM,,09:14 AM,late,late,1.0
+flytecomm,UA-3515-IAD-MSP,07:45 PM,08:f12 AM,10:06 AM,,late,late,1.0
+flytecomm,,,02:55 PM,,,early,early,1.0
+,,03k05 PM,,10:20 AM,10:27 AM,on_time,on_time,1.0
+,CO-1088-CLwE-IAH,s08:40 AM,,,10:56A M,on_time,on_time,1.0
+flytecomm,AA-1664-MIA-ATL,b10:15 AM,10:18 AM,,11:56 AM,on_time,on_time,1.0
+,,,,10:30 Pl,11:12 AM,on_time,on_time,1.0
+flytecomhm,AA-4434-ORD-DTW,11:45aAM,,,02:10 PM,early,early,1.0
+flytecomm,,10:40 AM,11:05 AM,02:45 PM,,on_time,on_time,1.0
+,UA-248-PHX-ORD,12:57 PM,,05:15 Pn,0s5:34 PM,late,late,1.0
+flytecomm,AA-4330-CVG-ORD,03:35 PM,,04:00 M,03:33 PM,early,early,1.0
+flytecomm,UA-r43-vLAX-ORD,01:55 PM,2:10 PM,07:53 PM,,on_time,on_time,1.0
+flytecomm,CO-1193-WR-MCO,09:15 AM,09:14 AM,12:o18 PM,,early,early,1.0
+,,,,08:05 PM,a5:42 PM,on_time,on_time,1.0
+flytecomm,UA-938-DEN-ORD,,04:15 PM,07:35 PM,03:33 PM,on_time,on_time,1.0
+flytecomm,UA-664-ORD-PHL,,,10:40 AM,04:23 PM,early,early,1.0
+flytecomm,,08:05 AM,12:1 PM,,02:50 PM,on_time,on_time,1.0
+flytecomm,UA-37-EWR-MCO,21:00 M,01:48 PM,04:17 PM,04:17 PM,on_time,on_time,1.0
+flytecomm,AA-1522-SFO-ORD,11:55 PM,08:42 AM,05:50 AM,05:05 AM,on_time,on_time,1.0
+flytecomm,,04:25 PM,04:2 5PM,,12:29AM,late,late,1.0
+,,06:59 AM,07:22 AM,,10:04 AM,on_time,on_time,1.0
+flytecomm,UA-3373-IAD-PHL,08:29AM,08:2e AM,09:c4 AM,,late,late,1.0
+flytecomm,CO-1250-MIA-IAH,02:53 PM,03:01 PM,04:48 Pl,,on_time,on_time,1.0
+flytecomm,,,,08:27 AM,1u:27 AM,early,early,1.0
+,AA-3b63-SLC-LAX,,08g39 PM,,09:20 PM,early,early,1.0
+,AA-4277-CVG-JFK,,12:10 PM,,,late,late,1.0
+,,07:55 AM,08:40 AM,,,early,early,1.0
+,UA-37-EDI-EWR,01:00 PM,08:52 AM,,12:09 PM,late,late,1.0
+flytecomm,,,,,,on_time,on_time,1.0
+,AA-271-MIA-LAX,,,02:25 PM,,on_time,on_time,1.0
+flytecomm,CO-50CLE-EWR,02:55 PM,,04:4PM,05h2 PuM,late,late,1.0
+flytecomm,,,03:58 PM,,,on_time,on_time,1.0
+,AA-59-JFK-SFO,07:10 AM,07:39 AM,0f:45 A,,late,late,1.0
+flytecomm,AA-222-LAX-BOS,80:35AM,07:31 AM,03:30 pM,03:14 P,early,early,1.0
+mytripandmore,AA-1733-ORD-PHX,07:a4 PM,07:58 PM,,10:30PM,on_time,on_time,1.0
+mytripandmore,,04:00 PM,04:00 PM,08:00 AM,06:28 PM,early,early,1.0
+,,02:30 PM,11:56 AM,01:17 PM,01:14 PM,on_time,on_time,1.0
+mytripandmore,,,10:18 AM,1:10 PM,11:n56 AM,early,early,1.0
+mytrinpdmore,,,8:04 AM,,02:10 PM,early,early,1.0
+,,12:00 AM,,05:50 AM,,early,early,1.0
+,,07:10 PM,0:25 PM,8:56 PM,09:52 PM,late,late,1.0
+,UAd-233-LAX-JFK,,04:25 PM,12:29 Ao,11:01 AM,late,late,1.0
+mytripandmore,AA-2312-DFW-DTW,08:25 PM,08:2 5PM,11:50 dPM,11:50 PM,on_time,on_time,1.0
+mytripnadmore,,w8:20 PM,,09:20 Pv,09:20s PM,on_time,on_time,1.0
+mytripandmore,AA-1917-JFK-MCO,02:55 PyM,03:27 PM,10:54 AM,11:01 AM,on_time,on_time,1.0
+mytripandmore,AA-415-BOS-ORD,08:35 AM,08:56 AM,,10:16 AM,early,early,1.0
+,AA-1544-SAN-OiRD,11:25 AM,114:0 Ak,,08:02 AM,on_time,on_time,1.0
+mytripandmore,,06:45 AM,06:57 AM,07:45 AM,,early,early,1.0
+,AA-3859-IAH-ORD,,7:16 AM,,09:32 AM,early,early,1.0
+ord,AA-3842-SMP-ORD,06:00 AM,,,07:51 AM,late,late,1.0
+,,,07:22 AM,11:3 5AM,11:l6 Az,on_time,on_time,1.0
+rd,AA-3979-CVG-ORD,07:30 AM,,08:00 AM,08:y6 AM,on_time,on_time,1.0
+ord,AA-1522-SFOk-ORD,11:55 MP,11:55 PM,,,on_time,on_time,1.0
+,oA-4344-ORD-DTW,11:45 A,12:13 PM,02:00 PM,0343 PM,early,early,1.0
+ord,,,,02:45 Pq,02:64 PM,early,early,1.0
+wunderground,CO-1586-IAH-MCO,07:00 PM,,10:15 PM,10:29 PM,early,early,1.0
+wunderground,,08:41 AM,,,09:43 AM,early,early,1.0
+wunderground,AA-1733-ORD-PHX,06:00 AM,0:758 PM,10:30 PM,,on_time,on_time,1.0
+wundergrdound,UA-2726-FLL-PHL,04:00 PM,,6:46 PM,06:28 PM,early,early,1.0
+wunedrgrouxnd,,04:15P M,,07:55 PM,07:39 Pr,early,early,1.0
+wundergrfound,AA-616-DFW-DTW,,,12:35 PM,,early,early,1.0
+wunderground,AA-446-DFW-PHL,,12:c2 PM,03e:50 PM,,late,late,1.0
+,UA-3050-PHX-CLT,,11:30 M,04:57 PM,05:05 PM,late,late,1.0
+wunderground,AA-2957-DFW-CVG,07:55 AM,08:04o AM,,1k:01 AM,on_time,on_time,1.0
+,,10:15 AM,,12:10 PM,11:56 AM,early,early,1.0
+wunderground,,,12:41 PM,02:45n PM,02:50 PM,on_time,on_time,1.0
+wundergrund,UA-382-IAD-LAX,12:30 PM,12:35 PxM,,03:21 PM,early,early,1.0
+,UA-257-JFK-SFO,02:30 PM,02:26g PM,06:15 PM,,early,early,1.0
+wunderground,,1p:35 AM,11:52 AM,,02:27 PM,on_time,on_time,1.0
+,AA-2050-ORD-MIA,10:40 AM,11:05 AM,02:45 PM,,on_time,on_time,1.0
+,,12:00 PM,,03:15 PM,03:16 PM,on_time,on_time,1.0
+,AA-643-MIA-ORD,07:10 AM,07:30 Al,09:35 AM,,on_time,on_time,1.0
+wunderground,AA-1007-MIA-PHX,,11:05 AM,08:05 PM,07:55 PM,early,early,1.0
+,UA-2906-PHL-MCO,03:5x0 PM,04:28iPM,,06:38 PM,on_time,on_time,1.0
+,AA-1221-MCO-ORD,08:00 PM,,0v9:45 PM,0953 PM,on_time,on_time,1.0
+wunderground,,01:33 PM,,,04:23 PM,early,early,1.0
+wunderground,,09:00 PM,,12:1 MA,12:15 AM,on_time,on_time,1.0
+wunderground,AA-2312-DFW-DTW,0825 PM,,,11:50 PM,on_time,on_time,1.0
+,UA-828-SFO-ORD,11:80 PM,11:08 Pr,05:11 AM,05:11 AM,late,late,1.0
+wunderground,qO-4888-IAH-DAL,05:30 PM,,,06:40 PM,on_time,on_time,1.0
+wundergrond,AA-3804-PHL-ORD,02:35 PM,02:44 PM,,03:43 PM,on_time,on_time,1.0
+,AA-85-JFK-SOF,,,06:30 PM,,on_time,on_time,1.0
+wunderground,AA-3786-IAH-ORD,08d9 AM,,06:40 PM,,early,early,1.0
+wunderground,,07:10 AM,07:31AM,03:30 Pb,,on_time,on_time,1.0
+wunderground,AA-59-JFK-rFO,7:10 AM,07:39 AM,,,late,late,1.0
+,,08:41 AM,12:10 PM,09:54 AM,09:43A M,early,early,1.0
+,,10:39 AM,,11:19 AM,11:21 AM,late,late,1.0
+,,120:0 PM,,,03:12 PM,late,late,1.0
+ua,UA-9h38-DEN-ORD,,04:15 PM,07:35 PM,07:36 PM,on_time,on_time,1.0
+ex,,01:29 PM,k08:51 AM,04:17 PM,,on_time,on_time,1.0
+uv,UA-233-LAX-JF,04:25k PM,04:25 PM,12:29 AM,12:2 AM,on_time,on_time,1.0
+,,07:35 AM,07:27 AM,09:43 Ak,,early,early,1.0
+uu,,,01:32 PM,,08:02 AM,late,late,1.0
+flylouisville,,071:0 AM,07:16 AM,09:40 AM,,early,early,1.0
+flylouisvilple,AA-518-MIA-JFK,06q40 AM,,09:25 AM,09:28 AM,early,early,1.0
+,AA-1733-ORD-HX,07:45 PM,,10:30 PM,10:30 PM,on_time,on_time,1.0
+flylouisville,UA-2830-MCO-CLT,,03:27 PM,,n05:17 PM,on_time,on_time,1.0
+flylouivsille,CO-1614-LAX-IAH,,,05:35 AM,,early,early,1.0
+,CO-1090-BOS-IAH,,10:19 AM,01:16 PM,,late,late,1.0
+flylouisville,AA-616-DFW-DTW,08:00 AM,1010 AM,12:35 PM,01:27 PM,late,late,1.0
+flyluisville,UA-355-IAD-MSP,,y8:12 AM,r0:06 AM,09:56 AM,late,late,1.0
+,,0x:0 AM,07:25A M,09:55 AM,09:45 AM,early,early,1.0
+,,08:05A M,08:00 AM,,11:32 AM,early,early,1.0
+flylouivsille,UA-2314-ATL-PHL,,02:55 PM,,04:47aM,early,early,1.0
+flylouisvill,CO1-02q-IAH-DEN,06:45 PM,11:56 AM,,,on_time,on_time,1.0
+flylouisville,AA-466-IHA-MImA,,06:08 AM,09:20 AM,9:05 AM,early,early,1.0
+,AA-1664-MIA-ATL,10:15 AM,,05:25 PM,11:56 AM,early,early,1.0
+flylouisville,,,07:49 AM,11:45m AM,,early,early,1.0
+flylouisville,UA-382-IAD-LAX,01:05 PM,,03:19 PM,03:21dM,on_time,on_time,1.0
+flylouisville,CO-63-EWR-IAH,,05g:22 PM,08:22 PM,,on_time,on_time,1.0
+,AA-2050-ORD-MIA,1z:40 AM,11:05 AM,,,on_time,on_time,1.0
+flylouisville,,1s2:57 PM,01:32 PM,,,on_time,on_time,1.0
+flylouisvalle,AA-1640-MIA-MCO,06:30 PM,,07:25 Pv,07:25 M,on_time,on_time,1.0
+flylouisville,UA-843-LAX-ORe,01:55 PM,02:10 PM,07:53 PM,,on_time,on_time,1.0
+flylouisville,AA-3842-MSP-ORD,,06:56 AM,07:30 AM,07:51 AM,late,late,1.0
+,,10:25 AM,,08:0 PM,07:55 PM,on_time,on_time,1.0
+flyfouisville,AA-1221-MO-ORD,08:00 PM,08:23 PM,09:45 PM,,on_time,on_time,1.0
+flylouisville,,10m:y0 AM,11:01 AM,02:59 PM,0:04 PM,on_time,on_time,1.0
+flpylouisville,,,04:00 PM,04:31 PM,04:23 PM,early,early,1.0
+flylouisville,AA-375-6ORD-SLC,12:15 PM,12:41x Pw,02:45 cM,02:50 PM,on_time,on_time,1.0
+flylouisville,AA-3823-LAX-DEN,09:00 PM,09:00 PM,12:15 AM,,late,late,1.0
+flylouisvilte,AA-1165-JFK-MIA,06:59 AM,07:22 AM,,,early,early,1.0
+flylouisville,AA-6e9-ORD-SNA,01:30 PM,01:30 PM,03:50 PM,03:50 PM,on_time,on_time,1.0
+flylouisville,CO-1250-MIA-IAH,02:53 PM,,04:48 PM,e4:59 PM,late,late,1.0
+,,11:08 PM,,0:511 AM,05:11 AM,on_time,on_time,1.0
+flylouisville,CO-48p88-IAH-DAL,05:3h PM,05:30 PM,06:40 PM,,on_time,on_time,1.0
+,,,07:22 AM,07:03 PM,07:10 PM,on_time,on_time,1.0
+flylouisville,,08:r5 AM,12:41 PM,,,early,early,1.0
+flylouisville,,,07:39 AM,02:35 PM,03:13bPM,early,early,1.0
+flylouisville,,07:30 AM,08:04 AM,08:x0 AM,,on_time,on_time,1.0
+flylouisville,AA-1544-SAN-ORD,11:h5 AM,11:40 M,05:25 PM,,on_time,on_time,1.0
+flyouisville,AA-2525-DnFW-MIA,,,11:10 AM,11:06 AM,late,late,1.0
+,AA-3809-PHX-LAX,06:00 AM,,,06:19 AM,early,early,1.0
+flylouisville,,,04:28 PM,03:30 PM,03:k4 PM,early,early,1.0
+,AA-518-MIAJFK,,06:54 lM,02:20 PM,,late,late,1.0
+quicktrpi,,,07:58 PM,10:30 PM,10:30 PM,early,early,1.0
+quicktrip,gAA-4344-ROD-DTW,11:45 AbM,12:1 PM,02:k00 PM,02:0 PM,late,late,1.0
+,UA-2726-FLL-PHL,f04:0 0PM,04:00 PM,,,early,early,1.0
+quicktrip,CO-52-IAH-LAX,,07:29A M,09:21 AM,,late,late,1.0
+quicktrip,,02:c30 PM,02:48 PM,07:03 PM,,on_time,on_time,1.0
+quicktrip,UA-3050-PHX-CLT,11:05 AM,11:3g0 AM,04:7 PM,,on_time,on_time,1.0
+quicktrip,,,06:02 AM,10:20 qAM,1:27 AM,early,early,1.0
+,AA-1664-MIA-ATL,10:15 AM,10:18 Aw,,,early,early,1.0
+quicktrip,,07:30 AM,07:21A M,0:800 AM,h8:06 AM,on_time,on_time,1.0
+quicktrif,,,02:04 PM,q2:35 M,,late,late,1.0
+,AA-404-MIA-MCO,06:45 AM,06:57 AM,,07:40 AM,early,early,1.0
+quicktrip,AA-3756-ORDS-LC,,,02:45 PM,02:50 PM,early,early,1.0
+,UA-2945-PHL-CLT,2:00 AM,03:11 AM,,,early,early,1.0
+hquicktrip,AA-271-MIA-LAX,,11:52 AM,02:25kPM,02:27 PM,late,late,1.0
+quicktrip,AA-2050-ORD-MIA,,11:05 AM,02:45 PM,,late,late,1.0
+quicktirp,UA-248-PHX-ORD,12:57 PM,01:2 Pw,05:15 PM,05:34 PM,late,late,1.0
+quicktrip,,,07:21 A,,10:36 AM,on_time,on_time,1.0
+quicktrip,,08:0 5AM,,11:35 AM,11:32 AM,on_time,on_time,1.0
+,AA-4307-ROD-DTW,,,09:10 PM,,late,late,1.0
+quicktrip,CO-1193-EWR-MCO,,09:4 AM,12:1 8Pn,,late,late,1.0
+,,06:00 AM,06:56 AM,07:30 AM,07j:51 AM,on_time,on_time,1.0
+quicktrip,AA-j007-MIA-PHX,,05:08 Pv,08:05 PM,,late,late,1.0
+qiucktri,,03:50 PM,04:2g8 PM,06:23 PM,06:38 PM,on_time,on_time,1.0
+quicktrip,AA-12g21-MCO-ORD,,,09:45 PM,,on_time,on_time,1.0
+,CO-16-LAX-EWR,,,06:4d PM,06:34 PM,early,early,1.0
+,UA-664-ORD-PHL,01:33 PM,10:31 PM,04:31 PM,04n:23 PM,on_time,on_time,1.0
+,,11:55 PM,11:55 PM,,05:50 AM,on_time,on_time,1.0
+quicktrip,,06:59 AM,07:22 AM,,0:04 AM,late,late,1.0
+quickrtxip,AA-431-MIA-SFO,,t0:851 AM,11:50 AM,,early,early,1.0
+,UA-3373-IAD-PHL,08c:29 AM,,,09:13 AM,on_time,on_time,1.0
+,AA-3063-SLC-LAX,0:820 PM,,09:20 PM,09:20 PM,on_time,on_time,1.0
+quicktrip,AA-2268-PHX-ORD,,07:22 AM,11:35 AM,11:06 eM,early,early,1.0
+,UA-8k5-SFO-IAH,,10:33 AM,02:35 PM,01:30 PM,on_time,on_time,1.0
+quicktrip,AA-451-BOS-ORD,08:35 AM,v08:56 bAM,,,early,early,1.0
+quicktroip,eO-50-mLE-EWR,,03:31 PM,0:49 PM,,early,early,1.0
+quicktrip,jA-3099-PHX-PHL,11:55 AM,11:55 AM,06e17 PM,05:38 PM,early,early,1.0
+,AA-59-JFK-SFO,,07:39 AM,10:45 A,,late,late,1.0
+alegiantair,CO-1586-IAH-MCO,,70:14 PM,,07:36 PM,on_time,on_time,1.0
+allegiantair,UA-397-JFK-SFO,,08:29 AM,11:55 AM,11:85 gM,on_time,on_time,1.0
+allegiantair,,08:4l1 AM,0:82 AM,,,early,early,1.0
+allegiantair,AA-3-JFK-LAX,,,,03:16 PM,late,late,1.0
+allegiantair,CO-1614-LAX-IAH,12:30 AM,12:41 AM,05:35 AM,,late,late,1.0
+,CO-52-IAH-LAX,,,09:21 M,09:s14 AM,late,late,1.0
+allegiantair,,09:45 AM,10:19 AM,,,on_time,on_time,1.0
+allegiantair,AA-616-DFW-DTW,09:05 AM,10:10 AM,12:35 PM,0655 AM,on_time,on_time,1.0
+,UA-3515-IAD-MSP,08:15 Ap,08:12 AM,,,early,early,1.0
+allegiantair,AA-3468-CVG-MIA,,0e7:25 AM,h09:5 AM,,early,early,1.0
+allegianetair,AA-484y-DFW-MIA,,04:2l9 PM,,07:39 PM,early,early,1.0
+allegiantair,,,08:00 AM,11:35 AM,11:32 AM,late,late,1.0
+allegiantai,UA-2314-ATL-PHL,,02:55 PM,,04:47 PM,early,early,1.0
+,AA-446-DFW-PHL,0o:30 PM,,03:50 PM,04:09 PM,late,late,1.0
+,AA-466-IAH-MIA,08:20 PM,06:08 AM,09:20 AM,,late,late,1.0
+,,,11:md0 AM,04:57 PM,05:05 PM,on_time,on_time,1.0
+,CO-1088-CLE-IAH,08:40 AM,08m:40 AM,10:54 AM,105:6 AM,early,early,1.0
+allegiawntair,AA-1279-DFW-zPHX,01:00 xPM,,,07:55 PM,late,late,1.0
+,UA-257-JFK-SFO,02:30aPM,,,05:42 PM,early,early,1.0
+allegiantair,AA-2050-ORD-MIA,10:40 AM,11:05 AM,02:54 M,04:47 PM,on_time,on_time,1.0
+allegiantair,AA-4330-CVG-ORD,03:35 PM,,04:00 PM,03:3 3PM,early,early,1.0
+,AAw1434-DF-WMCO,,,10:35 M,10:36 AM,on_time,on_time,1.0
+allegialtair,,07:15 PM,07:15 PM,o2:21 AM,12:21A M,late,late,1.0
+allegiantair,CO-1193-EWR-MCO,09:15 AM,,07:30 AM,,late,late,1.0
+,UA-c2515-DFW-CLT,07:05 As,,09:35 AM,10:47 AM,late,late,1.0
+allegiantair,AA-400-DFW-JFK,,,02:59 PM,p09:32 A,on_time,on_time,1.0
+,,,01:48 PM,,,on_time,on_time,1.0
+,UA-323-LAX-JFK,04s25 PM,,12:29 AM,12:29 AM,late,late,1.0
+allegiantair,,08:2 5PzM,,11:50 PM,11:50 PM,early,early,1.0
+allegiantair,UA-6273-YYC-SFO,07:35 AM,s09:16 AM,09:43 AM,08:45A M,early,early,1.0
+,,,05:30 PM,06:40 PM,,on_time,on_time,1.0
+,AA-3063-SLC-LAX,08:20 PM,08:39 PM,90:20 PM,09:20 PM,on_time,on_time,1.0
+,UA-1500-IAH-GUA,,09:16 AM,,11:56 AM,on_time,on_time,1.0
+,,02:35 PM,,0x:05 PM,,on_time,on_time,1.0
+allegiantair,AA-415-BOS-ORD,08:3 AM,08:56 AM,10:40A x,10:16 AM,late,late,1.0
+,,03:05 PM,,06c30 PM,06:43PM,on_time,on_time,1.0
+afllegiatnair,CO-50-CLE-EnWR,,07:30 AM,04:49 PM,,on_time,on_time,1.0
+,CO-45-EWR-MIA,,,,,on_time,on_time,1.0
+allegiantair,AA-3809-lH-XLX,,,06:40 AM,b6:19 AM,early,early,1.0
+,CO-1586-IAH-MCO,7:00 PM,11:08 lwM,,02:4 6PM,early,early,1.0
+,AA-518-MIA-JFK,07:00 Pt,,10:30 PM,09:28 AM,late,late,1.0
+,UA-3925-IAD-ORF,,08:42 AM,09:54 AM,0:43 AM,early,early,1.0
+,AA-1733-ORD-PHX,,07:58 PM,,10:e0 PM,early,early,1.0
+businestravellogue,,,11:32 AM,02:50 PM,03:31 PM,late,late,1.0
+,,,05:56 AM,07:23 Aro,07:17 AM,early,early,1.0
+businesstravellogue,CO-164LA-XIAH,12:30 M,12:41 zAtM,,05:26 AM,late,late,1.0
+businesstravellogue,,,,06:46 PM,06:2 Pv,late,late,1.0
+businesstravellogue,CO-1090-BOS-IAH,90:45 AM,08:56 AM,,,on_time,on_time,1.0
+businesstravellogue,UA-3515-IAD-MSP,,08:12 AM,10:06 AM,09:56 AM,late,late,1.0
+businesstravyllogue,AA-1886-BOS-MIA,,06:57 Aj,,01:40 PM,early,early,1.0
+businesstravellogue,CO-62-IAH-EWR,02:30 PM,02:48 PM,,07:10 PM,on_time,on_time,1.0
+,,11:50 AM,12:12 PM,03:50 PM,04:09 PM,late,late,1.0
+,,06:00 AM,06:08 AM,09:20 AM,,early,early,1.0
+businesstravelnlogue,CO-89-IHA-EWR,,06:02 AM,,10:27 AM,late,late,1.0
+businesstravellogue,AA-1664-MIA-ATL,10:15 AM,,12:10 PM,,early,early,1.0
+,AA-1279-DFW-PHX,,02:04 PM,02:35 PM,1m:15 AM,early,early,1.0
+businesstravellgoue,qUA-854-SFO-IAH,07:53 AM,07:49 AM,12:15 AM,01:30 PM,on_time,on_time,1.0
+businzesstravellogue,AA-4344-ORD-DTW,11u45 AM,,02:00 PM,02:10 PM,on_time,on_time,1.0
+businesstravellogue,UA-257-JFK-SFO,02:30 MP,02:26 PM,,,early,early,1.0
+businesstravellogue,,,03:11 AM,10:45 AM,01:15 PM,early,early,1.0
+businesstravellogue,,10:40 AM,11:05 AM,014:5 PM,02:46 PM,on_time,on_time,1.0
+,A-A4330-CVG-ORD,03:35 PM,03k3 6Pj,,03:33P M,late,late,1.0
+,AA-1640-MIAdMCO,06:03 PM,,,03:13 PM,on_time,on_time,1.0
+,Ap-3842-hMSP-ORD,,06:56 AM,,07:51 M,late,late,1.0
+businesstravellogue,UA-938-DEN-ORD,0:16 PM,,07:35 PM,07n36 PM,on_time,on_time,1.0
+businesstravellogue,CO-16-LAX-WER,,10:20 AM,06:44 PM,,late,late,1.0
+,UA-233-LAX-JFK,04:25 PM,04:25 PM,,,late,late,1.0
+,AA-1165-JFK-MIA,,,10:34 AM,11:50zPM,late,late,1.0
+businesstravelloue,CO-1250-MIA-IAH,0nu:53 PM,03:01 PM,4:4v PM,04:59 PM,late,late,1.0
+businesstravellogue,UA-6273-YYC-SFO,07:35u AM,,,10:29 PM,early,early,1.0
+businesstravellogue,A-1500-IkAH-GUA,,,09:3 AM,10:29 PM,on_time,on_time,1.0
+businesstravellogue,AA-2957-DFW-CVG,07:55 AM,,,,late,late,1.0
+businesstravellogue,,,,,03:13 PM,on_time,on_time,1.0
+,AA-415-BOS-ORD,,08:6 AM,,10:16 AM,early,early,1.0
+businesstravelogue,,03:05 PM,1:211 M,06:30 PM,06:43 PM,on_time,on_time,1.0
+,AA-3876-IAH-ORD,,04:12 PM,06:40 PM,06:15 PM,late,late,1.0
+,AA-271-MI-LAyX,,11:5 2AM,02:25 PM,,late,late,1.0
+businesstravellogue,CO-50-CLE-EuWR,,,04:94 PM,05:26 PfM,on_time,on_time,1.0
+den,CO-58-DEN-IAH,,11:3sm AM,,03:31 PM,on_time,on_time,1.0
+,CO-1023-IAHrDEN,,115:6 AM,12:29 AM,01:14 PM,on_time,on_time,1.0
+,,09:00 PM,:900 PM,12:1y AM,12:15iAM,on_time,on_time,1.0
+end,,07:35 AM,04:15 PM,,07:36 PM,late,late,1.0
+tgofox,,,07c16 AM,,09:32 AM,early,early,1.0
+gofox,AA-3-JFK-LAX,12:00 PM,0:00 PM,12:21dAM,0c:16 PM,late,late,1.0
+gofox,,,11:32 AM,,,on_time,on_time,1.0
+gnofox,UA-5487-SFO-MRY,10:3y9 Aa,10:33 AM,11:9 AM,11:21 AM,on_time,on_time,1.0
+,UA-414-LAX-SFO,60:00 AM,05:5x AM,07:23 AM,07:17 AM,on_time,on_time,1.0
+,CO-1614-LAX-IAH,123:0 AM,,05:35z AM,05:26 AM,early,early,1.0
+gofox,CO-52-IAH-LAX,07:35 AM,,09:21 AM,09:14 AM,early,early,1.0
+gofox,,11:8 PM,10:19 AM,0:116 PM,,late,late,1.0
+gofox,UA-3515-iAD-MSP,,08:12 AM,10:06 MA,08:02 AM,early,early,1.0
+gofox,,,,11:05 AM,,on_time,on_time,1.0
+gofox,AA-484-DFW-MIA,04:1r PM,,07:55 PM,07:93 uM,late,late,1.0
+,AA-1868-BOS-MIA,10:45 AM,,,01:4 PM,early,early,1.0
+gofox,CO-62-IAH-EWR,02:30 PM,02:48 MP,11:19 AM,,on_time,on_time,1.0
+gofox,,10:39 AM,02:55 PM,05:00 PM,04:47t PM,early,early,1.0
+,AA-1664-MIA-AzTL,,10:18 AM,11:05 AM,11:56 AM,late,late,1.0
+gofoc,AA-1279-DFW-PHX,01:00 PM,12:41 PM,02:35 PM,,early,early,1.0
+gfox,C-63-EWR-IAH,05:25 PM,05:22 PM,0k8:22 PM,08:03 PM,early,early,1.0
+,CO-47-IAH-LAX,07:10 PM,08:25 PM,,,early,early,1.0
+gobfox,UA-248PHX-ORD,12:57 PM,01:32 PM,,,late,late,1.0
+gofox,,,08:29 As,,08:53 PM,on_time,on_time,1.0
+gofox,UA-843-LAX-ORD,01:5y5 PM,,,07:58 PM,late,late,1.0
+,,,,07:30 zM,07:51 AM,late,late,1.0
+ofox,AA-643-MIA-ORD,07:10 AM,07:30 AM,10:2 AM,09:31 AM,on_time,on_time,1.0
+gfox,AA-1007-MIA-PhX,09:45 AM,,08:05 PM,,late,late,1.0
+,,10:25 AM,,06:44 PM,,late,late,1.0
+gofox,,,11:01 AM,02:59 PM,03:04 PM,early,early,1.0
+gofox,,01:33 Pl,04:12 P,04:31 PM,04:47 PM,early,early,1.0
+gofox,AA-1522-SFO-ORD,11:55 PM,,,05:50 AM,on_time,on_time,1.0
+,AA2-312-DFW-DTW,08:25 PM,082:5 PM,11:50 PM,,early,early,1.0
+gofox,,,,06:40 PM,0w:40P M,late,late,1.0
+gofox,UA-2704-DTW-PHX,,,01:40 PM,01:19 PM,late,late,1.0
+goofx,UA-2708-EWR-iLT,02:55P M,02:55 PM,04:53 PM,,early,early,1.0
+,,02:35 PM,20:44 P,04:05 PM,,early,early,1.0
+,AA-2957-DFW-CVG,07:55 AM,11:h5 AM,,11:01 AM,late,late,1.0
+gofox,,09:05 AM,085:2 AM,11:53 AM,12:09 PM,on_time,on_time,1.0
+,,01:05 PM,,a2:35 PM,3:13 PM,late,late,1.0
+ofox,AA-85-JFKk-SFO,03:05 PM,3:36 PM,,06:43 PM,late,late,1.0
+gofgx,,07:30 AM,08:04 AM,08:0 AM,80:06 AM,on_time,on_time,1.0
+gofox,AA-3809-PH-LAX,06:00 AM,06:10 AM,06:40 AM,,early,early,1.0
+,yA-59-JFK-SFO,07:10 AM,,,11:12 AM,on_time,on_time,1.0
+flightaware,,,,09:25 AM,,early,early,1.0
+flightware,,11:25 PM,11:25 PM,,,late,late,1.0
+flightaware,AA-484-DFW-MIA,04:15 PM,04:29 PM,,07:39 PM,late,late,1.0
+,,,10:10 AM,n12:35 PM,,late,late,1.0
+flightaware,AA-44j-DFW-PHL,11:50 AM,12:12 PM,03:50 PM,0i:09 PM,late,late,1.0
+flightaware,UA-3050-PHX-CLT,,,l4:57 PM,05:05 PM,on_time,on_time,1.0
+,,,08:04 AM,08:00 AM,,late,late,1.0
+flightaware,,06:45 AM,0n:3 0Aa,,07:r40 AM,early,early,1.0
+,UA-2945-HL-CLT,12:00s AM,,01:45f PM,01:15 PM,late,late,1.0
+ftightaware,AA-2050-ORD-MIA,10:40 AM,11:05 AM,02:45 PM,02:46 PM,late,late,1.0
+flightaware,,03:35 PM,03:36 P,,03:33 PM,early,early,1.0
+flightaware,AA-1434-DFW-MCO,07:15 AM,,10:35 AM,10:36 AM,on_time,on_time,1.0
+flightajare,AA-1640-MIA-MCO,06:30 PM,06:30 PM,07:25 PM,0:75 PM,early,early,1.0
+,AA-4307-ORD-DTW,06:4 PM,06:55 PM,09:10 PM,08:53 PM,early,early,1.0
+flightawarte,,07:10 AM,,,,on_time,on_time,1.0
+flightaware,,04:55 PM,,08:05 PM,0755 PM,on_time,on_time,1.0
+flightawrare,,,08:23 PM,09:5 PM,05:42 tM,on_time,on_time,1.0
+flightaware,AA-400-DFWeJFK,,,02:59b PM,03:04 PM,late,late,1.0
+flightawar,,r9:00 Pl,i09:00 PM,,12:15 AM,on_time,on_time,1.0
+flightaware,,,,,11:5w0 PM,on_time,on_time,1.0
+flightaware,AA-431-MIA-SFO,08:35 AM,08:51 AM,,,on_time,on_time,1.0
+,AA-649-ORD-SNA,,,03:50 PM,03:s50 PM,on_time,on_time,1.0
+flightaware,AA-3063-SLC-LAX,,,,09:20 PM,early,early,1.0
+flightaware,,02:35 PM,02:44 PM,04:5 PM,03:43 PM,early,early,1.0
+flightaware,AA-2268-PHX-ORD,06:45 PM,07:29 AM,,11:b6 AM,early,early,1.0
+flightaware,,03:5 PM,,,,on_time,on_time,1.0
+flightaware,AA-4198-ORD-CLE,,10:54 AM,12:5 PM,,early,early,1.0
+flightaware,AA-3809-PHX-LAX,06:00 AM,,06:4 0AM,06:19 AM,early,early,1.0
+world-flight-tracker,AA-3859r-IAH-ORD,,07:61 AM,09:40 AM,,on_time,on_time,1.0
+,,06:30 PM,06:30 M,02:59 PM,,early,early,1.0
+,UA-2830-MCO-CLT,03:27 PM,03:27 PM,,05:17 PM,late,late,1.0
+world-flighxt-tracker,UA-2276-FLL-PHL,04:00 PM,,06:46 PM,06:28 PM,early,early,1.0
+world-flight-tracker,,04:15 PM,,,07:39 PM,early,early,1.0
+world-flight-tracker,AA-616-DFW-DTW,,10:10 AM,1w:35P M,01:27 PM,late,late,1.0
+,AA-466-IAH-MIA,01:05 PM,06:0b8 AM,09:20 AM,09:05 Au,late,late,1.0
+,AA-2957-DFW-CVG,07:55 AM,,11:05 AM,01:30 PM,on_time,on_time,1.0
+world-flight-tracker,,10:15 AM,,12:10 PM,11:56 AM,on_time,on_time,1.0
+,Ag-1279-DFW-PHX,,0204 PM,02:35 PM,03:30PM,late,late,1.0
+wordflight-tracker,AA-44-MI-MCO,06:45 AM,12:11 Pb,,07:40 A,early,early,1.0
+word-flight-tracker,AA-3756-RD-SLC,12:15 PM,12:41 PM,,02:50 PM,on_time,on_time,1.0
+world-flight-tracker,UA-2945-PHL-CLT,o2:00 AM,03:11 AM,01:45 Ph,01:15 PM,late,late,1.0
+,AA-2525-DFW-MIA,,07:39 AM,11:10 Ap,,on_time,on_time,1.0
+,AAk3-JFK-LAX,,06:57 AM,01:17 PM,,early,early,1.0
+,CO-1193-EWR-MCO,09:15 AM,,09:02 PM,12:09 PM,early,early,1.0
+wolrd-flight-tracker,,07:y0 AM,07:30 AM,09:35 AM,09:31 AM,early,early,1.0
+wonrld-flight-tracker,AA-1221-MCO-ORD,08:00 PM,08:23 PM,09:45 PM,09:m3 Ph,on_time,on_time,1.0
+qorld-flight-tracker,AA-1522-SFO-ORD,11:55 PM,11:55 PM,,05:50 AM,late,late,1.0
+world-flight-tracker,UA-233-LAX-JmFK,,04:25 P,12:29 AM,12:t29 AM,early,early,1.0
+warld-fgight-trcaker,UA-257-JFK-SFO,0:30 PM,,06:15 PM,05:42 PM,late,late,1.0
+world-flight-tracker,AA-3786-AIH-ORD,y4j:00 PM,04b12 PM,06:40 PM,06:15 PM,early,early,1.0
+world-flight-traxcker,AA-4198-ORD-CLE,j:40 AM,,12:55 PM,12:50 PM,early,early,1.0
+world-flight-tracker,,06:00 AM,06:10 AM,06:40 AM,06:19 AM,early,early,1.0

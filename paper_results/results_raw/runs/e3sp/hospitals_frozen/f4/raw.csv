@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+hospitals,0,mixture,0.4,bootstrap,0,carveprep@0.25,1,0.9857142857142858,nan,1.5503388054787166,0,105,0,315,2697.1569340229034,ok,,0.9733,,,,,union,0.5711,24,sp_frozen,frozen,0.8881,,0.6679
+hospitals,0,mixture,0.4,bootstrap,1,incumbent,0,0.975,nan,1.5369766375375173,0,105,0,315,2927.851066827774,ok,,0.9733,,,,,union,0.5711,24,sp_frozen,frozen,0.8905,0.8905,0.6643
+hospitals,0,mixture,0.4,bootstrap,2,carveprep@0.25,1,0.8535714285714285,0.9733,1.5579356055411082,0,105,0,315,2271.141623020172,ok,,0.9733,,,,,union,0.5711,24,sp_frozen,frozen,0.8893,0.8857,0.6631

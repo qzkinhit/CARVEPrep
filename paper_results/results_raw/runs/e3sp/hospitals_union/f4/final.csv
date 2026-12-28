@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,mode,tag,train_seed,chosen_policy,n_rounds,rounds_adopted,n_short_runs,ref_acc,best_epoch,test_acc,wall_seconds,status,error
+hospitals,0,mixture,0.4,bootstrap,union,sp_union,0,carveprep@0.3,3,3,66,0.95,9,0.9267,48.12,ok,
+hospitals,0,mixture,0.4,bootstrap,union,sp_union,1,carveprep@0.3,3,3,66,0.9429,8,0.9333,51.63,ok,
+hospitals,0,mixture,0.4,bootstrap,union,sp_union,2,carveprep@0.3,3,3,66,0.9643,5,0.96,47.7,ok,

@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+hospitals,train_set,feature_mixture,0.4,0,nofix,0.9833,420,0,0,0,0,0,0.0,,36.06,,ok,,0,0.9929,1,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,nofix,0.98,420,0,0,0,0,0,0.0,,50.58,,ok,,1,0.9929,3,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,nofix,0.9833,420,0,0,0,0,0,0.0,,52.67,,ok,,2,0.9929,2,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,clean,0.9933,420,420,0,0,420,4220,0.0,,41.48,,ok,,0,0.9964,1,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,clean,0.9933,420,420,0,0,420,4220,0.0,,78.45,,ok,,1,1.0,6,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,clean,0.99,420,420,0,0,420,4220,0.0,,57.66,,ok,,2,0.9964,5,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,5.39,,degenerate,0 records left for the training-set consumer,0,,,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,5.39,,degenerate,0 records left for the training-set consumer,1,,,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,5.39,,degenerate,0 records left for the training-set consumer,2,,,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,repairall,0.99,420,321,0,0,321,607,0.0593,,29.22,,ok,,0,0.9929,0,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,repairall,0.9867,420,321,0,0,321,607,0.0593,,33.68,,ok,,1,0.9929,0,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,repairall,0.99,420,321,0,0,321,607,0.0593,,39.85,,ok,,2,0.9929,0,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,downweightall,0.9767,420,0,0,420,420,0,0.0,,77.33,,ok,,0,0.9929,4,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,downweightall,0.9833,420,0,0,420,420,0,0.0,,58.92,,ok,,1,0.9929,4,0,anchors
+hospitals,train_set,feature_mixture,0.4,0,downweightall,0.9833,420,0,0,420,420,0,0.0,,53.06,,ok,,2,0.9929,3,0,anchors

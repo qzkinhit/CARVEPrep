@@ -1,0 +1,17 @@
+{
+  "dataset": "beers",
+  "error_type": "label_noise",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "deleteall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 390,
+  "n_downweighted": 0,
+  "n_acted": 390,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

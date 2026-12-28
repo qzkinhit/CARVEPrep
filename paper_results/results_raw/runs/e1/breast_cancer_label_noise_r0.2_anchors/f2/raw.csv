@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+breast_cancer,train_set,label_noise,0.2,0,nofix,0.9619,294,0,0,0,0,0,0.0,,64.81,,ok,,0,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,nofix,0.9619,294,0,0,0,0,0,0.0,,55.14,,ok,,1,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,nofix,0.9619,294,0,0,0,0,0,0.0,,57.21,,ok,,2,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,clean,0.9762,294,58,0,0,58,58,0.0,,56.19,,ok,,0,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,clean,0.9762,294,58,0,0,58,58,0.0,,50.08,,ok,,1,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,clean,0.9714,294,58,0,0,58,58,0.0,,81.19,,ok,,2,0.9692,2,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,deleteall,0.9714,294,0,51,0,51,0,0.0,,51.74,,ok,,0,0.9692,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,deleteall,0.9762,294,0,51,0,51,0,0.0,,57.12,,ok,,1,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,deleteall,0.9762,294,0,51,0,51,0,0.0,,55.09,,ok,,2,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,repairall,0.9619,294,0,0,0,0,0,0.0,,57.14,,ok,,0,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,repairall,0.9619,294,0,0,0,0,0,0.0,,55.56,,ok,,1,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,repairall,0.9619,294,0,0,0,0,0,0.0,,56.42,,ok,,2,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,downweightall,0.9571,294,0,0,51,51,0,0.0,,53.1,,ok,,0,0.959,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,downweightall,0.9619,294,0,0,51,51,0,0.0,,63.47,,ok,,1,0.9641,0,0,anchors
+breast_cancer,train_set,label_noise,0.2,0,downweightall,0.9667,294,0,0,51,51,0,0.0,,60.55,,ok,,2,0.9641,0,0,anchors

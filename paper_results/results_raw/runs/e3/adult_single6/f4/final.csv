@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,mode,tag,train_seed,chosen_policy,n_rounds,rounds_adopted,n_short_runs,ref_acc,best_epoch,test_acc,wall_seconds,status,error
+adult,1,mixture,0.4,bootstrap,alternating,single6,0,rho_loss_repair@0.3,1,1,36,0.842,3,0.83,42.94,ok,
+adult,1,mixture,0.4,bootstrap,alternating,single6,1,rho_loss_repair@0.3,1,1,36,0.858,2,0.835,34.98,ok,
+adult,1,mixture,0.4,bootstrap,alternating,single6,2,rho_loss_repair@0.3,1,1,36,0.85,0,0.8217,24.68,ok,

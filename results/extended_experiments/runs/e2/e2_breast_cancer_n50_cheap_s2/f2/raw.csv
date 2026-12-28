@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+breast_cancer,train_set,mixture,0.4,2,nofix,0.9238,294,0,0,0,0,0,0.0,,11.28,,ok,,0,0.84,0,0,e2n50,0.8989,0.9123,210,50,0,0.0,11.28
+breast_cancer,train_set,mixture,0.4,2,nofix,0.9048,294,0,0,0,0,0,0.0,,9.45,,ok,,1,0.8,0,0,e2n50,0.8711,0.8886,210,50,0,0.0,9.45
+breast_cancer,train_set,mixture,0.4,2,nofix,0.9,294,0,0,0,0,0,0.0,,9.78,,ok,,2,0.8,0,0,e2n50,0.8675,0.8835,210,50,0,0.0,9.78
+breast_cancer,train_set,mixture,0.4,2,nofix_plus_ref,0.9714,294,0,0,0,0,0,0.0,,9.91,,ok,,0,1.0,0,0,e2n50,0.9683,0.9683,210,50,0,0.0,9.91
+breast_cancer,train_set,mixture,0.4,2,nofix_plus_ref,0.9571,294,0,0,0,0,0,0.0,,9.66,,ok,,1,1.0,0,0,e2n50,0.9475,0.952,210,50,0,0.0,9.66
+breast_cancer,train_set,mixture,0.4,2,nofix_plus_ref,0.9714,294,0,0,0,0,0,0.0,,9.57,,ok,,2,1.0,0,0,e2n50,0.9683,0.9683,210,50,0,0.0,9.57
+breast_cancer,train_set,mixture,0.4,2,clean,0.9762,294,290,0,0,290,981,0.0,,9.76,,ok,,0,0.94,0,0,e2n50,0.9752,0.9737,210,50,0,0.0,9.75
+breast_cancer,train_set,mixture,0.4,2,clean,0.9762,294,290,0,0,290,981,0.0,,9.4,,ok,,1,0.92,0,0,e2n50,0.9752,0.9737,210,50,0,0.0,9.4
+breast_cancer,train_set,mixture,0.4,2,clean,0.9762,294,290,0,0,290,981,0.0,,9.79,,ok,,2,0.92,0,0,e2n50,0.9752,0.9737,210,50,0,0.0,9.78
+breast_cancer,train_set,mixture,0.4,2,clean_plus_ref,0.9762,294,290,0,0,290,981,0.0,,9.72,,ok,,0,1.0,0,0,e2n50,0.9752,0.9737,210,50,0,0.0,9.72
+breast_cancer,train_set,mixture,0.4,2,clean_plus_ref,0.981,294,290,0,0,290,981,0.0,,9.89,,ok,,1,1.0,0,0,e2n50,0.9789,0.9789,210,50,0,0.0,9.89
+breast_cancer,train_set,mixture,0.4,2,clean_plus_ref,0.9762,294,290,0,0,290,981,0.0,,9.49,,ok,,2,1.0,0,0,e2n50,0.9752,0.9737,210,50,0,0.0,9.48
+breast_cancer,train_set,mixture,0.4,2,ref_only,0.9714,41,0,0,0,0,0,nan,,8.96,,ok,,0,0.8889,0,0,e2n50,0.9583,0.9676,210,50,0,0.0,8.96
+breast_cancer,train_set,mixture,0.4,2,ref_only,0.9619,41,0,0,0,0,0,nan,,8.56,,ok,,1,0.8889,0,0,e2n50,0.9444,0.9565,210,50,0,0.0,8.56
+breast_cancer,train_set,mixture,0.4,2,ref_only,0.9619,41,0,0,0,0,0,nan,,8.81,,ok,,2,0.8889,0,0,e2n50,0.9444,0.9565,210,50,0,0.0,8.81

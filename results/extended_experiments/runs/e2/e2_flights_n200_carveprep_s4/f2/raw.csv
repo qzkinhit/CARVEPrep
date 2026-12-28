@@ -1,0 +1,7 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+flights,train_set,mixture,0.4,4,carveprep,0.585,900,0,135,0,135,0,0.0,,1170.41,carveprep@0.15,ok,,0,0.66,1,0,e2n200,0.4425,0.4084,600,200,21,1145.89,24.52
+flights,train_set,mixture,0.4,4,carveprep,0.5567,900,0,135,0,135,0,0.0,,1165.15,carveprep@0.15,ok,,1,0.59,0,0,e2n200,0.4194,0.3828,600,200,21,1145.89,19.26
+flights,train_set,mixture,0.4,4,carveprep,0.5567,900,0,135,0,135,0,0.0,,1164.67,carveprep@0.15,ok,,2,0.605,0,0,e2n200,0.4171,0.3718,600,200,21,1145.89,18.78
+flights,train_set,mixture,0.4,4,carveprep_plus_ref,0.9433,900,0,135,0,135,0,0.0,,1167.78,carveprep@0.15,ok,,0,0.9744,0,0,e2n200,0.9407,0.9347,600,200,21,1145.89,21.89
+flights,train_set,mixture,0.4,4,carveprep_plus_ref,0.945,900,0,135,0,135,0,0.0,,1173.77,carveprep@0.15,ok,,1,0.9744,1,0,e2n200,0.9385,0.9408,600,200,21,1145.89,27.88
+flights,train_set,mixture,0.4,4,carveprep_plus_ref,0.9417,900,0,135,0,135,0,0.0,,1167.97,carveprep@0.15,ok,,2,0.9744,0,0,e2n200,0.9328,0.9396,600,200,21,1145.89,22.08

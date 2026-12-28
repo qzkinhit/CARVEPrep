@@ -1,0 +1,6 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+flights,support_set,mixture,0.4,1,nofix,0.4917,900,0,0,0,0,0,0.0,,4.79,,ok,,1,nan,,0,e9b_tabicl_ms1,0.3728,,600,500,0,0.0,4.78
+flights,support_set,mixture,0.4,1,clean,1.0,900,900,0,0,900,3480,0.0,,4.53,,ok,,1,nan,,0,e9b_tabicl_ms1,1.0,,600,500,0,0.0,4.53
+flights,support_set,mixture,0.4,1,rho_loss,0.645,900,0,270,0,270,0,0.0,,3.67,rho_loss,ok,,1,nan,,0,e9b_tabicl_ms1,0.5801,,600,500,0,0.05,3.62
+flights,support_set,mixture,0.4,1,influence,0.61,900,0,270,0,270,0,0.0,,3.42,influence,ok,,1,nan,,0,e9b_tabicl_ms1,0.5324,,600,500,0,0.04,3.38
+flights,support_set,mixture,0.4,1,carveprep,0.6817,900,143,270,0,413,184,0.0,,527.0,rho_loss_repair@0.3,ok,,1,nan,,0,e9b_tabicl_ms1,0.6002,,600,500,0,523.13,3.87

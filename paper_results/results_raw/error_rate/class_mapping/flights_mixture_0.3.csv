@@ -1,0 +1,3 @@
+dataset,consumer,error_type,rho,seed,strategy,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,wall_seconds,chosen_policy,status,error,balanced_acc,cells_changed,mis_rewrite_rate,actual_cell_error_rate,actual_record_error_rate,actual_label_error_rate
+flights,train_set,mixture,0.3,1,carveprep,0.7367,900,308,0,0,417.94,repairall,ok,,0.5711626083943001,449,0.0,0.44936507936507936,0.9855555555555555,0.3
+flights,support_set,mixture,0.3,1,carveprep,0.7567,900,308,0,0,409.99,repairall,ok,,0.6077199887977104,449,0.0,0.44936507936507936,0.9855555555555555,0.3

@@ -1,0 +1,17 @@
+{
+  "dataset": "hospitals",
+  "error_type": "label_noise",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "repairall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 420,
+  "n_repaired": 6,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 6,
+  "cells_changed": 6,
+  "chosen_policy": ""
+}

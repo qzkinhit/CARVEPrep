@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 1,
+  "method": "influence",
+  "status": "ok",
+  "error": "",
+  "tag": "e9b_tabicl_ms2",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 270,
+  "n_downweighted": 0,
+  "n_acted": 270,
+  "cells_changed": 0,
+  "chosen_policy": "influence"
+}

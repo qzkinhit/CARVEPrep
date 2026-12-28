@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 1,
+  "method": "clean",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 900,
+  "n_repaired": 900,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 900,
+  "cells_changed": 7415,
+  "chosen_policy": ""
+}

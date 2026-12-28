@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+beers,train_set,feature_mixture,0.2,0,carveprep,0.5783,900,0,270,0,270,0,0.0,,1279.17,prior_delete@0.3,ok,,0,0.578,1,0,no_repair
+beers,train_set,feature_mixture,0.2,0,carveprep,0.58,900,0,270,0,270,0,0.0,,1295.35,prior_delete@0.3,ok,,1,0.57,4,0,no_repair
+beers,train_set,feature_mixture,0.2,0,carveprep,0.5717,900,0,270,0,270,0,0.0,,1289.13,prior_delete@0.3,ok,,2,0.568,3,0,no_repair

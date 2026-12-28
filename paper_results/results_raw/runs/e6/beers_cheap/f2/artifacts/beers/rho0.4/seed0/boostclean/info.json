@@ -1,0 +1,17 @@
+{
+  "dataset": "beers",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "boostclean",
+  "status": "ok",
+  "error": "",
+  "tag": "main",
+  "n_rows": 900,
+  "n_repaired": 812,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 812,
+  "cells_changed": 1505,
+  "chosen_policy": "boostclean"
+}

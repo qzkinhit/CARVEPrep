@@ -1,0 +1,7 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+breast_cancer,train_set,mixture,0.4,0,carveprep,0.9714,294,0,89,0,89,0,0.0,,845.85,influence@0.3,ok,,0,0.9744,0,0,e2nfull,0.9783,0.9689,210,195,24,832.92,12.93
+breast_cancer,train_set,mixture,0.4,0,carveprep,0.9762,294,0,89,0,89,0,0.0,,847.02,influence@0.3,ok,,1,0.9744,0,0,e2nfull,0.9819,0.974,210,195,24,832.92,14.1
+breast_cancer,train_set,mixture,0.4,0,carveprep,0.9762,294,0,89,0,89,0,0.0,,847.18,influence@0.3,ok,,2,0.9744,0,0,e2nfull,0.9819,0.974,210,195,24,832.92,14.26
+breast_cancer,train_set,mixture,0.4,0,carveprep_plus_ref,0.9714,294,0,89,0,89,0,0.0,,850.45,influence@0.3,ok,,0,0.9737,0,0,e2nfull,0.9749,0.9687,210,195,24,832.92,17.53
+breast_cancer,train_set,mixture,0.4,0,carveprep_plus_ref,0.9762,294,0,89,0,89,0,0.0,,849.92,influence@0.3,ok,,1,0.9737,0,0,e2nfull,0.9819,0.974,210,195,24,832.92,17.0
+breast_cancer,train_set,mixture,0.4,0,carveprep_plus_ref,0.9762,294,0,89,0,89,0,0.0,,849.55,influence@0.3,ok,,2,0.9737,0,0,e2nfull,0.9819,0.974,210,195,24,832.92,16.62

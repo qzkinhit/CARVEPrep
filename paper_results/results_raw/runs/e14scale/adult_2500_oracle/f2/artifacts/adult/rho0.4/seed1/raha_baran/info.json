@@ -1,0 +1,17 @@
+{
+  "dataset": "adult",
+  "error_type": "mixture",
+  "rho": 0.4,
+  "seed": 1,
+  "method": "raha_baran",
+  "status": "ok",
+  "error": "",
+  "tag": "scale2500",
+  "n_rows": 1250,
+  "n_repaired": 1250,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 1250,
+  "cells_changed": 8920,
+  "chosen_policy": "raha_baran"
+}

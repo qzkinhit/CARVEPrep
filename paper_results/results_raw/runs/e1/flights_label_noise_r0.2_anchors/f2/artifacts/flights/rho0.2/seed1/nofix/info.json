@@ -1,0 +1,17 @@
+{
+  "dataset": "flights",
+  "error_type": "label_noise",
+  "rho": 0.2,
+  "seed": 1,
+  "method": "nofix",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 0,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 0,
+  "cells_changed": 0,
+  "chosen_policy": ""
+}

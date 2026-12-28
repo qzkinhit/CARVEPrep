@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+flights,train_set,mixture,0.4,6,raha_baran,0.5583,900,880,0,0,880,2406,0.9397,,400.84,raha_baran,ok,,0,0.606,0,0,ms,0.425,0.3967,600,500,0,387.51,13.33
+flights,train_set,mixture,0.4,6,raha_baran,0.5467,900,880,0,0,880,2406,0.9397,,399.07,raha_baran,ok,,1,0.578,0,0,ms,0.4203,0.3869,600,500,0,387.51,11.56
+flights,train_set,mixture,0.4,6,raha_baran,0.5667,900,880,0,0,880,2406,0.9397,,411.0,raha_baran,ok,,2,0.61,7,0,ms,0.4358,0.4009,600,500,0,387.51,23.49

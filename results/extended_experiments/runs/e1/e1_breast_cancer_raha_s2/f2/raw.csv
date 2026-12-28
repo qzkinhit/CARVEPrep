@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+breast_cancer,train_set,mixture,0.4,2,raha_baran,0.9143,294,288,0,0,288,901,0.4939,,89.18,raha_baran,ok,,0,0.9128,0,0,ms,0.9149,0.9067,210,195,0,78.41,10.77
+breast_cancer,train_set,mixture,0.4,2,raha_baran,0.9143,294,288,0,0,288,901,0.4939,,93.11,raha_baran,ok,,1,0.8974,3,0,ms,0.9215,0.9077,210,195,0,78.41,14.7
+breast_cancer,train_set,mixture,0.4,2,raha_baran,0.9048,294,288,0,0,288,901,0.4939,,91.4,raha_baran,ok,,2,0.8821,2,0,ms,0.9076,0.8969,210,195,0,78.41,12.99

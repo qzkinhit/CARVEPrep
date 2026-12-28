@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+flights,train_set,label_noise,0.4,1,carveprep,0.93,900,0,270,0,270,0,0.0,,1452.79,carveprep@0.3,ok,,0,0.948,7,0,no_repair
+flights,train_set,label_noise,0.4,1,carveprep,0.9167,900,0,270,0,270,0,0.0,,1447.11,carveprep@0.3,ok,,1,0.95,4,0,no_repair
+flights,train_set,label_noise,0.4,1,carveprep,0.925,900,0,270,0,270,0,0.0,,1449.67,carveprep@0.3,ok,,2,0.942,9,0,no_repair

@@ -1,0 +1,17 @@
+{
+  "dataset": "breast_cancer",
+  "error_type": "feature_mixture",
+  "rho": 0.2,
+  "seed": 0,
+  "method": "clean",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 294,
+  "n_repaired": 249,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 249,
+  "cells_changed": 482,
+  "chosen_policy": ""
+}

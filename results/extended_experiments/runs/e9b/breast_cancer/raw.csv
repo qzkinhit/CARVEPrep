@@ -1,0 +1,6 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+breast_cancer,support_set,mixture,0.4,0,nofix,0.9333,294,0,0,0,0,0,0.0,,5.25,,ok,,0,nan,,0,e9b_tabicl,0.9393,,210,195,0,0.0,5.25
+breast_cancer,support_set,mixture,0.4,0,clean,0.9762,294,290,0,0,290,997,0.0,,3.54,,ok,,0,nan,,0,e9b_tabicl,0.9819,,210,195,0,0.0,3.54
+breast_cancer,support_set,mixture,0.4,0,rho_loss,0.9714,294,0,88,0,88,0,0.0,,3.73,rho_loss,ok,,0,nan,,0,e9b_tabicl,0.9749,,210,195,0,0.74,2.99
+breast_cancer,support_set,mixture,0.4,0,influence,0.9619,294,0,88,0,88,0,0.0,,2.97,influence,ok,,0,nan,,0,e9b_tabicl,0.9611,,210,195,0,0.1,2.87
+breast_cancer,support_set,mixture,0.4,0,carveprep,0.9714,294,0,89,0,89,0,0.0,,462.98,carveprep@0.3,ok,,0,nan,,0,e9b_tabicl,0.9783,,210,195,0,458.86,4.13

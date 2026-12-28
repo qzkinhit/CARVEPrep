@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,train_set,mixture,0.4,0,nofix,0.86,420,0,0,0,0,0,0.0,,26.04,,ok,,0,0.9179,3,0,e2nfull,0.6893,0.6907,300,280,0,0.0,26.04
+hospitals,train_set,mixture,0.4,0,nofix,0.8333,420,0,0,0,0,0,0.0,,13.82,,ok,,1,0.8607,0,0,e2nfull,0.6814,0.6808,300,280,0,0.0,13.82
+hospitals,train_set,mixture,0.4,0,nofix,0.8767,420,0,0,0,0,0,0.0,,18.14,,ok,,2,0.875,1,0,e2nfull,0.7163,0.7158,300,280,0,0.0,18.14
+hospitals,train_set,mixture,0.4,0,nofix_plus_ref,0.9867,420,0,0,0,0,0,0.0,,35.53,,ok,,0,1.0,3,0,e2nfull,0.7978,0.7923,300,280,0,0.0,35.53
+hospitals,train_set,mixture,0.4,0,nofix_plus_ref,0.9867,420,0,0,0,0,0,0.0,,41.37,,ok,,1,1.0,4,0,e2nfull,0.7978,0.7923,300,280,0,0.0,41.37
+hospitals,train_set,mixture,0.4,0,nofix_plus_ref,0.99,420,0,0,0,0,0,0.0,,36.33,,ok,,2,1.0,3,0,e2nfull,0.8,0.7948,300,280,0,0.0,36.33
+hospitals,train_set,mixture,0.4,0,clean,0.9967,420,420,0,0,420,4388,0.0,,15.0,,ok,,0,0.9964,1,0,e2nfull,0.9978,0.9977,300,280,0,0.0,15.0
+hospitals,train_set,mixture,0.4,0,clean,0.9933,420,420,0,0,420,4388,0.0,,26.95,,ok,,1,1.0,6,0,e2nfull,0.9931,0.9669,300,280,0,0.0,26.95
+hospitals,train_set,mixture,0.4,0,clean,0.99,420,420,0,0,420,4388,0.0,,23.22,,ok,,2,0.9964,5,0,e2nfull,0.9904,0.944,300,280,0,0.0,23.22
+hospitals,train_set,mixture,0.4,0,clean_plus_ref,1.0,420,420,0,0,420,4388,0.0,,15.41,,ok,,0,1.0,0,0,e2nfull,1.0,1.0,300,280,0,0.0,15.41
+hospitals,train_set,mixture,0.4,0,clean_plus_ref,0.9967,420,420,0,0,420,4388,0.0,,18.67,,ok,,1,1.0,1,0,e2nfull,0.9978,0.9977,300,280,0,0.0,18.66
+hospitals,train_set,mixture,0.4,0,clean_plus_ref,0.9967,420,420,0,0,420,4388,0.0,,24.12,,ok,,2,1.0,2,0,e2nfull,0.9978,0.9977,300,280,0,0.0,24.12
+hospitals,train_set,mixture,0.4,0,ref_only,0.9733,226,0,0,0,0,0,nan,,10.2,,ok,,0,0.9259,0,0,e2nfull,0.9781,0.8854,300,280,0,0.0,10.2
+hospitals,train_set,mixture,0.4,0,ref_only,0.9767,226,0,0,0,0,0,nan,,8.83,,ok,,1,0.9259,0,0,e2nfull,0.9809,0.8826,300,280,0,0.0,8.83
+hospitals,train_set,mixture,0.4,0,ref_only,0.9767,226,0,0,0,0,0,nan,,8.54,,ok,,2,0.9259,0,0,e2nfull,0.9809,0.8969,300,280,0,0.0,8.54

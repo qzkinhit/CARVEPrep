@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,round,chosen_policy,adopted,ref_acc,test_acc,slice_loss,n_repair,n_delete,n_downweight,n_retain,wall_seconds,status,error,final_test_acc,arm,reward,kept,retained_ref_acc,mode,auc_prior_used,n_short_runs,tag,feedback_mode,winner_score,incumbent_score,nofix_score
+breast_cancer,0,mixture,0.4,bootstrap,0,influence@0.3,1,0.9743589743589743,nan,0.30721787091205466,0,89,0,205,1755.8848526477814,ok,,0.9714,,,,,union,0.9145,24,union_shuffled,shuffled,0.9726,,0.7624
+breast_cancer,0,mixture,0.4,bootstrap,1,incumbent,0,0.9743589743589743,nan,0.3114402774602129,0,89,0,205,2423.2368149757385,ok,,0.9714,,,,,union,0.4964,18,union_shuffled,shuffled,0.9726,0.9726,0.7658
+breast_cancer,0,mixture,0.4,bootstrap,2,incumbent,0,0.9743589743589743,0.9714,0.3027014172455671,0,89,0,205,2552.8705520629883,ok,,0.9714,,,,,union,0.4879,18,union_shuffled,shuffled,0.9726,0.9726,0.7624

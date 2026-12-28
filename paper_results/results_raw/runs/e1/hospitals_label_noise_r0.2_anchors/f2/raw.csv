@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+hospitals,train_set,label_noise,0.2,0,nofix,0.9767,420,0,0,0,0,0,0.0,,48.02,,ok,,0,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,nofix,0.98,420,0,0,0,0,0,0.0,,32.6,,ok,,1,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,nofix,0.9767,420,0,0,0,0,0,0.0,,46.71,,ok,,2,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,clean,0.9967,420,84,0,0,84,84,0.0,,55.77,,ok,,0,0.9964,1,0,anchors
+hospitals,train_set,label_noise,0.2,0,clean,0.9933,420,84,0,0,84,84,0.0,,80.81,,ok,,1,1.0,6,0,anchors
+hospitals,train_set,label_noise,0.2,0,clean,0.99,420,84,0,0,84,84,0.0,,86.68,,ok,,2,0.9964,5,0,anchors
+hospitals,train_set,label_noise,0.2,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,2.23,,degenerate,0 records left for the training-set consumer,0,,,0,anchors
+hospitals,train_set,label_noise,0.2,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,2.23,,degenerate,0 records left for the training-set consumer,1,,,0,anchors
+hospitals,train_set,label_noise,0.2,0,deleteall,0.3067,420,0,420,0,420,0,0.0,,2.23,,degenerate,0 records left for the training-set consumer,2,,,0,anchors
+hospitals,train_set,label_noise,0.2,0,repairall,0.98,420,6,0,0,6,6,1.0,,41.34,,ok,,0,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,repairall,0.98,420,6,0,0,6,6,1.0,,48.29,,ok,,1,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,repairall,0.98,420,6,0,0,6,6,1.0,,53.3,,ok,,2,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,downweightall,0.9767,420,0,0,420,420,0,0.0,,39.79,,ok,,0,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,downweightall,0.9767,420,0,0,420,420,0,0.0,,43.83,,ok,,1,0.9857,0,0,anchors
+hospitals,train_set,label_noise,0.2,0,downweightall,0.9767,420,0,0,420,420,0,0.0,,48.33,,ok,,2,0.9857,0,0,anchors

@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+adult,train_set,mixture,0.4,6,carveprep,0.8117,900,0,270,0,270,0,0.0,,1538.09,rho_loss@0.3,ok,,0,0.84,2,0,ms,0.7314,0.7425,600,500,21,1500.07,38.02
+adult,train_set,mixture,0.4,6,carveprep,0.82,900,0,270,0,270,0,0.0,,1561.34,rho_loss@0.3,ok,,1,0.826,7,0,ms,0.7058,0.7303,600,500,21,1500.07,61.26
+adult,train_set,mixture,0.4,6,carveprep,0.8017,900,0,270,0,270,0,0.0,,1543.01,rho_loss@0.3,ok,,2,0.83,3,0,ms,0.6976,0.7149,600,500,21,1500.07,42.94

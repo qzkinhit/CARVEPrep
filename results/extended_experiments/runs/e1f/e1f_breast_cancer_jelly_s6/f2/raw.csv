@@ -1,0 +1,4 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+breast_cancer,train_set,mixture,0.4,6,jellyfish,0.8952,294,285,0,0,285,863,0.4832,,108.6,jellyfish,ok,,0,0.9077,1,0,ms,0.8871,0.8845,210,195,0,89.77,18.83
+breast_cancer,train_set,mixture,0.4,6,jellyfish,0.9095,294,285,0,0,285,863,0.4832,,102.1,jellyfish,ok,,1,0.9128,0,0,ms,0.8979,0.8993,210,195,0,89.77,12.33
+breast_cancer,train_set,mixture,0.4,6,jellyfish,0.9095,294,285,0,0,285,863,0.4832,,102.83,jellyfish,ok,,2,0.9231,0,0,ms,0.9046,0.9006,210,195,0,89.77,13.06

@@ -1,0 +1,2 @@
+# Package and test dependencies are defined in pyproject.toml.
+-e .[test]

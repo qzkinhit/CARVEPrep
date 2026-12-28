@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag
+flights,train_set,label_noise,0.4,1,nofix,0.835,900,0,0,0,0,0,0.0,,29.7,,ok,,0,0.822,2,0,anchors
+flights,train_set,label_noise,0.4,1,nofix,0.8017,900,0,0,0,0,0,0.0,,26.07,,ok,,1,0.806,1,0,anchors
+flights,train_set,label_noise,0.4,1,nofix,0.8117,900,0,0,0,0,0,0.0,,48.43,,ok,,2,0.812,4,0,anchors
+flights,train_set,label_noise,0.4,1,clean,1.0,900,360,0,0,360,360,0.0,,27.46,,ok,,0,1.0,0,0,anchors
+flights,train_set,label_noise,0.4,1,clean,1.0,900,360,0,0,360,360,0.0,,16.05,,ok,,1,1.0,0,0,anchors
+flights,train_set,label_noise,0.4,1,clean,1.0,900,360,0,0,360,360,0.0,,19.27,,ok,,2,1.0,0,0,anchors
+flights,train_set,label_noise,0.4,1,deleteall,0.835,900,0,0,0,0,0,0.0,,28.69,,ok,,0,0.824,2,0,anchors
+flights,train_set,label_noise,0.4,1,deleteall,0.8033,900,0,0,0,0,0,0.0,,27.62,,ok,,1,0.81,1,0,anchors
+flights,train_set,label_noise,0.4,1,deleteall,0.8083,900,0,0,0,0,0,0.0,,41.92,,ok,,2,0.812,4,0,anchors
+flights,train_set,label_noise,0.4,1,repairall,0.8367,900,0,0,0,0,0,0.0,,34.39,,ok,,0,0.826,2,0,anchors
+flights,train_set,label_noise,0.4,1,repairall,0.8017,900,0,0,0,0,0,0.0,,32.66,,ok,,1,0.81,1,0,anchors
+flights,train_set,label_noise,0.4,1,repairall,0.8067,900,0,0,0,0,0,0.0,,41.11,,ok,,2,0.814,4,0,anchors
+flights,train_set,label_noise,0.4,1,downweightall,0.835,900,0,0,0,0,0,0.0,,24.04,,ok,,0,0.826,2,0,anchors
+flights,train_set,label_noise,0.4,1,downweightall,0.8083,900,0,0,0,0,0,0.0,,27.63,,ok,,1,0.806,2,0,anchors
+flights,train_set,label_noise,0.4,1,downweightall,0.81,900,0,0,0,0,0,0.0,,43.06,,ok,,2,0.812,4,0,anchors

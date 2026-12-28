@@ -1,0 +1,16 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+adult,train_set,mixture,0.4,0,nofix,0.7767,900,0,0,0,0,0,0.0,,24.48,,ok,,0,0.79,0,0,e2n200,0.56,0.5453,600,200,0,0.0,24.48
+adult,train_set,mixture,0.4,0,nofix,0.75,900,0,0,0,0,0,0.0,,26.05,,ok,,1,0.75,0,0,e2n200,0.5,0.4286,600,200,0,0.0,26.05
+adult,train_set,mixture,0.4,0,nofix,0.75,900,0,0,0,0,0,0.0,,28.29,,ok,,2,0.75,0,0,e2n200,0.5,0.4286,600,200,0,0.0,28.29
+adult,train_set,mixture,0.4,0,nofix_plus_ref,0.7833,900,0,0,0,0,0,0.0,,52.46,,ok,,0,0.825,3,0,e2n200,0.5756,0.5712,600,200,0,0.0,52.46
+adult,train_set,mixture,0.4,0,nofix_plus_ref,0.775,900,0,0,0,0,0,0.0,,41.66,,ok,,1,0.825,1,0,e2n200,0.5544,0.5351,600,200,0,0.0,41.66
+adult,train_set,mixture,0.4,0,nofix_plus_ref,0.7767,900,0,0,0,0,0,0.0,,31.41,,ok,,2,0.8,0,0,e2n200,0.5622,0.5496,600,200,0,0.0,31.41
+adult,train_set,mixture,0.4,0,clean,0.8417,900,900,0,0,900,7392,0.0,,27.08,,ok,,0,0.815,0,0,e2n200,0.7567,0.7736,600,200,0,0.0,27.08
+adult,train_set,mixture,0.4,0,clean,0.8233,900,900,0,0,900,7392,0.0,,32.8,,ok,,1,0.825,1,0,e2n200,0.72,0.7398,600,200,0,0.0,32.8
+adult,train_set,mixture,0.4,0,clean,0.8367,900,900,0,0,900,7392,0.0,,38.85,,ok,,2,0.82,2,0,e2n200,0.7511,0.7671,600,200,0,0.0,38.85
+adult,train_set,mixture,0.4,0,clean_plus_ref,0.825,900,900,0,0,900,7392,0.0,,38.72,,ok,,0,0.825,1,0,e2n200,0.7233,0.7429,600,200,0,0.0,38.72
+adult,train_set,mixture,0.4,0,clean_plus_ref,0.8183,900,900,0,0,900,7392,0.0,,30.44,,ok,,1,0.825,0,0,e2n200,0.7144,0.7331,600,200,0,0.0,30.44
+adult,train_set,mixture,0.4,0,clean_plus_ref,0.83,900,900,0,0,900,7392,0.0,,31.48,,ok,,2,0.825,0,0,e2n200,0.7467,0.76,600,200,0,0.0,31.48
+adult,train_set,mixture,0.4,0,ref_only,0.7917,160,0,0,0,0,0,nan,,11.32,,ok,,0,0.85,0,0,e2n200,0.6611,0.6795,600,200,0,0.0,11.32
+adult,train_set,mixture,0.4,0,ref_only,0.7917,160,0,0,0,0,0,nan,,11.72,,ok,,1,0.85,0,0,e2n200,0.6522,0.6714,600,200,0,0.0,11.72
+adult,train_set,mixture,0.4,0,ref_only,0.7867,160,0,0,0,0,0,nan,,11.07,,ok,,2,0.85,0,0,e2n200,0.6489,0.6667,600,200,0,0.0,11.07

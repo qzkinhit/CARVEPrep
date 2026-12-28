@@ -1,0 +1,17 @@
+{
+  "dataset": "tax",
+  "error_type": "feature_mixture",
+  "rho": 0.4,
+  "seed": 0,
+  "method": "repairall",
+  "status": "ok",
+  "error": "",
+  "tag": "anchors",
+  "n_rows": 900,
+  "n_repaired": 39,
+  "n_deleted": 0,
+  "n_downweighted": 0,
+  "n_acted": 39,
+  "cells_changed": 39,
+  "chosen_policy": ""
+}

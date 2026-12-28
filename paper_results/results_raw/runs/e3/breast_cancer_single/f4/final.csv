@@ -1,0 +1,4 @@
+dataset,seed,error_type,rho,adoption_rule,mode,tag,train_seed,chosen_policy,n_rounds,rounds_adopted,n_short_runs,ref_acc,best_epoch,test_acc,wall_seconds,status,error
+breast_cancer,0,mixture,0.4,bootstrap,alternating,single,0,influence@0.3,1,1,24,0.9744,0,0.9714,32.79,ok,
+breast_cancer,0,mixture,0.4,bootstrap,alternating,single,1,influence@0.3,1,1,24,0.9744,0,0.9762,30.3,ok,
+breast_cancer,0,mixture,0.4,bootstrap,alternating,single,2,influence@0.3,1,1,24,0.9744,0,0.9762,26.1,ok,

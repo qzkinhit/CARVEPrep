@@ -1,0 +1,6 @@
+dataset,consumer,error_type,rho,seed,method,test_acc,n_rows,n_repaired,n_deleted,n_downweighted,n_acted,cells_changed,mis_rewrite_rate,n_gt_records,wall_seconds,chosen_policy,status,error,train_seed,ref_acc,best_epoch,n_repair_downweighted,tag,balanced_acc,macro_f1,n_test,n_ref_used,probe_runs,prep_seconds,train_seconds
+hospitals,support_set,mixture,0.4,0,nofix,0.85,420,0,0,0,0,0,0.0,,3.79,,ok,,0,nan,,0,e9b_tabicl_ms1,0.6983,,300,280,0,0.0,3.79
+hospitals,support_set,mixture,0.4,0,clean,1.0,420,420,0,0,420,4388,0.0,,2.9,,ok,,0,nan,,0,e9b_tabicl_ms1,1.0,,300,280,0,0.0,2.9
+hospitals,support_set,mixture,0.4,0,rho_loss,0.81,420,0,126,0,126,0,0.0,,2.64,rho_loss,ok,,0,nan,,0,e9b_tabicl_ms1,0.6739,,300,280,0,0.13,2.51
+hospitals,support_set,mixture,0.4,0,influence,0.8333,420,0,126,0,126,0,0.0,,2.75,influence,ok,,0,nan,,0,e9b_tabicl_ms1,0.6848,,300,280,0,0.1,2.64
+hospitals,support_set,mixture,0.4,0,carveprep,0.98,420,0,105,0,105,0,0.0,,412.14,carveprep@0.25,ok,,0,nan,,0,e9b_tabicl_ms1,0.858,,300,280,0,409.38,2.76
